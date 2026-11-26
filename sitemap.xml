@@ -146,12 +146,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://zhengweireactor.com/cases/shale-oil</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  
   <url>
     <loc>https://zhengweireactor.com/certificates</loc>
     <lastmod>2026-10-26</lastmod>
