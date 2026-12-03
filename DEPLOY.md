@@ -1,98 +1,77 @@
 # Deployment Guide — zhengweireactor.com
 
-**Site root:** `F:\zw`
+**Repo:** `github.com/whzhengwei/zwreactor` (branch `main`) · **Local root:** `D:\zw`
+**Platform:** Cloudflare **Workers** (worker name `zwreactor`, account `Whzwmac@hotmail.com`)
 **Domain:** https://zhengweireactor.com
-**Platform:** Cloudflare Pages (direct upload, no Git workflow)
 
 ---
 
-## Deploy Process (Direct Upload)
+## How deploy works (current, 2026-12)
 
-Per owner decision: upload files directly to Cloudflare Pages — no GitHub Actions needed.
+There is **no manual upload and no Pages project**. Cloudflare **Workers Builds**
+is Git-integrated to this repo:
 
-### Steps
+```
+git push origin main  →  Cloudflare Workers Builds runs  →  live in ~1–2 min
+```
 
-1. **Prepare the zip**
-   ```bash
-   # From F:\zw root, create a clean zip
-   # Exclude .git folder and any .bak / _verify-* files
-   ```
-   In Windows: right-click `F:\zw` folder → **Send to → Compressed (zipped) folder**
-   Then delete the `.git` folder from inside the zip, or exclude it before zipping.
+That's the entire deploy pipeline. Nothing else to do.
 
-2. **Upload to Cloudflare Pages**
-   - Go to https://dash.cloudflare.com → **Workers & Pages** → **Create** → **Pages** → **Upload assets manually**
-   - Select the zip file
-   - Build command: *(leave empty — static site)*
-   - Output directory: `./`
-   - Click **Deploy site**
+> History note: an older setup (Cloudflare Pages + manual zip upload, and a
+> GitHub Actions job using `cloudflare/pages-action@v1`) was abandoned.
+> `pages-action@v1` was deleted upstream and no Pages project was ever active.
+> Do not recreate either path — if this doc and the dashboard ever disagree,
+> the dashboard's Workers Builds Git integration is the truth.
 
-3. **Domain is already configured**
-   - `zhengweireactor.com` is connected to this Cloudflare Pages project
-   - SSL is automatic (set SSL/TLS mode to **Full** or **Full (strict)** in Cloudflare DNS settings)
+## URL conventions
 
-4. **Submit sitemap**
-   - Google Search Console: https://search.google.com/search-console → Add property → `https://zhengweireactor.com/` → Submit sitemap `https://zhengweireactor.com/sitemap.xml`
-   - Bing Webmaster Tools: https://www.bing.com/webmasters → Add site → Submit sitemap
+- Cloudflare serves the site **extensionless**: `/foo.html` → 307 → `/foo`.
+- All `<link rel="canonical">`, sitemap URLs, and JSON-LD `@url` values are
+  therefore **extensionless** (e.g. `https://zhengweireactor.com/cases/russia`).
+  Keep it that way when adding pages.
+- `sitemap.xml` lists all live pages; update it when adding/removing pages.
+- `googled73e7083324f5755.html` = Google Search Console verification file —
+  keep at site root; never add tracking code to it.
 
-### Every Content Update
+## Post-push self-check
 
-Repeat steps 1–2: re-zip the updated `F:\zw` folder and re-upload. Cloudflare replaces the previous version automatically.
+`.github/workflows/site-check.yml` runs after every push: waits for the
+Cloudflare deploy, then crawls every sitemap URL and asserts 200.
+Watch it in GitHub → Actions; a red run means a page 404'd after deploy.
 
----
+## 404 handling (known gap)
 
-## Before First Deploy (if not yet live)
+`404.html` exists in the repo, but unknown paths currently return status 404
+with an **empty body** — the custom 404 wiring lives on the Cloudflare side
+(Workers static-assets `notFound` response setting), not in this repo.
+Until it's wired in the dashboard, missing URLs show a blank 404.
 
-### Contact Form Backend
+## Forms (Web3Forms)
 
-The inquiry form at `reactor-inquiry-form.html` uses FormSubmit.co (free, no backend needed):
-- Action URL: `https://formsubmit.co/zwxsb-1@whzhengweihj.com`
-- No configuration needed — first submission will trigger a confirmation email
+- `contact.html` and `inquiry.html` POST to `https://api.web3forms.com/submit`.
+- Each page carries its own `access_key` in a `<input type="hidden">` —
+  don't copy keys into this doc or any other repo file.
+- Submissions land in `zwxsb-1@whzhengweihj.com`.
 
-If using a custom backend later, update the form `action` attribute in both:
-- `reactor-inquiry-form.html`
-- `contact.html`
+## Analytics
 
----
+- GTM container `GTM-KPMX873K` + GA4 `G-J3QZHZ6D67` — full standard snippet
+  (JS loader **and** noscript iframe) on all 58 content pages.
+  When adding a new page, copy the whole `<!-- Google Tag Manager -->` block
+  and the GA4 block from any existing page head.
 
-## Image Replacement Checklist
+## Local dev / QA
 
-Replace placeholder images with real factory photos when available:
+```bash
+cd D:\zw && python -m http.server 8765
+```
 
-| Placeholder | Replace with |
-|-------------|-------------|
-| `images/hero.jpg` | Hero reactor photo (factory floor) |
-| `images/prod-industrial.webp` | Industrial reactor photo |
-| `images/prod-hydrogenation.webp` | Hydrogenation reactor photo |
-| `images/prod-nonferrous.webp` | Hastelloy/titanium reactor photo |
-| `images/prod-pilot.webp` | Pilot scale reactor photo |
-| `images/prod-lab.webp` | Lab reactor photo |
-| `images/prod-liftflip.webp` | Lift & flip reactor photo |
-| `images/prod-system.webp` | Complete system photo |
-| `images/prod-heatex.webp` | Heat exchanger photo |
-| `images/prod-tank.webp` | Storage tank photo |
-| `images/cases/case_*.jpg` | Actual case study photos |
+- `articles/*.html` use LF line endings; root-level pages use CRLF — when
+  editing article pages in bulk, preserve each file's own line endings.
+- Pushes from this machine need the Windows credential-manager prompt:
+  run `git push` in a foreground terminal (background / no-TTY fails).
 
-Best practices:
-- Minimum 800×600px
-- Format: WebP preferred (smaller), JPEG acceptable
-- Compress with TinyPNG before uploading
+## Related files
 
----
-
-## Troubleshooting
-
-| Issue | Fix |
-|-------|-----|
-| Site shows 404 after deploy | Check output directory is set to `./` |
-| Images not loading | Verify image paths are relative (e.g. `images/hero.jpg`, not `/images/hero.jpg`) |
-| CSS not applying | Check `<link rel="stylesheet" href="css/style.css">` paths |
-| Mobile menu not working | Check `<script src="js/main.js">` path at bottom of each page |
-| Form submissions not received | Check spam folder; verify email in FormSubmit is confirmed |
-
----
-
-## Related Files
-
-- `README.md` — Site overview and file structure
-- `CF_PAGES_SETUP.md` — Cloudflare Pages configuration reference
+- `README.md` — site overview and file structure
+- `.github/workflows/site-check.yml` — post-push sitemap crawler
