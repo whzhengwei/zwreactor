@@ -23,11 +23,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Send your reactor process conditions — volume, working pressure, temperature, medium and agitation needs — and get a technical proposal with drawings, material spec and price in 3 working days.">
+<meta name="description" content="Request a technical consultation and quote for a custom reactor or pressure vessel. Share your contact details and any available process conditions for an initial review.">
 <link rel="canonical" href="https://zhengweireactor.com/inquiry">
 <meta property="og:title" content="Reactor Inquiry Form — Technical Data Sheet | WEIHAI ZHENGWEI">
 <meta property="og:image" content="https://zhengweireactor.com/images/hero.jpg">
-<meta property="og:description" content="Send your reactor process conditions — volume, working pressure, temperature, medium and agitation needs — and get a technical proposal with drawings, material spec and price in 3 working days.">
+<meta property="og:description" content="Request a technical consultation and quote for a custom reactor or pressure vessel.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zhengweireactor.com/inquiry">
 
@@ -50,7 +50,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --yellow-light: #fffbeb;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; line-height: 1.5; }
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 13px; line-height: 1.5; padding-top:72px; }
+
+.site-header { position:fixed; inset:0 0 auto; z-index:1000; height:72px; background:#fff; border-bottom:1px solid var(--border); }
+.site-header-inner { max-width:1200px; height:72px; margin:0 auto; padding:0 24px; display:flex; align-items:center; justify-content:space-between; }
+.site-logo img { display:block; height:36px; width:auto; }
+.site-nav { display:flex; align-items:center; gap:4px; }
+.site-nav a { color:var(--text); text-decoration:none; padding:8px 12px; border-radius:6px; font-size:13px; font-weight:600; }
+.site-nav a:hover { background:var(--surface2); color:var(--accent); }
+.site-nav .site-nav-cta { background:var(--accent); color:#fff; }
+.site-nav .site-nav-cta:hover { background:var(--accent2); color:#fff; }
 
 .page-header {
   background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);
@@ -138,6 +147,21 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
 .reveal { display: none; margin-top: 8px; }
 .reveal.show { display: block; }
 
+.advanced-inquiry { margin-bottom: 16px; }
+.advanced-inquiry summary {
+  cursor: pointer;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 20px;
+}
+.advanced-inquiry[open] summary { border-radius: 10px 10px 0 0; }
+.advanced-inquiry .section { margin: 0 0 16px; }
+.advanced-inquiry .section:first-of-type { border-radius: 0 0 10px 10px; }
+
 .btn-row { display: flex; gap: 12px; justify-content: center; margin-top: 20px; }
 .btn {
   padding: 12px 36px;
@@ -161,6 +185,9 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
   body { background: #fff; }
 }
 @media (max-width: 640px) {
+  .site-header-inner { padding:0 12px; }
+  .site-nav a { display:none; }
+  .site-nav .site-nav-cta { display:block; }
   .container { padding: 12px; }
   .page-header { padding: 16px 12px; }
   .form-row { grid-template-columns: 1fr; }
@@ -303,10 +330,24 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
 </head>
 <body>
 
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-logo" href="index.html"><img src="images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY CO.,LTD"></a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#products">Products</a>
+      <a href="cases.html">Cases</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="inquiry.html" class="site-nav-cta">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
 <div class="page-header">
   <div style="text-align:center;margin-bottom:6px;font-size:10px;opacity:.75;letter-spacing:2px;">WEIHAI ZHENGWEI MACHINERY CO., LTD.</div>
-  <h1 style="text-align:center;">Reactor Inquiry Checklist</h1>
-  <p style="text-align:center;">Please fill in as much detail as possible so we can provide an accurate quotation and technical solution.</p>
+  <h1 style="text-align:center;">Get a Technical Consultation &amp; Quote</h1>
+  <p style="text-align:center;">Share your contact details and the basics of your project. You can provide detailed engineering data now or after our first discussion.</p>
   <div class="badge" style="display:block;text-align:center;">📌 Fields marked with <span style="color:#fca5a5">●</span> are required</div>
 </div>
 
@@ -367,32 +408,52 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
           <input id="purpose" placeholder="e.g. New production line expansion / Equipment replacement / R&D project" name="purpose">
         </div>
       </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Product Interest</label>
+          <select id="productInterest" name="productInterest">
+            <option value="">— Select a product —</option>
+            <option>Industrial Reactor</option>
+            <option>Hydrogenation Reactor</option>
+            <option>Pressure Vessel</option>
+            <option>Laboratory or Pilot Reactor</option>
+            <option>Heat Exchanger or Storage Tank</option>
+            <option>Not sure — need a recommendation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Project Requirements</label>
+          <textarea id="projectRequirements" name="projectRequirements" placeholder="Describe the application, capacity or key requirements you already know."></textarea>
+        </div>
+      </div>
     </div>
   </div>
 
+  <details class="advanced-inquiry">
+    <summary>Already have technical specifications? Add detailed engineering data</summary>
   <!-- ═══════════ SECTION 2: Basic Specs ═══════════ -->
   <div class="section" id="sec-basic">
     <div class="section-head">
       <span class="icon">📐</span> 2. Basic Equipment Parameters
-      <span class="req req-must">Required</span>
+      <span class="req req-opt">Optional</span>
     </div>
     <div class="section-body">
-      <div class="info-box info-yellow">⚠️ These parameters are essential for an accurate quotation. Missing any may result in price deviation.</div>
+      <div class="info-box info-yellow">⚠️ For an initial review, provide the details you know. Final pressure and temperature feasibility depends on vessel volume and the complete process conditions.</div>
       <div class="form-row">
         <div class="form-group">
-          <label>Quantity <span class="must">*</span></label>
+          <label>Quantity</label>
           <input type="number" id="qty" min="1" value="1" name="qty">
           <div class="hint">units / sets</div>
         </div>
         <div class="form-group">
-          <label>Working Volume (L) <span class="must">*</span></label>
+          <label>Working Volume (L)</label>
           <input type="number" id="volume" placeholder="e.g. 5000" name="volume">
           <div class="hint">in Liters (L) — distinguish working volume from total volume</div>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Operating Temperature Range <span class="must">*</span></label>
+          <label>Operating Temperature Range</label>
           <div style="display:flex;gap:8px;align-items:center">
             <input type="number" id="tempMin" placeholder="Min" style="flex:1" name="tempMin">
             <span style="color:var(--muted)">~</span>
@@ -402,22 +463,22 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
           <div class="hint">If temperature cycling is required, please specify cycle count/period</div>
         </div>
         <div class="form-group">
-          <label>Operating Pressure <span class="must">*</span></label>
+          <label>Operating Pressure</label>
           <div style="display:flex;gap:8px;align-items:center">
             <input type="number" id="pressOp" placeholder="Operating pressure" step="0.1" style="flex:1" name="pressOp">
             <span style="white-space:nowrap">MPa (gauge)</span>
           </div>
-          <div class="hint">Positive for pressure; negative for vacuum (e.g. -0.1 MPa); 0 for atmospheric</div>
+          <div class="hint">Positive for pressure; negative for vacuum. Please provide volume as well; allowable ratings depend on vessel volume.</div>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
           <label>Design Pressure</label>
           <input type="number" id="pressDesign" placeholder="If you have a specific requirement" step="0.1" name="pressDesign">
-          <div class="hint">If unsure, we will recommend according to ASME/GB standards</div>
+          <div class="hint">If unsure, we will review the applicable project standard with you.</div>
         </div>
         <div class="form-group">
-          <label>Material Requirement <span class="must">*</span></label>
+          <label>Material Requirement</label>
           <select id="material" name="material">
             <option value="">— Select or describe —</option>
             <option value="Carbon Steel (Q235B/SA516-70)">Carbon Steel (Q235B / SA516-70)</option>
@@ -451,13 +512,13 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
   <div class="section" id="sec-media">
     <div class="section-head">
       <span class="icon">🧪</span> 3. Process Medium Conditions
-      <span class="req req-must">Required</span>
+      <span class="req req-opt">Optional</span>
     </div>
     <div class="section-body">
       <div class="info-box info-yellow">⚠️ Medium information directly affects material selection and seal type — it is the core factor for quotation accuracy.</div>
       <div class="form-row single">
         <div class="form-group">
-          <label>Medium Name / Main Components <span class="must">*</span></label>
+          <label>Medium Name / Main Components</label>
           <input id="mediaName" placeholder="e.g. Acetaminophen intermediate / Epichlorohydrin / Benzaldehyde glyceral" name="mediaName">
         </div>
       </div>
@@ -648,13 +709,13 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
   <div class="section" id="sec-std">
     <div class="section-head">
       <span class="icon">📋</span> 6. Manufacturing Standards &amp; Certification
-      <span class="req req-must">Required</span>
+      <span class="req req-opt">Optional</span>
     </div>
     <div class="section-body">
-      <div class="info-box info-yellow">⚠️ Different standards can cause 20%-40% price difference. Please choose according to your target market.</div>
+      <div class="info-box info-yellow">Choose a standard if your project requires one; otherwise, we can discuss the applicable requirement after the initial review.</div>
       <div class="form-row">
         <div class="form-group">
-          <label>Manufacturing Standard <span class="must">*</span></label>
+          <label>Manufacturing Standard</label>
           <select id="standard" name="standard">
             <option value="">— Select —</option>
             <option>ASME VIII Div.1 (American Society of Mechanical Engineers)</option>
@@ -707,13 +768,13 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
   <div class="section" id="sec-trade">
     <div class="section-head">
       <span class="icon">🚢</span> 7. Trade &amp; Delivery
-      <span class="req req-must">Required</span>
+      <span class="req req-opt">Optional</span>
     </div>
     <div class="section-body">
       <div class="info-box info-blue">💡 These details determine delivery lead time and shipping cost. Accurate filling avoids later changes.</div>
       <div class="form-row">
         <div class="form-group">
-          <label>Incoterms <span class="must">*</span></label>
+          <label>Incoterms</label>
           <select id="incoterms" name="incoterms">
             <option value="">— Select —</option>
             <option>FOB (Free On Board)</option>
@@ -753,14 +814,26 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
       </div>
     </div>
   </div>
+  </details>
 
   <!-- ═══════════ SUBMIT BUTTON ═══════════ -->
   <div class="btn-row no-print">
-    <button class="btn" type="submit">📩 Submit Design Intent</button>
+    <button class="btn" type="submit">📩 Submit Inquiry</button>
   </div>
 
 </div><!-- /container -->
 </form>
+
+<!-- CTA: simple intent -> contact page -->
+<div style="max-width:820px;margin:0 auto;padding:0 32px 40px;">
+  <div style="background:var(--blue-light);border:1px solid var(--blue-border);border-radius:8px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+    <div>
+      <strong style="font-size:14px;">Just a simple idea so far?</strong>
+      <p style="margin-top:4px;font-size:13px;color:var(--muted);">No need to fill in this whole data sheet. Tell us what you want to produce, the rough scale and how to reach you — our engineers will follow up and help you put together the technical detail.</p>
+    </div>
+    <a href="contact.html" style="display:inline-block;background:var(--surface);color:var(--accent);font-weight:600;font-size:13px;padding:10px 18px;border-radius:6px;text-decoration:none;border:1px solid var(--border2);white-space:nowrap;">Send a short message instead →</a>
+  </div>
+</div>
 
 <script>
 // Material selector reveal
@@ -769,7 +842,7 @@ document.getElementById('material').addEventListener('change', function() {
 });
 
 function validateForm() {
-  const mustHave = ['country','volume','tempMin','tempMax','pressOp','material','mediaName','standard','incoterms','company','contact','email','whatsapp'];
+  const mustHave = ['company','country','contact','email','whatsapp'];
   let valid = true;
   mustHave.forEach(id => {
     const el = document.getElementById(id);
@@ -788,6 +861,9 @@ function validateForm() {
   }
   return valid;
 }
+document.getElementById('inquiryForm').addEventListener('submit', function(event) {
+  if (!validateForm()) event.preventDefault();
+});
 </script>
 
 <!-- FOOTER -->
