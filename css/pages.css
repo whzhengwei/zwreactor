@@ -501,8 +501,8 @@
 
 .case-detail-img {
   width: 100%;
-  height: 400px;
-  object-fit: cover;
+  height: auto;
+  display: block;
   border-radius: var(--radius-lg);
   margin-bottom: 32px;
 }
@@ -876,7 +876,7 @@
   .contact-grid { grid-template-columns: 1fr; }
   .form-row { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
-  .case-detail-img { height: 220px; }
+  .case-detail-img { height: auto; }
   .process-step { grid-template-columns: 1fr; }
   .step-num { width: 48px; height: 48px; font-size: 1rem; }
   .product-showcase { grid-template-columns: 1fr; gap: 32px; }
@@ -897,7 +897,7 @@
     font-size: 16px; /* prevents iOS zoom on focus */
     padding: 14px 16px;
   }
-  .case-detail-img { height: 220px; }
+  .case-detail-img { height: auto; }
   /* Ensure dropdowns work on touch */
   .nav-dropdown.open > .dropdown-menu {
     display: block !important;
