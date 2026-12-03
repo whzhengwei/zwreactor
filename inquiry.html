@@ -150,13 +150,30 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
 .advanced-inquiry { margin-bottom: 16px; }
 .advanced-inquiry summary {
   cursor: pointer;
-  background: var(--surface2);
-  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--blue-light);
+  border: 1px solid var(--blue-border);
   border-radius: 10px;
-  color: var(--text);
-  font-size: 14px;
+  color: var(--accent2);
+  font-size: 15px;
   font-weight: 700;
-  padding: 14px 20px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 5px rgba(37, 99, 235, 0.15);
+}
+.advanced-inquiry summary:hover { background: var(--blue-light); border-color: var(--accent); }
+.advanced-inquiry summary .hand {
+  font-size: 18px;
+  line-height: 1;
+  animation: hand-nudge 1.6s ease-in-out infinite;
+}
+@keyframes hand-nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(7px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .advanced-inquiry summary .hand { animation: none; }
 }
 .advanced-inquiry[open] summary { border-radius: 10px 10px 0 0; }
 .advanced-inquiry .section { margin: 0 0 16px; }
@@ -430,7 +447,7 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
   </div>
 
   <details class="advanced-inquiry">
-    <summary>Already have technical specifications? Add detailed engineering data</summary>
+    <summary><span class="hand">👉</span>Already have technical specifications? Add detailed engineering data</summary>
   <!-- ═══════════ SECTION 2: Basic Specs ═══════════ -->
   <div class="section" id="sec-basic">
     <div class="section-head">
