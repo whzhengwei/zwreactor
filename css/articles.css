@@ -247,9 +247,6 @@ tr:nth-child(even) td { background: var(--surface); }
 /* links list */
 .link-list { list-style: disc; padding-left: 1.5rem; line-height: 2; }
 
-/* cover image */
-.cover-image { width: 100%; height: auto; border-radius: var(--radius-lg); margin: 20px 0; box-shadow: var(--shadow); }
-
 /* CTA */
 .cta-box, .cta-section {
   background: var(--hull);
