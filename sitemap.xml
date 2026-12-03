@@ -110,12 +110,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/cases/high-temperature-mesophase</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://zhengweireactor.com/cases/kazakhstan</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -160,6 +154,12 @@
   <url>
     <loc>https://zhengweireactor.com/cases/polymerization</loc>
     <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/cases/high-temperature-mesophase</loc>
+    <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -292,6 +292,12 @@
   <url>
     <loc>https://zhengweireactor.com/products/storage-tank</loc>
     <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/products/pressure-vessel</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
