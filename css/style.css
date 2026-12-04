@@ -1237,3 +1237,38 @@ ul { list-style: none; }
   .section { padding: 24px 0; }
   body { font-size: 12pt; color: #000; }
 }
+
+/* ===== Language switcher (added for /es/ /ru/ directory localization) ===== */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  margin-left: 8px;
+  padding-left: 10px;
+  border-left: 1px solid var(--gray-200, #e2e6ea);
+}
+.lang-link {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--steel);
+  padding: 6px 7px;
+  border-radius: var(--radius, 4px);
+  text-decoration: none;
+  transition: all var(--transition, .2s);
+}
+.lang-link:hover { color: var(--hull, #123); background: var(--gray-100, #f3f5f7); }
+.lang-link[aria-current="true"] { color: var(--hull, #123); background: var(--gray-100, #f3f5f7); box-shadow: inset 0 -2px 0 var(--copper, #b87333); }
+
+@media (max-width: 768px) {
+  .lang-switch {
+    display: flex;
+    margin: 16px 0 0;
+    padding: 14px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--gray-100, #eee);
+  }
+  .lang-link { font-size: 0.9rem; padding: 10px 14px; }
+}

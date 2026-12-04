@@ -33,6 +33,39 @@ That's the entire deploy pipeline. Nothing else to do.
 - `googled73e7083324f5755.html` = Google Search Console verification file —
   keep at site root; never add tracking code to it.
 
+## Localized landing pages (`/es/`, `/ru/`)
+
+Directory-style i18n — no subdomains. One page per locale, generated, never hand-edited:
+
+| URL | File | Role |
+|---|---|---|
+| `/` | `index.html` | English entry (canonical for the triad) |
+| `/es/` | `es/index.html` | Spanish Google-Ads landing page |
+| `/ru/` | `ru/index.html` | Russian Google-Ads landing page |
+| `/es/thanks`, `/ru/thanks` | `es/thanks.html`, `ru/thanks.html` | localized thank-you + conversion event |
+
+Rebuild after editing copy:
+
+```bash
+python scripts/build_lp.py      # regenerates es/ ru/ + refreshes homepage hreflang
+python scripts/i18n_sitemap.py  # (only for the full-site variant, not used today)
+```
+
+Rules these pages must keep (checked by `scripts/check_lp.py`):
+
+- `<html lang="es|ru">`, absolute asset paths (`/css/`, `/images/`) — relative paths
+  break under `/es/...` depth.
+- `rel=canonical` points at **itself** (`/es/`), never at the English page.
+- Every page of the triad carries the same four `hreflang` links
+  (en / es / ru / x-default→English). One-sided hreflang is ignored by Google.
+- Nav language switcher (`EN ES RU`) with `aria-current` on the active one.
+- Forms post to Web3Forms and redirect to `/es/thanks` / `/ru/thanks`; GTM conversion
+  wiring is documented in `docs/GTM-ES-RU-conversion.md`.
+
+Full-site localization (57 pages × 2 locales) is already translated and cached in
+`scripts/i18n_cache/{es,ru}.json`; run `python scripts/i18n_build.py build` when the
+whole site should go multilingual.
+
 ## Post-push self-check
 
 `.github/workflows/site-check.yml` runs after every push: waits for the
