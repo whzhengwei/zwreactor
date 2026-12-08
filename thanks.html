@@ -10,18 +10,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-KPMX873K');</script>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager -->
-<!-- Google Analytics 4 -->
-<script async src='https://www.googletagmanager.com/gtag/js?id=G-J3QZHZ6D67'></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-J3QZHZ6D67', {
-    'send_page_view': true,
-    'linker': { 'domains': ['zhengweireactor.com'] }
-  });
-</script>
-<!-- End Google Analytics 4 -->
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -32,13 +20,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <!-- End Microsoft Clarity -->
 <!-- Lead conversion event: fires when a form (contact/inquiry) successfully redirects here -->
-<script>
-  gtag('event', 'generate_lead', {
-    'page_location': location.pathname,
-    'page_title': document.title,
-    'form_type': new URLSearchParams(location.search).get('src') || 'unknown'
-  });
-</script>
 
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -89,6 +70,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cta-row { flex-direction: column; }
 }
 </style>
+<script>
+  // Lead conversion: fires when a form (contact/inquiry) redirects here.
+  // Routed through the GA4 / Ads tags configured in the GTM container.
+  dataLayer.push({
+    'event': 'generate_lead',
+    'page_location': location.pathname,
+    'page_title': document.title,
+    'form_type': new URLSearchParams(location.search).get('src') || 'unknown'
+  });
+</script>
 </head>
 <body>
 
