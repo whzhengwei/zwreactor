@@ -7,6 +7,33 @@ from markets_lib import HEAD_SCRIPTS, BASE, ORG
 ZW = r"D:\zw"
 P = "../"   # es/index.html 位于一级子目录
 
+PRODUCT_NAMES = {
+    "es": {
+        "industrial-reactor": "Reactor industrial",
+        "hydrogenation-reactor": "Reactor de hidrogenación",
+        "non-ferrous-reactor": "Reactor de aleaciones especiales",
+        "pilot-reactor": "Reactor piloto",
+        "lab-reactor": "Reactor de laboratorio",
+        "lift-flip-reactor": "Reactor basculante",
+        "reactor-system": "Sistema de reactor completo",
+        "heat-exchanger": "Intercambiador de calor",
+        "storage-tank": "Tanque de almacenamiento",
+        "pressure-vessel": "Recipiente a presión",
+    },
+    "ru": {
+        "industrial-reactor": "Промышленный реактор",
+        "hydrogenation-reactor": "Реактор гидрирования",
+        "non-ferrous-reactor": "Реактор из специальных сплавов",
+        "pilot-reactor": "Пилотный реактор",
+        "lab-reactor": "Лабораторный реактор",
+        "lift-flip-reactor": "Опрокидывающийся реактор",
+        "reactor-system": "Комплектная реакторная система",
+        "heat-exchanger": "Теплообменник",
+        "storage-tank": "Резервуар хранения",
+        "pressure-vessel": "Сосуд под давлением",
+    },
+}
+
 NAV_LABELS = {
     "es": dict(home="Inicio", about="Nosotros", cert="Certificaciones", products="Productos",
                cases="Casos", industries="Sectores", markets="Mercados", services="Servicios",
@@ -39,6 +66,12 @@ PRODUCT_SLUGS = [("products/industrial-reactor.html", "industrial"),
 
 def build_nav(lang):
     L = NAV_LABELS[lang]
+    N = PRODUCT_NAMES[lang]
+    dd_items = "\n".join(
+        f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
+        for slug in ["industrial-reactor", "hydrogenation-reactor", "non-ferrous-reactor",
+                     "pilot-reactor", "lab-reactor", "lift-flip-reactor",
+                     "reactor-system", "heat-exchanger", "storage-tank", "pressure-vessel"])
     cur = 'aria-current="true"' 
     return f"""<header class="header" id="header">
   <div class="container header-inner">
@@ -53,16 +86,7 @@ def build_nav(lang):
       <div class="nav-dropdown">
         <a href="#products" class="nav-link">{L['products']}</a>
         <ul class="dropdown-menu">
-          <li><a href="{P}products/industrial-reactor.html">Industrial Reactor</a></li>
-          <li><a href="{P}products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
-          <li><a href="{P}products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
-          <li><a href="{P}products/pilot-reactor.html">Pilot Scale Reactor</a></li>
-          <li><a href="{P}products/lab-reactor.html">Laboratory Reactor</a></li>
-          <li><a href="{P}products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
-          <li><a href="{P}products/reactor-system.html">Complete Reactor System</a></li>
-          <li><a href="{P}products/heat-exchanger.html">Heat Exchanger</a></li>
-          <li><a href="{P}products/storage-tank.html">Storage Tank</a></li>
-          <li><a href="{P}products/pressure-vessel.html">Pressure Vessel</a></li>
+{dd_items}
         </ul>
       </div>
       <a href="{P}cases.html" class="nav-link">{L['cases']}</a>
@@ -80,6 +104,12 @@ def build_nav(lang):
 
 def build_footer(lang):
     L = FOOTER_LABELS[lang]
+    N = PRODUCT_NAMES[lang]
+    ft_items = "\n".join(
+        f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
+        for slug in ["industrial-reactor", "hydrogenation-reactor", "non-ferrous-reactor",
+                     "pilot-reactor", "lab-reactor", "reactor-system",
+                     "heat-exchanger", "storage-tank"])
     return f"""<footer class="footer">
   <div class="container">
     <div class="footer-grid">
@@ -90,14 +120,7 @@ def build_footer(lang):
       <div class="footer-col">
         <h4>{L['products']}</h4>
         <ul>
-          <li><a href="{P}products/industrial-reactor.html">Industrial Reactor</a></li>
-          <li><a href="{P}products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
-          <li><a href="{P}products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
-          <li><a href="{P}products/pilot-reactor.html">Pilot Scale Reactor</a></li>
-          <li><a href="{P}products/lab-reactor.html">Laboratory Reactor</a></li>
-          <li><a href="{P}products/reactor-system.html">Complete Reactor System</a></li>
-          <li><a href="{P}products/heat-exchanger.html">Heat Exchanger</a></li>
-          <li><a href="{P}products/storage-tank.html">Storage Tank</a></li>
+{ft_items}
         </ul>
       </div>
       <div class="footer-col">
