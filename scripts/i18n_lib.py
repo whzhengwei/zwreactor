@@ -1,0 +1,186 @@
+# -*- coding: utf-8 -*-
+"""按英文站版式重建 /es/ 与 /ru/ 落地页（含 thanks），并修正单位/牌号/口径错误。"""
+import io, os, sys, json, re
+sys.path.insert(0, r"D:\zw\scripts")
+from markets_lib import HEAD_SCRIPTS, BASE, ORG
+
+ZW = r"D:\zw"
+P = "../"   # es/index.html 位于一级子目录
+
+NAV_LABELS = {
+    "es": dict(home="Inicio", about="Nosotros", cert="Certificaciones", products="Productos",
+               cases="Casos", industries="Sectores", markets="Mercados", services="Servicios",
+               contact="Contacto", cta="Solicitar cotización", active="home"),
+    "ru": dict(home="Главная", about="О компании", cert="Сертификаты", products="Продукция",
+               cases="Проекты", industries="Отрасли", markets="Рынки", services="Услуги",
+               contact="Контакты", cta="Запросить предложение", active="home"),
+}
+
+FOOTER_LABELS = {
+    "es": dict(products="Productos", company="Empresa", contact="Contacto",
+               about="Nosotros", cert="Certificaciones", cases="Casos", industries="Sectores",
+               markets="Mercados", services="Servicios", kb="Base de conocimiento",
+               privacy="Política de privacidad", terms="Términos"),
+    "ru": dict(products="Продукция", company="Компания", contact="Контакты",
+               about="О компании", cert="Сертификаты", cases="Проекты", industries="Отрасли",
+               markets="Рынки", services="Услуги", kb="База знаний",
+               privacy="Политика конфиденциальности", terms="Условия"),
+}
+
+PRODUCT_SLUGS = [("products/industrial-reactor.html", "industrial"),
+                 ("products/hydrogenation-reactor.html", "hydrogenation"),
+                 ("products/non-ferrous-reactor.html", "nonferrous"),
+                 ("products/pilot-reactor.html", "pilot"),
+                 ("products/lab-reactor.html", "lab"),
+                 ("products/reactor-system.html", "system"),
+                 ("products/heat-exchanger.html", "heatex"),
+                 ("products/storage-tank.html", "tank")]
+
+
+def build_nav(lang):
+    L = NAV_LABELS[lang]
+    cur = 'aria-current="true"' 
+    return f"""<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="{P}index.html" class="logo"><img class="logo-img" src="{P}images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="{P}index.html" class="nav-link">{L['home']}</a>
+      <div class="nav-dropdown">
+        <a href="{P}about.html" class="nav-link">{L['about']}</a>
+        <a href="{P}certificates.html" class="nav-link">{L['cert']}</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="#products" class="nav-link">{L['products']}</a>
+        <ul class="dropdown-menu">
+          <li><a href="{P}products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="{P}products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="{P}products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="{P}products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="{P}products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="{P}products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
+          <li><a href="{P}products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="{P}products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="{P}products/storage-tank.html">Storage Tank</a></li>
+          <li><a href="{P}products/pressure-vessel.html">Pressure Vessel</a></li>
+        </ul>
+      </div>
+      <a href="{P}cases.html" class="nav-link">{L['cases']}</a>
+      <a href="{P}industries.html" class="nav-link">{L['industries']}</a>
+      <a href="{P}markets.html" class="nav-link">{L['markets']}</a>
+      <a href="{P}services.html" class="nav-link">{L['services']}</a>
+      <a href="{P}contact.html" class="nav-link">{L['contact']}</a>
+      <a href="#quote" class="nav-link nav-cta">{L['cta']}</a>
+      <div class="lang-switch" role="group" aria-label="Language selector"><a href="/" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/" hreflang="es" lang="es" class="lang-link"{cur if lang=='es' else ''}>ES</a><a href="/ru/" hreflang="ru" lang="ru" class="lang-link"{cur if lang=='ru' else ''}>RU</a></div>
+    </nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>"""
+
+
+def build_footer(lang):
+    L = FOOTER_LABELS[lang]
+    return f"""<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="{P}index.html" class="footer-logo"><img src="{P}images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY CO.,LTD" style="height:40px;"></a>
+        <p>{"Weihai Zhengwei Machinery Co., Ltd. se fundó en 2004. Durante más de 20 años hemos diseñado y fabricado reactores con acoplamiento magnético y equipos de proceso completos. Cada equipo se calcula para su medio, temperatura y presión, no es un producto de catálogo." if lang=='es' else "Weihai Zhengwei Machinery Co., Ltd. основана в 2004 году. Более 20 лет мы проектируем и изготавливаем реакторы с магнитной муфтой и комплектное технологическое оборудование. Каждый аппарат рассчитывается под вашу среду, температуру и давление, а не берётся из каталога."}</p>
+      </div>
+      <div class="footer-col">
+        <h4>{L['products']}</h4>
+        <ul>
+          <li><a href="{P}products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="{P}products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="{P}products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="{P}products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="{P}products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="{P}products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="{P}products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="{P}products/storage-tank.html">Storage Tank</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>{L['company']}</h4>
+        <ul>
+          <li><a href="{P}about.html">{L['about']}</a></li>
+          <li><a href="{P}certificates.html">{L['cert']}</a></li>
+          <li><a href="{P}cases.html">{L['cases']}</a></li>
+          <li><a href="{P}industries.html">{L['industries']}</a></li>
+          <li><a href="{P}markets.html">{L['markets']}</a></li>
+          <li><a href="{P}services.html">{L['services']}</a></li>
+          <li><a href="{P}articles.html">{L['kb']}</a></li>
+          <li><a href="{P}contact.html">{L['contact']}</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>{L['contact']}</h4>
+        <address>
+          <p>Zaobu Industrial Park, Gushan Town,<br>Weihai Economic &amp; Technological Development Zone,<br>Shandong Province, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>&#128201; Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2004&ndash;2026 WEIHAI ZHENGWEI MACHINERY CO.,LTD. {"Todos los derechos reservados." if lang=='es' else "Все права защищены."} | <a href="{P}privacy-policy.html" style="color:var(--copper-light);text-decoration:none;">{L['privacy']}</a> | <a href="{P}terms.html" style="color:var(--copper-light);text-decoration:none;">{L['terms']}</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="{P}js/main.js"></script>"""
+
+
+def wrap(lang, meta, body, schema_extra=""):
+    path = meta.get("path", "")
+    sfx = ("/" + path) if path else "/"
+    en_url = BASE + sfx
+    alt = [("en", en_url), ("es", f"{BASE}/es" + sfx), ("ru", f"{BASE}/ru" + sfx)]
+    alt_html = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in alt)
+    alt_html += f'\n<link rel="alternate" hreflang="x-default" href="{en_url}">'
+    canon = (f"{BASE}/es" + sfx) if lang == "es" else (f"{BASE}/ru" + sfx)
+    robots = 'noindex, follow' if meta.get("noindex") else 'index, follow'
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+{HEAD_SCRIPTS}
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{meta['title']}</title>
+<meta name="description" content="{meta['desc']}">
+<meta name="author" content="{ORG}">
+<meta name="robots" content="{robots}">
+<link rel="canonical" href="{canon}">
+{alt_html}
+<meta property="og:title" content="{meta['title']}">
+<meta property="og:description" content="{meta['desc']}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{canon}">
+<meta property="og:image" content="{BASE}/images/hero.jpg">
+<meta property="og:locale" content="{'es_ES' if lang=='es' else 'ru_RU'}">
+<link rel="stylesheet" href="{P}css/style.css">
+<link rel="stylesheet" href="{P}css/pages.css">
+<script type="application/ld+json">
+{json.dumps(meta['schema'], ensure_ascii=False, indent=1)}
+</script>
+{schema_extra}
+</head>
+<body>
+
+{build_nav(lang)}
+
+{body}
+
+{build_footer(lang)}
+</body>
+</html>
+"""
+
+
+def write(rel, html):
+    p = os.path.join(ZW, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    io.open(p, "w", encoding="utf-8", newline="\r\n").write(html)
+    body = html.split("<body>")[1]
+    print(f"  -> {rel}  {len(html)}B  ~{len(re.sub(r'<[^>]+>',' ',body).split())} words")
