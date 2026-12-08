@@ -24,10 +24,12 @@ body = f"""<!-- 1. LANDSCAPE -->
     <div class="section-header">
       <p class="section-eyebrow">Regional Landscape</p>
       <h2 class="section-title">The GCC Buys Reactors Inside a Vendor-Qualification System, Not From a Catalogue</h2>
-      <p class="section-desc">The Middle East is the largest reactor market within reach, and the one with the highest entry cost. Understanding who is allowed to supply is more important here than understanding what is being bought.</p>
+      <p class="section-desc">The GCC and the wider Middle East form the largest reactor market within reach, and the one with the highest entry cost. Understanding who is allowed to supply matters more here than understanding what is being bought.</p>
     </div>
 
     <p>The demand is real and it is broad. Downstream petrochemical expansion in Saudi Arabia and the UAE, ammonia and urea capacity in Saudi Arabia, Qatar and Oman, lube-oil blending and re-refining, desalination and water-treatment chemical dosing, bitumen and asphalt processing, and now blue-hydrogen and blue-ammonia studies that will convert into vessels in a few years. Every one of those needs reaction, mixing and heat-transfer vessels.</p>
+
+    <p>The same territory is filed as West Asia in the UN geoscheme and as the Middle East in every tendering document you will receive. The procurement language is GCC, and that is where the requirements live.</p>
 
     <p>What makes the region different is the gate. Large projects are procured through licensed EPC contractors against client-approved vendor lists. Saudi Aramco suppliers go through 9COM registration; ADNOC operates its own supplier qualification plus an In-Country Value programme that rewards local content; Saudi Arabia runs IKTVA along the same principle. An ASME U-stamp is the normal minimum for anything code-regulated. None of that is negotiable by price.</p>
 
@@ -185,14 +187,14 @@ cta = cta_block(
 
 page("middle-east",
      dict(
-         title="Reactors for the Middle East &mdash; Projects, Codes &amp; Vendor Qualification | WEIHAI ZHENGWEI",
-         desc="Reactor supply for GCC plants: downstream petrochemical, ammonia and urea support equipment, water treatment and hydrogen studies. 50L-20,000L, to 10 MPa, ASME VIII Div.1 design. Honest note on U-stamp and vendor pre-qualification.",
-         kw="reactor supplier Middle East, chemical reactor Saudi Arabia, pressure vessel UAE, hydrogenation reactor GCC, reactor manufacturer Gulf, ASME reactor supplier",
-         og_title="Reactors for the Middle East &mdash; Projects, Codes &amp; Vendor Qualification",
-         og_desc="GCC reactor configurations, the three compliance hurdles (design approval, customs conformity, vendor pre-qualification), and an honest capability boundary.",
+         title="Reactors for the GCC &amp; Middle East | WEIHAI ZHENGWEI",
+         desc="Reactor supply for the GCC and the wider Middle East: downstream petrochemical, ammonia and urea support equipment, water treatment and hydrogen studies. 50L-20,000L, to 10 MPa, ASME VIII Div.1 design. Honest note on U-stamp and vendor pre-qualification.",
+         kw="reactor supplier GCC, reactor supplier Middle East, reactor supplier West Asia, GCC approved vendor reactor, chemical reactor Saudi Arabia, pressure vessel UAE, hydrogenation reactor GCC, reactor manufacturer Gulf, ASME reactor supplier",
+         og_title="Reactors for the GCC and the Middle East &mdash; Projects, Codes &amp; Vendor Qualification",
+         og_desc="GCC and Middle East reactor configurations, the three compliance hurdles (design approval, customs conformity, vendor pre-qualification), and an honest capability boundary.",
          og_img="prod-industrial.webp",
-         h1="Reactors for the Middle East",
-         lede="Downstream petrochemical, ammonia and urea support equipment, water treatment and hydrogen studies. Regional configurations, the compliance path that actually gates supply, and the boundary of what we can certify.",
+         h1="Reactors for the GCC and the Middle East",
+         lede="Downstream petrochemical, ammonia and urea support equipment, water treatment and hydrogen studies across the Gulf and the wider Middle East. Regional configurations, the compliance path that actually gates supply, and the boundary of what we can certify.",
          faq=faq, faq_schema=faq_schema(faq),
      ),
      [{"name": "Markets", "abs": "https://zhengweireactor.com/markets", "rel": "../markets.html"},

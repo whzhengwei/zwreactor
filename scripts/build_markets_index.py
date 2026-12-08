@@ -63,7 +63,7 @@ html = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="keywords" content="reactor supplier by country, chemical reactor Southeast Asia, pressure vessel Middle East, reactor Kazakhstan, reactor Mexico, reactor Russia">
+<meta name="keywords" content="reactor supplier by country, chemical reactor Southeast Asia, pressure vessel Middle East, GCC approved vendor, reactor Kazakhstan, reactor Mexico, reactor Russia">
 <meta name="author" content="{ORG}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{url}">
