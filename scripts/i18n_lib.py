@@ -5,7 +5,8 @@ sys.path.insert(0, r"D:\zw\scripts")
 from markets_lib import HEAD_SCRIPTS, BASE, ORG
 
 ZW = r"D:\zw"
-P = "../"   # es/index.html 位于一级子目录
+P = "../"
+_P = P
 
 PRODUCT_NAMES = {
     "es": {
@@ -64,15 +65,21 @@ PRODUCT_SLUGS = [("products/industrial-reactor.html", "industrial"),
                  ("products/storage-tank.html", "tank")]
 
 
-def build_nav(lang):
+def build_nav(lang, prefix=None, switch=None):
     L = NAV_LABELS[lang]
     N = PRODUCT_NAMES[lang]
+    P = prefix if prefix is not None else _P
     dd_items = "\n".join(
         f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
         for slug in ["industrial-reactor", "hydrogenation-reactor", "non-ferrous-reactor",
                      "pilot-reactor", "lab-reactor", "lift-flip-reactor",
                      "reactor-system", "heat-exchanger", "storage-tank", "pressure-vessel"])
-    cur = 'aria-current="true"' 
+    cur = 'aria-current="true"'
+    SW = switch or {"en": "/", "es": "/es/", "ru": "/ru/"}
+    sw_html = "".join(
+        f'<a href="{SW[c]}" hreflang="{c}" lang="{c}" class="lang-link"'
+        + (' aria-current="true"' if c == lang else '') + f'>{c.upper()}</a>'
+        for c in SW)
     return f"""<header class="header" id="header">
   <div class="container header-inner">
     <a href="{P}index.html" class="logo"><img class="logo-img" src="{P}images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY CO.,LTD"></a>
@@ -95,16 +102,17 @@ def build_nav(lang):
       <a href="{P}services.html" class="nav-link">{L['services']}</a>
       <a href="{P}contact.html" class="nav-link">{L['contact']}</a>
       <a href="#quote" class="nav-link nav-cta">{L['cta']}</a>
-      <div class="lang-switch" role="group" aria-label="Language selector"><a href="/" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/" hreflang="es" lang="es" class="lang-link"{cur if lang=='es' else ''}>ES</a><a href="/ru/" hreflang="ru" lang="ru" class="lang-link"{cur if lang=='ru' else ''}>RU</a></div>
+      <div class="lang-switch" role="group" aria-label="Language selector">{sw_html}</div>
     </nav>
 <div class="nav-backdrop"></div>
   </div>
 </header>"""
 
 
-def build_footer(lang):
+def build_footer(lang, prefix=None):
     L = FOOTER_LABELS[lang]
     N = PRODUCT_NAMES[lang]
+    P = prefix if prefix is not None else _P
     ft_items = "\n".join(
         f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
         for slug in ["industrial-reactor", "hydrogenation-reactor", "non-ferrous-reactor",
@@ -154,7 +162,7 @@ def build_footer(lang):
 <script src="{P}js/main.js"></script>"""
 
 
-def wrap(lang, meta, body, schema_extra=""):
+def wrap(lang, meta, body, schema_extra="", prefix=None, switch=None):
     path = meta.get("path", "")
     sfx = ("/" + path) if path else "/"
     en_url = BASE + sfx
@@ -182,8 +190,8 @@ def wrap(lang, meta, body, schema_extra=""):
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{BASE}/images/hero.jpg">
 <meta property="og:locale" content="{'es_ES' if lang=='es' else 'ru_RU'}">
-<link rel="stylesheet" href="{P}css/style.css">
-<link rel="stylesheet" href="{P}css/pages.css">
+<link rel="stylesheet" href="{prefix if prefix is not None else _P}css/style.css">
+<link rel="stylesheet" href="{prefix if prefix is not None else _P}css/pages.css">
 <script type="application/ld+json">
 {json.dumps(meta['schema'], ensure_ascii=False, indent=1)}
 </script>
@@ -191,11 +199,11 @@ def wrap(lang, meta, body, schema_extra=""):
 </head>
 <body>
 
-{build_nav(lang)}
+{build_nav(lang, prefix, switch)}
 
 {body}
 
-{build_footer(lang)}
+{build_footer(lang, prefix)}
 </body>
 </html>
 """
