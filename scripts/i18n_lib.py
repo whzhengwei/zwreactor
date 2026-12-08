@@ -8,6 +8,19 @@ ZW = r"D:\zw"
 P = "../"
 _P = P
 
+EN_NAMES = {
+    "industrial-reactor": "Industrial Reactor",
+    "hydrogenation-reactor": "Hydrogenation Reactor",
+    "non-ferrous-reactor": "Non-Ferrous Metal Reactor",
+    "pilot-reactor": "Pilot Scale Reactor",
+    "lab-reactor": "Laboratory Reactor",
+    "lift-flip-reactor": "Lift &amp; Flip Reactor",
+    "reactor-system": "Complete Reactor System",
+    "heat-exchanger": "Heat Exchanger",
+    "storage-tank": "Storage Tank",
+    "pressure-vessel": "Pressure Vessel",
+}
+
 PRODUCT_NAMES = {
     "es": {
         "industrial-reactor": "Reactor industrial",
@@ -65,9 +78,9 @@ PRODUCT_SLUGS = [("products/industrial-reactor.html", "industrial"),
                  ("products/storage-tank.html", "tank")]
 
 
-def build_nav(lang, prefix=None, switch=None):
+def build_nav(lang, prefix=None, switch=None, local_products=True):
     L = NAV_LABELS[lang]
-    N = PRODUCT_NAMES[lang]
+    N = PRODUCT_NAMES[lang] if local_products else EN_NAMES
     P = prefix if prefix is not None else _P
     dd_items = "\n".join(
         f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
@@ -109,9 +122,9 @@ def build_nav(lang, prefix=None, switch=None):
 </header>"""
 
 
-def build_footer(lang, prefix=None):
+def build_footer(lang, prefix=None, local_products=True):
     L = FOOTER_LABELS[lang]
-    N = PRODUCT_NAMES[lang]
+    N = PRODUCT_NAMES[lang] if local_products else EN_NAMES
     P = prefix if prefix is not None else _P
     ft_items = "\n".join(
         f'          <li><a href="{P}products/{slug}.html">{N[slug]}</a></li>'
@@ -162,7 +175,7 @@ def build_footer(lang, prefix=None):
 <script src="{P}js/main.js"></script>"""
 
 
-def wrap(lang, meta, body, schema_extra="", prefix=None, switch=None):
+def wrap(lang, meta, body, schema_extra="", prefix=None, switch=None, local_products=True):
     path = meta.get("path", "")
     sfx = ("/" + path) if path else "/"
     en_url = BASE + sfx
@@ -199,11 +212,11 @@ def wrap(lang, meta, body, schema_extra="", prefix=None, switch=None):
 </head>
 <body>
 
-{build_nav(lang, prefix, switch)}
+{build_nav(lang, prefix, switch, local_products)}
 
 {body}
 
-{build_footer(lang, prefix)}
+{build_footer(lang, prefix, local_products)}
 </body>
 </html>
 """

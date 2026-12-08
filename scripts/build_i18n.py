@@ -376,14 +376,14 @@ def thanks_body(lang):
 
 if __name__ == "__main__":
     print("ES:")
-    write("es/index.html", wrap("es", es_meta, es_body, faq_schema_script(es_faq_items)))
+    write("es/index.html", wrap("es", es_meta, es_body, faq_schema_script(es_faq_items), local_products=False))
     write("es/thanks.html", wrap("es", dict(
         title="Solicitud recibida | WEIHAI ZHENGWEI",
         desc="Su consulta ha sido recibida. Un ingeniero revisará las condiciones del proceso y responderá en dos días hábiles.",
-        schema=es_org, noindex=True, path="thanks"), thanks_body("es")))
+        schema=es_org, noindex=True, path="thanks"), thanks_body("es"), local_products=False))
     print("RU:")
-    write("ru/index.html", wrap("ru", ru_meta, ru_body, faq_schema_script(ru_faq_items)))
+    write("ru/index.html", wrap("ru", ru_meta, ru_body, faq_schema_script(ru_faq_items), local_products=False))
     write("ru/thanks.html", wrap("ru", dict(
         title="Запрос получен | WEIHAI ZHENGWEI",
         desc="Заявка получена. Инженер проверит параметры процесса и ответит в течение двух рабочих дней.",
-        schema=ru_org, noindex=True, path="thanks"), thanks_body("ru")))
+        schema=ru_org, noindex=True, path="thanks"), thanks_body("ru"), local_products=False))
