@@ -22,6 +22,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   });
 </script>
 <!-- End Google Analytics 4 -->
+<script>
+  // 转化事件：落地页表单提交后由 /thanks?src=... 触发
+  gtag('event', 'generate_lead', {
+    'page_location': location.pathname,
+    'page_title': document.title,
+    'form_type': new URLSearchParams(location.search).get('src') || 'unknown'
+  });
+</script>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
