@@ -19,7 +19,7 @@ A page is not finished until both are true:
 
 ---
 
-## Page inventory (67 HTML pages)
+## Page inventory (69 HTML pages)
 
 ### Top level (16)
 
@@ -45,9 +45,11 @@ A page is not finished until both are true:
 
 `industrial-reactor`, `hydrogenation-reactor`, `non-ferrous-reactor`, `pilot-reactor`, `lab-reactor`, `lift-flip-reactor`, `reactor-system`, `heat-exchanger`, `storage-tank`, `pressure-vessel`, `nylon66-resin-reactor`
 
-### Industries (5)
+### Industries (6)
 
-`agrochemical`, `chemical`, `food`, `petrochemical`, `pharmaceutical`
+`agrochemical`, `chemical`, `ethanol-sugar`, `food`, `petrochemical`, `pharmaceutical`
+
+`industries/ethanol-sugar` was added 2026-12-09 for the distillery, molasses and ethanol-plant ad cluster. It reuses the shared industry template, links to `cases/alcohol-distillation`, and is linked from the `industries.html` grid and `sitemap.xml`.
 
 ### Cases (11)
 
@@ -99,10 +101,10 @@ Product names in the nav and footer are deliberately **English** on the `es/` an
 
 | Component | Where it lives | Notes |
 |---|---|---|
-| Google Tag Manager `GTM-KPMX873K` | Hardcoded, all 67 pages | Loader in `<head>`, `<noscript>` iframe in `<body>` |
+| Google Tag Manager `GTM-KPMX873K` | Hardcoded, all 69 pages | Loader in `<head>`, `<noscript>` iframe in `<body>` |
 | GA4 `G-J3QZHZ6D67` | **Inside the GTM container only** | The hardcoded `gtag.js` block was removed on 2026-12-08 — it was counting every page view twice |
 | Google Ads `AW-18541590627` | Inside the GTM container | Conversion tracking lives here, not in the pages |
-| Microsoft Clarity `zp4pd57n2j` | Hardcoded, all 67 pages | Not in GTM |
+| Microsoft Clarity `zp4pd57n2j` | Hardcoded, all 69 pages | Not in GTM |
 | `generate_lead` | `thanks`, `es/thanks`, `ru/thanks` | `dataLayer.push`, picked up by the GA4 tag in GTM; carries `form_type` from `?src=` |
 
 Change tracking in **one** place. Do not re-add a hardcoded GA4 block. The removed block is snapshotted in `scripts/backup_ga4/ga4_blocks.json` if it ever has to be restored.
@@ -113,7 +115,7 @@ Change tracking in **one** place. Do not re-add a hardcoded GA4 block. The remov
 - Self-referencing canonical everywhere; reciprocal `hreflang` for localised pairs
 - JSON-LD: `Organization`, `Product`, `FAQPage`, `BreadcrumbList` as appropriate — validated on every page
 - `<meta charset="utf-8">` is the **first child of `<head>`**; a charset declaration past the browser's 1,024-byte prescan window renders pages as mojibake when no charset header is sent
-- `sitemap.xml`: 63 URLs, all extensionless
+- `sitemap.xml`: 64 URLs, all extensionless
 - Thank-you pages are `noindex`
 - Privacy Policy and Terms & Conditions appear in the footer only
 
@@ -123,7 +125,7 @@ Change tracking in **one** place. Do not re-add a hardcoded GA4 block. The remov
 D:\zw\
 ├── index.html … terms.html         top-level pages
 ├── markets.html                    market hub
-├── sitemap.xml                     63 URLs, extensionless
+├── sitemap.xml                     64 URLs, extensionless
 ├── robots.txt
 ├── _redirects                      18 rules, LF only
 ├── .gitattributes                  keeps _redirects LF
@@ -155,10 +157,26 @@ Market and localised pages are generated — rerun the script instead of hand-ed
 ## Content conventions
 
 - **The capability boundary is published, not implied.** 50–20,000 L; up to 10 MPa at production size, above that only lab and pilot units up to 30 L. Design temperature −20…350 °C, with 350–470 °C reviewed case by case (units have been delivered at 470 °C). No ASME U-stamp — the site never claims to hold a code on a regulated package.
+- **Never write "certified" next to a code we are not certified to.** The only permitted forms are `ASME VIII Div.1 design basis`, `accepted under IBR Regulation 3(4)` (Indian projects, on `products/pressure-vessel` only) and `EN 10204 3.1` for material certificates. `ASME certified`, `IBR certified`, `IBR approved` and `PED`/`CE` are wrong and were removed site-wide on 2026-12-09. Keep ad copy, page copy and quotations on the same wording — a mismatch is caught in the customer's technical review.
 - **Only documented deliveries are cited.** The verifiable export record is three shipments: `#220` and `#229` (2 L laboratory reactors, Singapore, 2020 and 2021) and `#203` (2,000 L food-grade vessel, Czech Republic, September 2020). Market pages say plainly when there has been no delivery in that market.
 - **No fabricated structured data.** No `aggregateRating` without visible reviews behind it.
 - Material grades are stated in both systems where it matters: `S30408 (AISI 304)`, `S31603 (AISI 316L)`, `09Г2С (≈Q345R)`.
 - Brand logo is `zhengwei-logo.jpg` at 40 px in header and footer.
+
+---
+
+## Ad landing pages
+
+Product and industry pages double as Google Ads landing pages, so each one has to actually contain what the ad copy promises. Since 2026-12-09 those pages carry, below the fold:
+
+- a capacity table giving litres, m³ and **KL** side by side (buyers quote in all three)
+- a drive / seal / agitator / bottom-outlet block including flameproof motor wording
+- a standards and inspection block: ASME VIII Div.1 design basis, EN 10204 3.1, NDT extent, 1.5× hydrotest, witnessed FAT, third-party inspection
+- for `/products/heat-exchanger`, the exchanger types actually built: shell and tube (fixed / U-tube / floating head), gasketed plate, double pipe, finned air-cooled, semi-coil, internal coil — plus a plain statement that graphite block units are **not** made here
+
+Before a keyword list is written for a market, run the message-match audit: for every keyword, check that its own head terms appear on its assigned page. The script lives in the `reactor-cpc-keyword-table` skill (`scripts/lp_message_match.py`). India went from 28/85 matched to 82/85 by fixing pages, not by rewriting keywords.
+
+Additions must stay **country-neutral in English** on shared pages — country-specific regulation wording belongs on the industry pages, which are ~85–100% single-market traffic.
 
 ---
 
