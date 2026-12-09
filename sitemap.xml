@@ -398,4 +398,64 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/industrial-reactor</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/industrial-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/hydrogenation-reactor</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/hydrogenation-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/heat-exchanger</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/heat-exchanger"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/industrial-reactor</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/industrial-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/industrial-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/hydrogenation-reactor</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/hydrogenation-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/hydrogenation-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/heat-exchanger</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/heat-exchanger"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/heat-exchanger"/>
+  </url>
 </urlset>

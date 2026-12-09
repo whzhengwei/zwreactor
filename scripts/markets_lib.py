@@ -14,18 +14,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-KPMX873K');</script>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager -->
-<!-- Google Analytics 4 -->
-<script async src='https://www.googletagmanager.com/gtag/js?id=G-J3QZHZ6D67'></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-J3QZHZ6D67', {
-    'send_page_view': true,
-    'linker': { 'domains': ['zhengweireactor.com'] }
-  });
-</script>
-<!-- End Google Analytics 4 -->
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
