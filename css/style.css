@@ -219,7 +219,7 @@ ul { list-style: none; }
 
 .nav-dropdown { position: relative; }
 
-.nav-dropdown > .nav-link::after {
+.nav-dropdown > .nav-link:first-child::after {
   content: '';
   display: inline-block;
   width: 0; height: 0;
@@ -231,8 +231,15 @@ ul { list-style: none; }
   transition: transform var(--transition);
 }
 
-.nav-dropdown:hover > .nav-link::after {
+.nav-dropdown:hover > .nav-link:first-child::after {
   transform: rotate(180deg);
+}
+
+/* Desktop: the two links inside a dropdown group must sit on one line,
+   otherwise the caret drops below the label and the header grows a second row. */
+@media (min-width: 1025px) {
+  .nav-dropdown { display: flex; align-items: center; }
+  .nav-dropdown > .nav-link { white-space: nowrap; }
 }
 
 .dropdown-menu {
@@ -1124,7 +1131,7 @@ ul { list-style: none; }
 
   .nav-cta { margin-left: 0; text-align: center; margin-top: 12px; }
 
-  .nav-dropdown > .nav-link::after { float: right; margin-top: 4px; }
+  .nav-dropdown > .nav-link:first-child::after { float: right; margin-top: 4px; }
 
   .dropdown-menu {
     position: static;

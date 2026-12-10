@@ -573,6 +573,16 @@
 .highlight-icon {
   font-size: 1.8rem;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--copper);
+}
+
+.highlight-icon svg {
+  display: block;
+  width: 26px;
+  height: 26px;
 }
 
 .highlight-item strong {
@@ -627,6 +637,14 @@
   font-size: 2.4rem;
   margin-bottom: 16px;
   display: block;
+  color: var(--copper);
+  line-height: 1;
+}
+
+.app-icon svg {
+  display: block;
+  width: 34px;
+  height: 34px;
 }
 
 .app-card h3 {

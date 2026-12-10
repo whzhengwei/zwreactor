@@ -283,6 +283,149 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zhengweireactor.com/es/inquiry</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/non-ferrous-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/non-ferrous-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/non-ferrous-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/non-ferrous-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/non-ferrous-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/pressure-vessel</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/pressure-vessel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/pressure-vessel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/pressure-vessel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/pressure-vessel"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/pilot-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/pilot-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/pilot-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/pilot-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/pilot-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/lab-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/lab-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/lab-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/lab-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/lab-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/lift-flip-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/lift-flip-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/lift-flip-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/lift-flip-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/lift-flip-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/reactor-system</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/reactor-system"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/reactor-system"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/reactor-system"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/reactor-system"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/products/storage-tank</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/storage-tank"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/storage-tank"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/storage-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/storage-tank"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/inquiry</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/pressure-vessel</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/pressure-vessel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/pressure-vessel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/pressure-vessel"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/pilot-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/pilot-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/pilot-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/pilot-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/lab-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/lab-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/lab-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/lab-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/lift-flip-reactor</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/lift-flip-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/lift-flip-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/lift-flip-reactor"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/reactor-system</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/reactor-system"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/reactor-system"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/reactor-system"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/storage-tank</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/storage-tank"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/storage-tank"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/storage-tank"/>
+  </url>
+  <url>
     <loc>https://zhengweireactor.com/services</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -427,6 +570,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/heat-exchanger"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/products/heat-exchanger"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/heat-exchanger"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/products/non-ferrous-reactor</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/products/non-ferrous-reactor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/products/non-ferrous-reactor"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/non-ferrous-reactor"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/ru/products/industrial-reactor</loc>
