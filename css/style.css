@@ -1210,6 +1210,15 @@ ul { list-style: none; }
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+
+  /* These start at opacity:0 and rely on a forwards fill animation.
+     If animations are suppressed outright, the content must still be visible. */
+  .hero-content > *,
+  .section-header {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* ---- Animations ---- */
