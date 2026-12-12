@@ -48,6 +48,191 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
  ]
 }
 </script>
+<style>
+#inquiryForm {
+  --surface: #ffffff; --surface2: #f1f5f9; --border: #e2e8f0; --border2: #cbd5e1;
+  --accent: #2563eb; --accent2: #1d4ed8; --text: #1e293b; --muted: #64748b;
+  --dim: #94a3b8; --blue-light: #eff6ff; --blue-border: #bfdbfe;
+  --yellow-light: #fffbeb; --green-light: #f0fdf4;
+  font-size: 13px; line-height: 1.5; color: var(--text);
+}
+
+/* ---- inquiry form, scoped ---- */
+#inquiryForm .container {
+max-width: 820px; margin: 0 auto; padding: 20px 32px 40px;
+}
+#inquiryForm .section {
+background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+#inquiryForm .section-head {
+padding: 12px 20px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+#inquiryForm .section-head .icon {
+font-size: 16px;
+}
+#inquiryForm .section-head .req {
+margin-left: auto; font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 10px;
+}
+#inquiryForm .req-must {
+background: #fee2e2; color: #dc2626;
+}
+#inquiryForm .req-opt {
+background: var(--surface2); color: var(--dim);
+}
+#inquiryForm .section-body {
+padding: 16px 20px;
+}
+#inquiryForm .form-row {
+display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;
+}
+#inquiryForm .form-row.single {
+grid-template-columns: 1fr;
+}
+#inquiryForm .form-group {
+display: flex; flex-direction: column; gap: 4px;
+}
+#inquiryForm .form-group label {
+font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+#inquiryForm .form-group label .must {
+color: #dc2626;
+}
+#inquiryForm .form-group label .opt {
+color: var(--dim); font-size: 10px; font-weight: 400;
+}
+#inquiryForm .form-group input, #inquiryForm .form-group select, #inquiryForm .form-group textarea {
+background: #fff;
+  border: 1.5px solid var(--border2);
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  font-family: inherit;
+  width: 100%;
+}
+#inquiryForm .form-group input:focus, #inquiryForm .form-group select:focus, #inquiryForm .form-group textarea:focus {
+border-color: var(--accent);
+}
+#inquiryForm .form-group .hint {
+font-size: 11px; color: var(--dim); line-height: 1.4;
+}
+#inquiryForm .form-group textarea {
+resize: vertical; min-height: 60px;
+}
+#inquiryForm .info-box {
+border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+#inquiryForm .info-blue {
+background: var(--blue-light);  border: 1px solid var(--blue-border);  color: #1e40af;
+}
+#inquiryForm .info-yellow {
+background: var(--yellow-light);border: 1px solid #fde68a;          color: #92400e;
+}
+#inquiryForm .reveal {
+display: none; margin-top: 8px;
+}
+#inquiryForm .reveal.show {
+display: block;
+}
+#inquiryForm .advanced-inquiry {
+margin-bottom: 16px;
+}
+#inquiryForm .advanced-inquiry summary {
+cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--blue-light);
+  border: 1px solid var(--blue-border);
+  border-radius: 10px;
+  color: var(--accent2);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 16px 20px;
+  box-shadow: 0 1px 5px rgba(37, 99, 235, 0.15);
+}
+#inquiryForm .advanced-inquiry summary:hover {
+background: var(--blue-light); border-color: var(--accent);
+}
+#inquiryForm .advanced-inquiry summary .hand {
+font-size: 18px;
+  line-height: 1;
+  animation: hand-nudge 1.6s ease-in-out infinite;
+}
+@keyframes hand-nudge {0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(7px); }}
+@media (prefers-reduced-motion: reduce) {
+#inquiryForm .advanced-inquiry summary .hand {
+animation: none;
+}
+}
+#inquiryForm .advanced-inquiry[open] summary {
+border-radius: 10px 10px 0 0;
+}
+#inquiryForm .advanced-inquiry .section {
+margin: 0 0 16px;
+}
+#inquiryForm .advanced-inquiry .section:first-of-type {
+border-radius: 0 0 10px 10px;
+}
+#inquiryForm .btn-row {
+display: flex; gap: 12px; justify-content: center; margin-top: 20px;
+}
+#inquiryForm .btn {
+padding: 12px 36px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all .15s;
+}
+#inquiryForm .btn:hover {
+background: var(--accent2);
+}
+#inquiryForm .field-error {
+border-color: #dc2626 !important;
+}
+@media print {
+#inquiryForm .btn-row, #inquiryForm .no-print {
+display: none !important;
+}
+#inquiryForm .section {
+break-inside: avoid;
+}
+}
+@media (max-width: 640px) {
+#inquiryForm .container {
+padding: 12px;
+}
+#inquiryForm .form-row {
+grid-template-columns: 1fr;
+}
+}
+</style>
 </head>
 <body>
 
@@ -89,54 +274,502 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </header>
 
+<!-- INQUIRY FORM (mirrors /inquiry) -->
 <div class="page-header">
-  <div class="container">
-    <p class="section-eyebrow">Cotización técnica</p>
-    <h1>Solicitud de cotización</h1>
-    <p>Cuatro datos bastan para empezar: medio, volumen, presión y temperatura. Con eso devolvemos una especificación con material, espesor, agitación y documentación.</p>
-    <div class="breadcrumb"><a href="index.html">Inicio</a> &gt; Solicitud de cotización</div>
-  </div>
+  <div style="text-align:center;margin-bottom:6px;font-size:10px;opacity:.75;letter-spacing:2px;">WEIHAI ZHENGWEI MACHINERY CO., LTD.</div>
+  <h1 style="text-align:center;">Solicite una consulta técnica y su cotización</h1>
+  <p style="text-align:center;">Comparta sus datos de contacto y lo básico de su proyecto. Puede enviar los datos de ingeniería ahora o después de la primera conversación.</p>
+  <div class="badge" style="display:block;text-align:center;">📌 Los campos marcados con <span style="color:#fca5a5">●</span> son obligatorios</div>
+<div class="breadcrumb"><a href="index.html">Inicio</a> &gt; Solicitud de cotización</div>
 </div>
 
-<section class="section">
-  <div class="container">
-    <div class="contact-grid">
-      <div class="contact-info">
-        <h2 style="margin-bottom:1rem;">Qué acelera la respuesta</h2>
-        <ul class="feature-list feature-list-lg">
-          <li><span class="check">&#10003;</span> Medio y concentración: cloruros, pH, H&#8322;S, oxidantes</li>
-          <li><span class="check">&#10003;</span> Volumen útil y volumen total, en litros</li>
-          <li><span class="check">&#10003;</span> Presión y temperatura de diseño y de operación</li>
-          <li><span class="check">&#10003;</span> Norma de diseño exigida por su ingeniería (ASME VIII Div.1, GB/T 150)</li>
-          <li><span class="check">&#10003;</span> Documentación requerida: EN 10204 3.1, END, FAT presenciada, expediente NOM-020</li>
-          <li><span class="check">&#10003;</span> Puerto de destino y fecha en que el equipo debe estar instalado</li>
-        </ul>
-        <p style="margin-top:1.5rem;">Si prefiere hablar antes de escribir, el WhatsApp está abierto: <strong>+86 135 6213 9566</strong> &mdash; escriba en español o en inglés, contestamos nosotros, no un contestador.</p>
-        <p>Correo directo: <a href="mailto:zwxsb-1@whzhengweihj.com">zwxsb-1@whzhengweihj.com</a></p>
-        <p style="margin-top:1rem;font-size:.9rem;color:var(--steel);">Lo que no hacemos: no cotizamos reactores esmaltados ni de vidrio (no tenemos esa línea), no aceptamos pedidos por encima de 10 MPa en tamaño de producción, y no prometemos plazos que la planta no pueda cumplir.</p>
+<form action="https://api.web3forms.com/submit" method="POST" id="inquiryForm">
+  
+  <input type="hidden" name="access_key" value="935a9bc8-b85e-404e-a903-3954018b0cad">
+<input type="hidden" name="subject" value="[es] Solicitud de cotización técnica">
+<input type="hidden" name="from_name" value="zhengweireactor.com /es/cotizacion">
+<input type="hidden" name="form_locale" value="es">
+<input type="hidden" name="form_page" value="https://zhengweireactor.com/es/cotizacion">
+  <input type="hidden" name="redirect" value="https://zhengweireactor.com/es/gracias?src=es-inquiry">
+  
+  <input type="checkbox" name="botcheck" style="display:none;">
+
+<div class="container" id="formContainer">
+
+  
+  <div class="section" id="sec-customer">
+    <div class="section-head">
+      <span class="icon">🏢</span> 1. Datos de la empresa y del contacto
+      <span class="req req-must">Obligatorio</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-blue">💡 Complete sus datos de contacto con precisión para que podamos localizarle y proponerle una solución adecuada.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nombre de la empresa <span class="must">*</span></label>
+          <input id="company" placeholder="p. ej. ABC Química S.A. de C.V." name="company">
+        </div>
+        <div class="form-group">
+          <label>País / región <span class="must">*</span></label>
+          <select id="country" name="country">
+            <option value="">— Seleccione —</option>
+            <option value="India">India</option><option value="United States">Estados Unidos</option><option value="Germany">Alemania</option><option value="United Kingdom">Reino Unido</option>
+            <option value="France">Francia</option><option value="Japan">Japón</option><option value="South Korea">Corea del Sur</option><option value="Singapore">Singapur</option>
+            <option value="Malaysia">Malasia</option><option value="Thailand">Tailandia</option><option value="Vietnam">Vietnam</option><option value="Indonesia">Indonesia</option>
+            <option value="Saudi Arabia">Arabia Saudita</option><option value="UAE">Emiratos Árabes Unidos</option><option value="Turkey">Turquía</option>
+            <option value="Brazil">Brasil</option><option value="Mexico">México</option><option value="South Africa">Sudáfrica</option><option value="Nigeria">Nigeria</option>
+            <option value="Pakistan">Pakistán</option><option value="Bangladesh">Bangladés</option><option value="Philippines">Filipinas</option>
+            <option value="Australia">Australia</option><option value="Canada">Canadá</option><option value="Italy">Italia</option><option value="Spain">España</option>
+            <option value="Other">Otro</option>
+          </select>
+        </div>
       </div>
-      <div>
-    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" style="max-width:760px;">
-      <input type="hidden" name="access_key" value="935a9bc8-b85e-404e-a903-3954018b0cad">
-      <input type="hidden" name="subject" value="[es] Solicitud de cotización general">
-      <input type="hidden" name="from_name" value="zhengweireactor.com /es/">
-      <input type="hidden" name="redirect" value="https://zhengweireactor.com/es/gracias?src=es-inquiry">
-      <input type="hidden" name="form_locale" value="es">
-      <input type="hidden" name="form_page" value="https://zhengweireactor.com/es/cotizacion">
-      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" style="display:none">
-      <div class="form-row"><div class="form-group"><label for="name">Nombre</label><input id="name" name="name" type="text" placeholder="Su nombre" required></div><div class="form-group"><label for="company">Empresa</label><input id="company" name="company" type="text" placeholder="Nombre de la empresa" required></div></div>
-      <div class="form-row"><div class="form-group"><label for="email">Correo corporativo</label><input id="email" name="email" type="email" placeholder="usted@empresa.com" required></div><div class="form-group"><label for="country">País</label><input id="country" name="country" type="text" placeholder="México, España, Argentina…"></div></div>
-      <div class="form-row"><div class="form-group"><label for="medium">Medio / proceso</label><input id="medium" name="medium" type="text" placeholder="Cloruros, solvente, pH, H₂S…"></div><div class="form-group"><label for="volume">Volumen (L)</label><input id="volume" name="volume" type="text" placeholder="2.000 L"></div></div>
-      <div class="form-row"><div class="form-group"><label for="pressure_temperature">Presión / temperatura</label><input id="pressure_temperature" name="pressure_temperature" type="text" placeholder="1 MPa / 180 °C"></div><div class="form-group"><label for="port">Puerto de destino</label><input id="port" name="port" type="text" placeholder="Manzanillo, Veracruz…"></div></div>
-      <div class="form-group"><label for="message">¿Qué necesita conseguir?</label><textarea id="message" name="message" rows="5" placeholder="Tiempo de lote, requisitos de documentación, norma aplicable, fecha de instalación…"></textarea></div>
-      <button type="submit" class="btn btn-primary btn-lg">Enviar solicitud</button>
-      <p style="margin-top:14px;font-size:.82rem;color:var(--steel);">Sus datos se utilizan únicamente para responder a esta consulta y no se comparten con terceros.</p>
-    </form>
-        <p style="margin-top:16px;font-size:.9rem;color:var(--steel);">¿Ya sabe qué equipo busca? Las páginas de producto tienen su propio formulario: <a href="productos/reactor-de-hidrogenacion.html">hidrogenación</a>, <a href="productos/reactor-industrial.html">reactor industrial</a>, <a href="productos/reactor-de-aleaciones-especiales.html">aleaciones especiales</a>, <a href="productos/intercambiador-de-calor.html">intercambiador de calor</a>.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Persona de contacto <span class="must">*</span></label>
+          <input id="contact" placeholder="Su nombre" name="contact">
+        </div>
+        <div class="form-group">
+          <label>Correo electrónico <span class="must">*</span></label>
+          <input id="email" placeholder="correo@empresa.com" name="email">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / WeChat <span class="must">*</span></label>
+          <input id="whatsapp" placeholder="+52 55 1234 5678" name="whatsapp">
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Motivo de la compra</label>
+          <input id="purpose" placeholder="p. ej. ampliación de línea / sustitución de equipo / proyecto de I+D" name="purpose">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Equipo de interés</label>
+          <select id="productInterest" name="productInterest">
+            <option value="">— Seleccione un equipo —</option>
+            <option value="Industrial Reactor">Reactor industrial</option>
+            <option value="Hydrogenation Reactor">Reactor de hidrogenación</option>
+            <option value="Pressure Vessel">Recipiente a presión</option>
+            <option value="Laboratory or Pilot Reactor">Reactor de laboratorio o piloto</option>
+            <option value="Heat Exchanger or Storage Tank">Intercambiador de calor o tanque de almacenamiento</option>
+            <option value="Not sure — need a recommendation">No estoy seguro: necesito una recomendación</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Requisitos del proyecto</label>
+          <textarea id="projectRequirements" name="projectRequirements" placeholder="Describa la aplicación, la capacidad o los requisitos clave que ya conoce."></textarea>
+        </div>
       </div>
     </div>
   </div>
-</section>
+
+  <details class="advanced-inquiry">
+    <summary><span class="hand">👉</span>¿Ya tiene especificaciones técnicas? Añada los datos de ingeniería detallados</summary>
+  
+  <div class="section" id="sec-basic">
+    <div class="section-head">
+      <span class="icon">📐</span> 2. Parámetros básicos del equipo
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-yellow">⚠️ Para una primera revisión, aporte los datos que ya conozca. La viabilidad final de presión y temperatura depende del volumen del recipiente y del conjunto de condiciones del proceso.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Cantidad</label>
+          <input type="number" id="qty" min="1" value="1" name="qty">
+          <div class="hint">unidades / juegos</div>
+        </div>
+        <div class="form-group">
+          <label>Volumen útil (L)</label>
+          <input type="number" id="volume" placeholder="p. ej. 5000" name="volume">
+          <div class="hint">en litros (L): distinga el volumen útil del volumen total</div>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Rango de temperatura de operación</label>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input type="number" id="tempMin" placeholder="Mín." style="flex:1" name="tempMin">
+            <span style="color:var(--muted)">~</span>
+            <input type="number" id="tempMax" placeholder="Máx." style="flex:1" name="tempMax">
+            <span style="white-space:nowrap">°C</span>
+          </div>
+          <div class="hint">Si hay ciclos de temperatura, indique el número de ciclos y el período</div>
+        </div>
+        <div class="form-group">
+          <label>Presión de operación</label>
+          <div style="display:flex;gap:8px;align-items:center">
+            <input type="number" id="pressOp" placeholder="Presión de operación" step="0.1" style="flex:1" name="pressOp">
+            <span style="white-space:nowrap">MPa (manométrica)</span>
+          </div>
+          <div class="hint">Positiva para presión, negativa para vacío. Indique también el volumen: la presión admisible depende del volumen del recipiente.</div>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Presión de diseño</label>
+          <input type="number" id="pressDesign" placeholder="Si tiene un requisito específico" step="0.1" name="pressDesign">
+          <div class="hint">Si no está seguro, revisamos con usted la norma aplicable al proyecto.</div>
+        </div>
+        <div class="form-group">
+          <label>Material requerido</label>
+          <select id="material" name="material">
+            <option value="">— Seleccione o describa —</option>
+            <option value="Carbon Steel (Q235B/SA516-70)">Acero al carbono (Q235B / SA516-70)</option>
+            <option value="Stainless Steel 304">Acero inoxidable 304 (SUS304 / SA-240 304)</option>
+            <option value="Stainless Steel 316L">Acero inoxidable 316L (SUS316L / SA-240 316L)</option>
+            <option value="Duplex Steel 2205">Dúplex 2205 (SUS2205)</option>
+            <option value="Duplex Steel 2507">Dúplex 2507 (SUS2507)</option>
+            <option value="Titanium Gr.2">Titanio (Gr.2 / TA2)</option>
+            <option value="Nickel Alloy (Hastelloy C276)">Aleación de níquel (Hastelloy C276 / Inconel 625)</option>
+            <option value="Lined (PTFE/Rubber/Glass)">Con recubrimiento (PTFE / caucho / escamas de vidrio)</option>
+            <option value="Other">Otro (especifique abajo)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Notas de material</label>
+          <textarea id="materialNote" placeholder="p. ej. cuerpo 316L, camisa en acero al carbono; o serpentín interno Hastelloy C276" name="materialNote"></textarea>
+        </div>
+      </div>
+      <div class="reveal" id="otherMaterialDiv">
+        <div class="form-group">
+          <label>Describa el material requerido</label>
+          <input id="otherMaterialText" placeholder="p. ej. cuerpo Ti Gr.2 + eje de agitador 316L" name="otherMaterialText">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section" id="sec-media">
+    <div class="section-head">
+      <span class="icon">🧪</span> 3. Condiciones del medio de proceso
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-yellow">⚠️ La información del medio determina la selección de material y el tipo de sello: es el factor principal para la exactitud de la cotización.</div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Nombre del medio / componentes principales</label>
+          <input id="mediaName" placeholder="p. ej. intermedio de paracetamol / epiclorhidrina / benzaldehído glicerol" name="mediaName">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Estado del medio</label>
+          <select id="mediaState" name="mediaState">
+            <option value="">— Seleccione —</option>
+            <option value="Liquid (solution/suspension)">Líquido (solución / suspensión)</option>
+            <option value="Gas">Gas</option>
+            <option value="Solid-liquid mixture (slurry/suspension)">Mezcla sólido-líquido (pulpa / suspensión)</option>
+            <option value="High viscosity (paste/colloid)">Alta viscosidad (pasta / coloide)</option>
+            <option value="Flammable/explosive liquid">Líquido inflamable / explosivo</option>
+            <option value="Toxic/carcinogenic medium">Medio tóxico / cancerígeno</option>
+            <option value="Strongly corrosive medium">Medio muy corrosivo</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Rango de pH</label>
+          <input id="phValue" placeholder="p. ej. 1-3 / 7-9 / 12-14" name="phValue">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Contenido de cloruros (Cl⁻)</label>
+          <select id="chlorideLevel" name="chlorideLevel">
+            <option value="">— Seleccione —</option>
+            <option value="None/Low(&lt;10ppm)">Ninguno / muy bajo (&lt; 10 ppm)</option>
+            <option value="Low(10-50ppm)">Bajo (10-50 ppm)</option>
+            <option value="Medium(50-200ppm)">Medio (50-200 ppm)</option>
+            <option value="High(&gt;200ppm)">Alto (&gt; 200 ppm)</option>
+            <option value="Uncertain">Incierto / requiere análisis</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Partículas sólidas / cristalización</label>
+          <select id="solidContent" name="solidContent">
+            <option value="">— Seleccione —</option>
+            <option value="No solids (clear liquid)">Sin sólidos (líquido claro)</option>
+            <option value="Small amount (&lt;5%)">Poca cantidad (&lt;5%)</option>
+            <option value="Moderate (5-30%)">Moderada (5-30%)</option>
+            <option value="High solids (&gt;30%, slurry)">Alto contenido de sólidos (&gt;30%, pulpa)</option>
+            <option value="Risk of crystallization">Riesgo de cristalización</option>
+          </select>
+        </div>
+      </div>
+      <div class="reveal" id="solidHighDiv">
+        <div class="info-box info-yellow" style="margin-top:8px">⚠️ Un contenido alto de sólidos o riesgo de cristalización exige un tipo de agitador y un diseño de descarga específicos. Indíquelo abajo.</div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Viscosidad del medio</label>
+          <input id="viscosity" placeholder="p. ej. 200 cP / 5000 cP" name="viscosity">
+          <div class="hint">Unidad: cP (centipoises) o mPa·s; agua ≈ 1 cP, glicerina ≈ 1500 cP</div>
+        </div>
+        <div class="form-group">
+          <label>Densidad del medio</label>
+          <input id="density" placeholder="p. ej. 1,15 g/cm³" name="density">
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>¿La reacción es exotérmica? ¿Cuál es la temperatura máxima?</label>
+          <input id="exothermic" placeholder="p. ej. operación normal 80 °C, escape térmico hasta 150 °C" name="exothermic">
+          <div class="hint">Es crítico para el área de transferencia de calor y el dimensionamiento de la válvula de seguridad</div>
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Otra información del medio</label>
+          <textarea id="mediaNote" placeholder="p. ej. contiene residuos de catalizador, riesgo de polimerización, medio fotosensible, requiere protección con N₂" name="mediaNote"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section" id="sec-agit">
+    <div class="section-head">
+      <span class="icon">🔄</span> 4. Sistema de agitación
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-blue">💡 Si no está seguro del tipo de agitador, se lo recomendamos según las propiedades del medio. Más detalles = selección más precisa.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Tipo de agitador</label>
+          <select id="agitType" name="agitType">
+            <option value="">— Recomiéndeme —</option>
+            <option value="Anchor Agitator">Agitador de ancla</option>
+            <option value="Frame Agitator">Agitador de rejilla</option>
+            <option value="Propeller Agitator">Agitador de hélice</option>
+            <option value="Rushton Turbine (Radial Flow)">Turbina Rushton (flujo radial)</option>
+            <option value="Helical Ribbon Agitator">Agitador de cinta helicoidal</option>
+            <option value="Screw-Anchor Combination">Combinación sinfín + ancla</option>
+            <option value="Scraped Surface Agitator (for high viscosity)">Agitador de superficie raspada (alta viscosidad)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Rango de velocidad del agitador</label>
+          <input id="agitSpeed" placeholder="p. ej. 30-120 rpm" name="agitSpeed">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Deflectores</label>
+          <select id="baffle" name="baffle">
+            <option value="">— Recomiende —</option>
+            <option value="Standard 4 baffles">4 deflectores estándar</option>
+            <option value="No baffles (low viscosity fluid)">Sin deflectores (fluido de baja viscosidad)</option>
+            <option value="Only 1-2 baffles">Solo 1-2 deflectores</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferencia de calefacción / refrigeración</label>
+          <select id="heatTransfer" name="heatTransfer">
+            <option value="">— Recomiende —</option>
+            <option value="Jacket heating/cooling (standard)">Camisa de calefacción / refrigeración (estándar)</option>
+            <option value="Jacket + Internal Coil (when jacket insufficient)">Camisa + serpentín interno (cuando la camisa no basta)</option>
+            <option value="Internal Coil only">Solo serpentín interno</option>
+            <option value="Electric heating">Calefacción eléctrica</option>
+            <option value="Thermal oil jacket">Camisa con aceite térmico</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Tipo de sello de eje</label>
+          <select id="sealType" name="sealType">
+            <option value="">— Recomiende —</option>
+            <option value="Single Mechanical Seal">Sello mecánico simple</option>
+            <option value="Dual Mechanical Seal + Barrier Fluid System">Sello mecánico doble + sistema de fluido barrera</option>
+            <option value="Packing Seal">Prensaestopas</option>
+            <option value="Magnetic Drive Seal (no shaft seal)">Acoplamiento magnético (sin sello de eje)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section" id="sec-nozzle">
+    <div class="section-head">
+      <span class="icon">🔩</span> 5. Boquillas e instrumentación
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-blue">💡 Nos ayuda a diseñar la disposición de boquillas y la configuración de instrumentos para evitar problemas de montaje en planta.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Boquillas de entrada</label>
+          <input id="inlet" placeholder="p. ej. 2× DN50" name="inlet">
+        </div>
+        <div class="form-group">
+          <label>Boquillas de salida</label>
+          <input id="outlet" placeholder="p. ej. 1× descarga DN80 con válvula de bola" name="outlet">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Boca de hombre</label>
+          <input id="manhole" placeholder="p. ej. 1× boca de hombre DN400 horizontal (superior)" name="manhole">
+        </div>
+        <div class="form-group">
+          <label>Visores</label>
+          <input id="sightGlass" placeholder="p. ej. 2× visor DN100 de vidrio refractario" name="sightGlass">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Lista de instrumentos</label>
+          <textarea id="instruments" placeholder="p. ej. PT100 ×2 (camisa + cuerpo), transmisor de presión ×1, visor de nivel magnético (DN50) ×1" name="instruments"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Dispositivos de seguridad</label>
+          <select id="safetyDevice" name="safetyDevice">
+            <option value="">— Recomiende —</option>
+            <option value="Standard (Safety Valve + Rupture Disk + Pressure Gauge + Thermometer)">Estándar (válvula de seguridad + disco de ruptura + manómetro + termómetro)</option>
+            <option value="Safety Valve only">Solo válvula de seguridad</option>
+            <option value="Rupture Disk + Safety Valve combination required">Combinación disco de ruptura + válvula de seguridad</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section" id="sec-std">
+    <div class="section-head">
+      <span class="icon">📋</span> 6. Normas de fabricación y certificación
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-yellow">Indique una norma si su proyecto la exige; si no, lo revisamos tras la primera revisión técnica.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Norma de fabricación</label>
+          <select id="standard" name="standard">
+            <option value="">— Seleccione —</option>
+            <option value="ASME VIII Div.1 (American Society of Mechanical Engineers)">ASME VIII Div.1 (American Society of Mechanical Engineers)</option>
+            <option value="GB/T 150 (Chinese Pressure Vessel Standard)">GB/T 150 (norma china de recipientes a presión)</option>
+            <option value="EN 13445 (European Pressure Vessel Standard)">EN 13445 (norma europea de recipientes a presión)</option>
+            <option value="JSME (Japanese Pressure Vessel Standard)">JSME (norma japonesa de recipientes a presión)</option>
+            <option value="Customer's own specification">Especificación propia del cliente</option>
+            <option value="Not sure, please recommend">No estoy seguro, recomiende</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Inspección de tercera parte</label>
+          <select id="thirdPartyInspection" name="thirdPartyInspection">
+            <option value="">— Seleccione —</option>
+            <option value="Not required">No requerida</option>
+            <option value="Required SGS inspection">Inspección SGS requerida</option>
+            <option value="Required BV (Bureau Veritas) inspection">Inspección BV (Bureau Veritas) requerida</option>
+            <option value="Required TUV inspection">Inspección TÜV requerida</option>
+            <option value="Customer-designated third party">Tercera parte designada por el cliente</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Ensayos no destructivos (END)</label>
+          <select id="ndtLevel" name="ndtLevel">
+            <option value="">— Recomiende —</option>
+            <option value="RT 20% spot check (standard)">RT al 20 % por muestreo (estándar)</option>
+            <option value="RT 100% (critical welds)">RT al 100 % (juntas críticas)</option>
+            <option value="MT/PT surface inspection">Inspección superficial MT/PT</option>
+            <option value="UT ultrasonic testing">UT por ultrasonidos</option>
+            <option value="Per customer technical agreement">Según acuerdo técnico con el cliente</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Certificado de material</label>
+          <select id="certType" name="certType">
+            <option value="">— Seleccione —</option>
+            <option value="EN 10204 Type 2.2 (standard)">EN 10204 Tipo 2.2 (estándar)</option>
+            <option value="EN 10204 Type 3.1 (third-party certified, more expensive)">EN 10204 Tipo 3.1 (certificado por tercera parte, mayor costo)</option>
+            <option value="ASTM Material Certificate">Certificado de material ASTM</option>
+            <option value="Per customer standard">Según norma del cliente</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section" id="sec-trade">
+    <div class="section-head">
+      <span class="icon">🚢</span> 7. Comercio internacional y entrega
+      <span class="req req-opt">Opcional</span>
+    </div>
+    <div class="section-body">
+      <div class="info-box info-blue">💡 Estos datos determinan el plazo de entrega y el costo del flete. Completarlos bien evita cambios posteriores.</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Incoterms</label>
+          <select id="incoterms" name="incoterms">
+            <option value="">— Seleccione —</option>
+            <option value="FOB (Free On Board)">FOB (libre a bordo)</option>
+            <option value="CIF (Cost, Insurance &amp; Freight)">CIF (costo, seguro y flete)</option>
+            <option value="CFR/CNF (Cost &amp; Freight)">CFR/CNF (costo y flete)</option>
+            <option value="DAP (Delivered at Place)">DAP (entregado en el lugar de destino)</option>
+            <option value="EXW (Ex Works)">EXW (en fábrica)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Puerto de destino</label>
+          <input id="port" placeholder="p. ej. Manzanillo, México / Houston, EE. UU." name="port">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Fecha de entrega deseada</label>
+          <input id="deliveryDate" type="date" name="deliveryDate">
+          <div class="hint">Plazo estándar de fabricación: 8-16 semanas; pedido urgente negociable</div>
+        </div>
+        <div class="form-group">
+          <label>Condiciones de pago</label>
+          <select id="payment" name="payment">
+            <option value="">— Seleccione —</option>
+            <option value="T/T 30% deposit + 70% before shipment">T/T 30 % anticipo + 70 % antes del embarque</option>
+            <option value="L/C at sight">Carta de crédito a la vista</option>
+            <option value="T/T negotiated ratio">T/T con proporción negociada</option>
+            <option value="Other (please specify)">Otro (especifique)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row single">
+        <div class="form-group">
+          <label>Otros requisitos especiales</label>
+          <textarea id="otherNote" placeholder="p. ej. requiere protección con N₂, control automático por PLC, montaje y puesta en marcha en sitio, embalaje especial" name="otherNote"></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+  </details>
+
+  
+  <div class="btn-row no-print">
+    <button class="btn" type="submit">📩 Enviar solicitud</button>
+  </div>
+
+</div>
+</form>
+
+
+<div style="max-width:820px;margin:0 auto;padding:0 32px 40px;">
+  <div style="background:var(--blue-light);border:1px solid var(--blue-border);border-radius:8px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+    <div>
+      <strong style="font-size:14px;">¿Solo tiene una idea general?</strong>
+      <p style="margin-top:4px;font-size:13px;color:var(--muted);">No hace falta completar toda esta ficha. Díganos qué quiere producir, a qué escala aproximada y cómo localizarle: nuestros ingenieros le ayudarán a armar el detalle técnico.</p>
+    </div>
+    <a href="contacto.html" style="display:inline-block;background:var(--surface);color:var(--accent);font-weight:600;font-size:13px;padding:10px 18px;border-radius:6px;text-decoration:none;border:1px solid var(--border2);white-space:nowrap;">Enviar un mensaje corto →</a>
+  </div>
+</div>
 
 <footer class="footer">
   <div class="container">
@@ -191,5 +824,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </footer>
 
 <script src="../js/main.js"></script>
+<script>
+// Material selector reveal
+document.getElementById('material').addEventListener('change', function() {
+  document.getElementById('otherMaterialDiv').classList.toggle('show', this.value === '其他' || this.value.includes('Other'));
+});
+
+function validateForm() {
+  const mustHave = ['company','country','contact','email','whatsapp'];
+  let valid = true;
+  mustHave.forEach(id => {
+    const el = document.getElementById(id);
+    const group = el.closest('.form-group');
+    if (!el.value.trim()) {
+      el.classList.add('field-error');
+      group.classList.add('has-error');
+      valid = false;
+    } else {
+      el.classList.remove('field-error');
+      group.classList.remove('has-error');
+    }
+  });
+  if (!valid) {
+    alert('Please fill in all required fields marked with *.');
+  }
+  return valid;
+}
+document.getElementById('inquiryForm').addEventListener('submit', function(event) {
+  if (!validateForm()) event.preventDefault();
+});
+</script>
 </body>
 </html>
