@@ -283,12 +283,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/es/inquiry</loc>
+    <loc>https://zhengweireactor.com/es/cotizacion</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/cotizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/zapros"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
   </url>
   <url>
@@ -362,13 +363,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/storage-tank"/>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/ru/inquiry</loc>
+    <loc>https://zhengweireactor.com/ru/zapros</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/inquiry"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/inquiry"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/cotizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/zapros"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
   </url>
   <url>
