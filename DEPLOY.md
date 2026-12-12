@@ -35,36 +35,52 @@ That's the entire deploy pipeline. Nothing else to do.
 
 ## Localized landing pages (`/es/`, `/ru/`)
 
-Directory-style i18n — no subdomains. One page per locale, generated, never hand-edited:
+Directory-style i18n — no subdomains. Spanish and Russian URLs use **localized
+slugs**, never English ones (`/es/nosotros`, not `/es/about`):
 
-| URL | File | Role |
+| English | Spanish | Russian |
 |---|---|---|
-| `/` | `index.html` | English entry (canonical for the triad) |
-| `/es/` | `es/index.html` | Spanish Google-Ads landing page |
-| `/ru/` | `ru/index.html` | Russian Google-Ads landing page |
-| `/es/thanks`, `/ru/thanks` | `es/thanks.html`, `ru/thanks.html` | localized thank-you + conversion event |
+| `/about` | `/es/nosotros` | `/ru/o-kompanii` |
+| `/certificates` | `/es/certificaciones` | `/ru/sertifikaty` |
+| `/services` | `/es/servicios` | `/ru/uslugi` |
+| `/industries` | `/es/sectores` | `/ru/otrasli` |
+| `/markets` | `/es/mercados` | `/ru/rynki` |
+| `/cases` | `/es/casos` | `/ru/proekty` |
+| `/contact` | `/es/contacto` | `/ru/kontakty` |
+| `/products/<en-slug>` | `/es/productos/<es-slug>` | `/ru/produktsiya/<ru-slug>` |
+| `/markets/mexico` | `/es/mercados/mexico` | — |
+| `/markets/russia`, `/markets/kazakhstan` | — | `/ru/rynki/rossiya`, `/ru/rynki/kazahstan` |
 
-Rebuild after editing copy:
+Page files and URL path match one-to-one (`es/nosotros.html` ↔ `/es/nosotros`).
+
+### How the ES / RU corporate pages are built
+
+`_i18n/build.py` assembles the 14 corporate pages from `_i18n/<lang>/<key>.body.html`
+(key = the English slug, also the `hreflang="en"` target). It pulls header,
+footer and the three tracking blocks out of `es/index.html` / `ru/index.html`, so
+nav, footer and analytics never drift, and it writes canonical, hreflang,
+`og:url`, breadcrumb JSON-LD and the language switcher from the `SLUGS` map.
 
 ```bash
-python scripts/build_lp.py      # regenerates es/ ru/ + refreshes homepage hreflang
-python scripts/i18n_sitemap.py  # (only for the full-site variant, not used today)
+python _i18n/build.py            # rebuild all 14 pages
+python _i18n/build.py contact    # rebuild one key in both languages
 ```
 
-Rules these pages must keep (checked by `scripts/check_lp.py`):
+### URL migrations must carry 301s
 
-- `<html lang="es|ru">`, absolute asset paths (`/css/`, `/images/`) — relative paths
-  break under `/es/...` depth.
-- `rel=canonical` points at **itself** (`/es/`), never at the English page.
-- Every page of the triad carries the same four `hreflang` links
-  (en / es / ru / x-default→English). One-sided hreflang is ignored by Google.
-- Nav language switcher (`EN ES RU`) with `aria-current` on the active one.
-- Forms post to Web3Forms and redirect to `/es/thanks` / `/ru/thanks`; GTM conversion
-  wiring is documented in `docs/GTM-ES-RU-conversion.md`.
+Cloudflare Workers static assets read `/ _redirects` from the site root (301/302/307/308,
+splats, ≤2,100 rules). Every slug change so far is recorded there — when renaming a
+localized page, append the old URL (extensionless, `.html` and trailing-slash forms)
+before pushing, otherwise the indexed URL 404s.
 
-Full-site localization (57 pages × 2 locales) is already translated and cached in
-`scripts/i18n_cache/{es,ru}.json`; run `python scripts/i18n_build.py build` when the
-whole site should go multilingual.
+### Two older mechanisms — do not run them
+
+- `scripts/build_lp.py` / `scripts/build_i18n.py` would regenerate `es/index.html`,
+  `es/thanks.html` and the product pages with the **old English slugs** and put the
+  landing-page form back. The ES/RU tree is hand-maintained now; treat those scripts
+  as history only.
+- `scripts/check_lp.py` asserts the old absolute-asset-path/`/es/products/...` rules —
+  it will fail against the current tree.
 
 ## Post-push self-check
 
