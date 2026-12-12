@@ -751,4 +751,64 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/kontakty"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/contact"/>
   </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/privacidad</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/konfidentsialnost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/privacy-policy"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/konfidentsialnost</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/konfidentsialnost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/privacy-policy"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/terminos</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/usloviya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/terms"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/usloviya</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/usloviya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/terms"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/sostenibilidad</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/sustainability"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/sostenibilidad"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/ustoychivoe-razvitie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/sustainability"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/ustoychivoe-razvitie</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/sustainability"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/sostenibilidad"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/ustoychivoe-razvitie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/sustainability"/>
+  </url>
 </urlset>

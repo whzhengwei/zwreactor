@@ -49,6 +49,9 @@ slugs**, never English ones (`/es/nosotros`, not `/es/about`):
 | `/contact` | `/es/contacto` | `/ru/kontakty` |
 | `/inquiry` | `/es/cotizacion` | `/ru/zapros` |
 | `/thanks` | `/es/gracias` | `/ru/spasibo` |
+| `/privacy-policy` | `/es/privacidad` | `/ru/konfidentsialnost` |
+| `/terms` | `/es/terminos` | `/ru/usloviya` |
+| `/sustainability` | `/es/sostenibilidad` | `/ru/ustoychivoe-razvitie` |
 | `/products/<en-slug>` | `/es/productos/<es-slug>` | `/ru/produktsiya/<ru-slug>` |
 | `/markets/mexico` | `/es/mercados/mexico` | — |
 | `/markets/russia`, `/markets/kazakhstan` | — | `/ru/rynki/rossiya`, `/ru/rynki/kazahstan` |
