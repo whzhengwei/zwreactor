@@ -3,3 +3,4 @@ scripts/__pycache__/
 scripts/i18n_cache/es.json
 scripts/i18n_cache/ru.json
 scripts/i18n_cache/unresolved_*.json
+_i18n/
