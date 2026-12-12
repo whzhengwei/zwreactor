@@ -89,7 +89,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
   <url>
     <loc>https://zhengweireactor.com/cases/food-grade</loc>
     <lastmod>2026-12-01</lastmod>
@@ -283,13 +282,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/es/cotizacion</loc>
+    <loc>https://zhengweireactor.com/es/contacto</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/cotizacion"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/zapros"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/kontakty"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
   </url>
   <url>
@@ -363,13 +362,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/products/storage-tank"/>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/ru/zapros</loc>
+    <loc>https://zhengweireactor.com/ru/kontakty</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/inquiry"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/cotizacion"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/zapros"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/kontakty"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/inquiry"/>
   </url>
   <url>
@@ -730,26 +729,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/casos"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/proekty"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/cases"/>
-  </url>
-  <url>
-    <loc>https://zhengweireactor.com/es/contacto</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/contact"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/contacto"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/kontakty"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/contact"/>
-  </url>
-  <url>
-    <loc>https://zhengweireactor.com/ru/kontakty</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/contact"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/contacto"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/kontakty"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/contact"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/es/privacidad</loc>
