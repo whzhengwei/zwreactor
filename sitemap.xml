@@ -790,4 +790,16 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/ustoychivoe-razvitie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/sustainability"/>
   </url>
+  <url>
+    <loc>https://zhengweireactor.com/articles/magnetic-coupling-vs-mechanical-seal</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/articles/premium-vs-factory-direct-reactors</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
