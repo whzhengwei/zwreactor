@@ -75,17 +75,20 @@ old enquiry URLs, and never publish a separate inquiry page. The English pair
 
 ### How the ES / RU corporate pages are built
 
-`_i18n/build.py` assembles the 14 corporate pages from `_i18n/<lang>/<key>.body.html`
-(key = the English slug, also the `hreflang="en"` target). It pulls header,
-footer and the three tracking blocks out of `es/index.html` / `ru/index.html`, so
-nav, footer and analytics never drift, and it writes canonical, hreflang,
-`og:url`, breadcrumb JSON-LD and the language switcher from the `SLUGS` map.
+**The HTML files are the only source of truth.** There is no generator any more:
+the `_i18n/` build folder was retired on 2026-12-14 and archived to
+`E:/工作/zw_备份/_i18n_20261214.zip` (outside the repo). It had become a
+liability — its `TRACK` regex stopped at `<!-- End Microsoft Clarity -->`, so a
+run after the HubSpot install would have silently stripped the HubSpot tag from
+20 pages.
+
+When a nav, footer, tracking or body change has to reach all 24 localized pages,
+edit them with a script that rewrites the HTML in place (that is how the HubSpot
+snippet and the enquiry→contact relink were done), then verify:
 
 ```bash
-python _i18n/build.py            # rebuild all 14 pages
-python _i18n/build.py contact    # rebuild one key in both languages
+grep -c 'hs-script-loader' es/*.html ru/*.html   # exactly 1 per page
 ```
-
 ### URL migrations must carry 301s
 
 Cloudflare Workers static assets read `/ _redirects` from the site root (301/302/307/308,
