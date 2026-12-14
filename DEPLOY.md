@@ -57,10 +57,21 @@ slugs**, never English ones (`/es/nosotros`, not `/es/about`):
 
 Page files and URL path match one-to-one (`es/nosotros.html` ↔ `/es/nosotros`).
 
-**One contact page per language.** The localized trees have no separate enquiry
-page: every ES/RU CTA (nav item included) goes to `/es/contacto` and
-`/ru/kontakty`, each with its own Web3Forms key. The English site still has both
-`/contact` and the long `/inquiry` data sheet — leave that pair alone.
+**One contact page per language — no enquiry page in any localization.**
+Rule (Vincent, 2026-12-12): every non-English language gets exactly one contact
+page and nothing else. Its nav CTA may still be labelled "Cotización" / "Запрос"
+/ "お問い合わせ", but it must resolve to that contact page.
+
+| language | contact page | form key |
+|---|---|---|
+| en | `/contact` (+ the legacy 49-field `/inquiry`, kept intentionally) | own |
+| es | `/es/contacto` | own |
+| ru | `/ru/kontakty` | own |
+
+When adding a language: copy the `es/` tree, create `<lang>/<contact-slug>` from
+the contact body, point the nav CTA and every CTA at it, add the 301s for the
+old enquiry URLs, and never publish a separate inquiry page. The English pair
+`/contact` + `/inquiry` is a deliberate exception — leave it alone.
 
 ### How the ES / RU corporate pages are built
 
