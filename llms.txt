@@ -1,44 +1,104 @@
-Reactor Specifications:
-- Pressure: Up to 10 MPa
-- Volume: 1L to 50,000L  
-- Materials: 316L, Hastelloy, Titanium, Zirconium
-- Certification: ASME VIII Div.1 design & fabrication capability, ISO 9001, ISO 14001, ISO 45001
-- Applications: Pharmaceutical, Chemical, Food Processing
+# WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD
 
-Key Features:
-- Magnetic coupling seals prevent leakage
-- Double mechanical seals available
-- Jacket heating/cooling systems
-- Custom design available
-- Fast delivery: 4-6 weeks
+> Chinese manufacturer of custom chemical reactors, hydrogenation reactors and pressure vessels, founded 2004 in Weihai, Shandong. Design pressure up to 10 MPa for production vessels, volumes from 1 L to 50,000 L, exported to 30+ countries.
 
-Company Information:
-- Founded: 2004
-- Experience: 20+ years in reactor manufacturing
-- Markets: 30+ countries worldwide
-- Quality: 100% material certificates, NDT reports
+Key facts:
 
-Contact:
-- Email: zwxsb-1@whzhengweihj.com
-- Phone: +86 13562139566
-- Website: https://zhengweireactor.com
+- Founded: 2004 (20+ years in reactor manufacturing)
+- Location: Zaobu Industrial Park, Gushan Town, Weihai, Shandong 264207, China
+- Capacity range: 1 L to 50,000 L (lab, pilot and production scales)
+- Design pressure: up to 10 MPa for production reactors; small-volume autoclaves for higher-pressure laboratory work
+- Materials: 304/316L stainless steel, duplex stainless steel, Hastelloy C276/C22/B2, titanium, zirconium, Monel 400, Inconel 600/625
+- Sealing: magnetic coupling drive (leak-free) standard; double mechanical seals available
+- Heating/cooling: jacket, semi-coil jacket, internal coil, external heat exchanger loop
+- Certifications: ISO 9001:2015, ISO 14001, ISO 45001; Type I, II & III pressure vessel manufacturing licenses (China, since 2013)
+- Standards: designed and fabricated to ASME VIII Div.1 or GB150 as specified; EN 10204 3.1 material certificates, RT/UT/PT/MT non-destructive testing, 1.5x hydrostatic test, full inspection documentation with every unit
+- Export markets: 30+ countries (Europe, Southeast Asia, Middle East, Central Asia, Latin America)
+- Contact: zwxsb-1@whzhengweihj.com · WeChat/WhatsApp +86 135 6213 9566
 
-Key Pages:
-- Industrial Reactor: https://zhengweireactor.com/products/industrial-reactor
-- Hydrogenation Reactor: https://zhengweireactor.com/products/hydrogenation-reactor
-- Non-Ferrous Reactor: https://zhengweireactor.com/products/non-ferrous-reactor
-- Pilot Reactor: https://zhengweireactor.com/products/pilot-reactor
-- Laboratory Reactor: https://zhengweireactor.com/products/lab-reactor
-- Lift & Flip Reactor: https://zhengweireactor.com/products/lift-flip-reactor
-- Complete Reactor System: https://zhengweireactor.com/products/reactor-system
-- Heat Exchanger: https://zhengweireactor.com/products/heat-exchanger
-- Storage Tank & Pressure Vessel: https://zhengweireactor.com/products/storage-tank
-- Materials Selection Guide: https://zhengweireactor.com/articles/material-selection-guide
-- Magnetic Coupling vs Mechanical Seal: https://zhengweireactor.com/articles/magnetic-coupling-vs-mechanical-seal
-- Premium vs Factory-Direct Reactors: https://zhengweireactor.com/articles/premium-vs-factory-direct-reactors
-- Case Studies: https://zhengweireactor.com/cases
-- Certificates: https://zhengweireactor.com/certificates
-- Services: https://zhengweireactor.com/services
-- Inquiry: https://zhengweireactor.com/inquiry
+## Products
 
-More at: https://zhengweireactor.com/sitemap.xml
+- [Industrial Reactor](https://zhengweireactor.com/products/industrial-reactor): Custom batch and semi-continuous production reactors in 304/316L and specialty alloys, magnetic coupling seal, jacket or coil heating/cooling.
+- [Catalytic Hydrogenation Reactor](https://zhengweireactor.com/products/hydrogenation-reactor): Hydrogenation reactors with pressure and temperature ratings selected by vessel volume and process requirements, magnetic coupling seals and multi-layer cooling coils.
+- [Non-Ferrous Metal Reactor](https://zhengweireactor.com/products/non-ferrous-reactor): Reactors in Hastelloy C276/C22/B2, titanium TA1/TA2/TA10, Monel 400 and Inconel 600/625 for highly corrosive service; full material traceability.
+- [Pilot Scale Reactor](https://zhengweireactor.com/products/pilot-reactor): 10 L to 1,000 L pilot reactors for process development and scale-up, built to the same quality standard as production units.
+- [Laboratory Reactor](https://zhengweireactor.com/products/lab-reactor): 1 L to 100 L magnetic coupling reactors for R&D and university laboratories, 304/316L, jacketed heating/cooling.
+- [Lift & Flip Reactor](https://zhengweireactor.com/products/lift-flip-reactor): Hinged lift-and-flip reactors for full interior access with viscous materials, catalyst loading and frequent batch changeover; up to 5,000 L.
+- [Complete Reactor System](https://zhengweireactor.com/products/reactor-system): Turnkey reactor, condenser, separator, PLC control and piping integrated from a single supplier.
+- [Heat Exchanger](https://zhengweireactor.com/products/heat-exchanger): Semi-coil jackets, internal cooling coils and external heat exchanger loops with calculated thermal design.
+- [Storage Tank & Pressure Vessel](https://zhengweireactor.com/products/storage-tank): Custom storage tanks and pressure vessels for chemical processing, storage and production duties.
+- [Pressure Vessel](https://zhengweireactor.com/products/pressure-vessel): Custom pressure vessels with volume, pressure, temperature, material and inspection scope reviewed per application.
+- [Nylon 66 / Copal Resin Autoclave Reactor](https://zhengweireactor.com/products/nylon66-resin-reactor): Top-agitated autoclave reactor for Nylon 66 and copal resin synthesis, double-wall jacket, overhead reflux condenser, 500 L to 20,000 L.
+
+## Industries
+
+- [Pharmaceutical](https://zhengweireactor.com/industries/pharmaceutical): GMP-ready reactors for API and intermediate production, 316L polished to 0.4 um Ra, documentation for FDA/EMA audits.
+- [Chemical](https://zhengweireactor.com/industries/chemical): Reactors for fine and specialty chemicals; jacketed and coil designs for exothermic and endothermic reactions.
+- [Agrochemical](https://zhengweireactor.com/industries/agrochemical): Reactors for pesticides, herbicides and fertilizer intermediates with corrosion-resistant materials and custom agitation.
+- [Petrochemical](https://zhengweireactor.com/industries/petrochemical): High-pressure reactors for hydrogenation, additives and specialty oil processing.
+- [Food](https://zhengweireactor.com/industries/food): Sanitary 316L reactors for beverage, flavor and food additive production, CIP-compatible.
+- [Ethanol & Sugar](https://zhengweireactor.com/industries/ethanol-sugar): Fermenters, molasses tanks, saccharification reactors and distillation-side heat exchangers.
+
+## Case Studies
+
+- [Petrochemical Hydrogenation — 2,000 L at 5 MPa / 250 C](https://zhengweireactor.com/cases/petrochemical-hydrogenation): Catalytic hydrogenation reactor with self-priming agitation, delivered to a major Chinese oil and gas group.
+- [Pesticide Hydrogenation — 5,000 L at 7 MPa (x2)](https://zhengweireactor.com/cases/pesticide-hydrogenation): Two high-pressure hydrogenation reactors in S31603 + Q345R composite plate.
+- [High-Temperature Mesophase — 15,000 L at 470 C (x4)](https://zhengweireactor.com/cases/high-temperature-mesophase): Four 15,000 L reactors at 470 C / 2.5 MPa in S30408 for a mesophase carbon microsphere line.
+- [Pharmaceutical API Reactor](https://zhengweireactor.com/cases/pharma-api): 2,000 L stainless steel reactor for API intermediate synthesis, Ra <= 0.4 um polish, validated cleaning procedure.
+- [Hastelloy High Pressure Reactor](https://zhengweireactor.com/cases/hastelloy-reactor): Hastelloy C276/B2 reactor with explosion-bonded clad plate for chloride service.
+- [Polymerization Reactor — Epoxy Resin](https://zhengweireactor.com/cases/polymerization): 10,000 L epoxy resin polymerization reactor with helical ribbon agitator for 10 to 50,000 cP viscosity swing.
+- [Polyester Resin Production Line](https://zhengweireactor.com/cases/polyester-resin): Complete unsaturated polyester resin system: reaction pot, fractionating column, condenser and wetted piping.
+- [Alcohol Distillation — Food Grade](https://zhengweireactor.com/cases/alcohol-distillation): Food-grade distillation system with mirror-polished 316L surfaces.
+- [Food-Grade Reactor — Beverage](https://zhengweireactor.com/cases/food-grade): 3,000 L food-grade reactor, electropolished interior, CIP-validated design.
+- [High-Pressure Storage Tank](https://zhengweireactor.com/cases/high-pressure-tank): 15 m3 stainless steel pressure water tank at 2.0 MPa to drinking water sanitation standards.
+- [High Pressure Pipeline Engineering](https://zhengweireactor.com/cases/high-pressure-pipeline): High-pressure piping for synthetic ammonia, urea, methanol and hydrocracking service, engineered segment by segment.
+
+## Technical Articles
+
+- [Material Selection Guide for Reactors](https://zhengweireactor.com/articles/material-selection-guide): 304 vs 316L vs duplex vs Hastelloy by chloride content, temperature and cost.
+- [Magnetic Coupling vs Mechanical Seal](https://zhengweireactor.com/articles/magnetic-coupling-vs-mechanical-seal): How each shaft seal works, failure modes and cost of ownership.
+- [Magnetic Coupling Seal vs Packing Seal](https://zhengweireactor.com/articles/magnetic-vs-packing-seal): Why packing seals leak and when magnetic coupling is required for toxic or flammable media.
+- [Jacket vs Internal Coil](https://zhengweireactor.com/articles/jacket-vs-coil-heat-transfer): Semi-coil, full and dome jackets compared with internal coils for heat transfer and cost.
+- [Jacket Design, Material Selection & Seal Technology](https://zhengweireactor.com/articles/jacket-material-seal-guide): Practical guide to reactor jackets, materials and mechanical seals.
+- [7 Batch Reactor Defects](https://zhengweireactor.com/articles/batch-reactor-article): Agitator dead zones, jacket sizing errors, weld quality, nozzle placement and material selection mistakes.
+- [Hydrogenation Reactor Safety](https://zhengweireactor.com/articles/hydrogenation-reactor-safety): Seal design, material selection and safety systems for high-pressure hydrogen service.
+- [Hydrogenation Reactor Price](https://zhengweireactor.com/articles/hydrogenation-reactor-price): What drives the price of a custom hydrogenation reactor, 1 L to 10,000 L.
+- [Scale-Up Reactor Process](https://zhengweireactor.com/articles/scale-up-reactor-process): Mixing, heat transfer and mass transfer from lab to pilot to production.
+- [Reactor Maintenance Guide](https://zhengweireactor.com/articles/reactor-maintenance-guide): Seal inspection, agitation checks, pressure testing schedules and corrosion monitoring.
+- [Pharmaceutical Reactor Export Guide](https://zhengweireactor.com/articles/pharma-export-guide): Nine pitfalls in pharma, pesticide and dye reactor projects, from GMP compliance to corrosion failure.
+- [Premium vs Factory-Direct Reactors](https://zhengweireactor.com/articles/premium-vs-factory-direct-reactors): What the price difference between premium mixing brands and factory-direct reactors actually buys.
+- [Stainless Steel Reactor Manufacturer](https://zhengweireactor.com/articles/stainless-steel-reactor-manufacturer): Capabilities, capacity range and documentation standard of our stainless steel reactors.
+
+## Markets
+
+- [Southeast Asia](https://zhengweireactor.com/markets/southeast-asia)
+- [Vietnam — Hydrogenation Reactors](https://zhengweireactor.com/markets/vietnam-hydrogenation-reactor)
+- [Middle East & GCC](https://zhengweireactor.com/markets/middle-east)
+- [Kazakhstan](https://zhengweireactor.com/markets/kazakhstan): EAC (TR CU 032/2013) compliance and local-content partner fabrication.
+- [Russia](https://zhengweireactor.com/markets/russia)
+- [Mexico](https://zhengweireactor.com/markets/mexico): Hydrogenation to 9 MPa, duplex and C-276 construction, ASME VIII Div.1.
+- [South America](https://zhengweireactor.com/markets/south-america)
+
+## Company
+
+- [About Us](https://zhengweireactor.com/about): Company history, factory and quality system since 2004.
+- [Quality Certifications](https://zhengweireactor.com/certificates): Licenses, ISO certificates and inspection documentation.
+- [Services](https://zhengweireactor.com/services): Design, fabrication, inspection, spare parts, operator training and commissioning.
+- [Sustainability](https://zhengweireactor.com/sustainability): Long-life design, efficient heat transfer and lower energy consumption.
+- [Contact Us](https://zhengweireactor.com/contact): Email, phone, WeChat/WhatsApp and office address.
+- [Request a Technical Quote](https://zhengweireactor.com/inquiry): Send process conditions, medium, volume and pressure to get a technical proposal.
+
+## Languages
+
+- Spanish: https://zhengweireactor.com/es/
+- Russian: https://zhengweireactor.com/ru/
+
+## Optional
+
+- [Full sitemap](https://zhengweireactor.com/sitemap.xml)
+- [All articles](https://zhengweireactor.com/articles)
+- [All case studies](https://zhengweireactor.com/cases)
+- [All industries](https://zhengweireactor.com/industries)
+- [All markets](https://zhengweireactor.com/markets)
+- [Privacy Policy](https://zhengweireactor.com/privacy-policy)
+- [Terms & Conditions](https://zhengweireactor.com/terms)
