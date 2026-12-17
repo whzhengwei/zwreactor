@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Escalado de un proceso con reactor: qué cambia del laboratorio a la producción</title>
+<meta name="description" content="Semejanza geométrica, tiempo de mezcla, transferencia de calor y de materia al escalar: qué cambia del reactor de 5 L al de 5.000 L y cuándo usar un reactor piloto.">
+<meta property="og:title" content="Escalado de un proceso con reactor: del laboratorio a la producción | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Semejanza geométrica, tiempo de mezcla, transferencia de calor y de materia al escalar: qué cambia del reactor de 5 L al de 5.000 L y cuándo usar un reactor piloto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhengweireactor.com/es/articulos/guia-escalado-proceso-reactor">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Escalado de un proceso con reactor: del laboratorio a la producción | WEIHAI ZHENGWEI">
+<meta name="twitter:description" content="Semejanza geométrica, tiempo de mezcla, transferencia de calor y de materia al escalar: qué cambia del reactor de 5 L al de 5.000 L y cuándo usar un reactor piloto.">
+<link rel="canonical" href="https://zhengweireactor.com/es/articulos/guia-escalado-proceso-reactor">
+<link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/scale-up-reactor-process">
+<link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-escalado-proceso-reactor">
+<link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-masshtabirovaniyu-reaktora">
+<link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/scale-up-reactor-process">
+<meta property="og:locale" content="es_ES">
+<link rel="stylesheet" href="../../css/articles.css">
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Inicio",
+   "item": "https://zhengweireactor.com/es/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artículos técnicos",
+   "item": "https://zhengweireactor.com/es/articulos"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Escalado de un proceso con reactor",
+   "item": "https://zhengweireactor.com/es/articulos/guia-escalado-proceso-reactor"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Escalado de un proceso con reactor",
+ "description": "Qué cambia al escalar un proceso con reactor: semejanza geométrica, tiempo de mezcla, coeficiente de transferencia, transferencia de materia y papel del reactor piloto.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/"
+ },
+ "datePublished": "2026-10-26",
+ "dateModified": "2026-10-26",
+ "inLanguage": "es",
+ "image": "https://zhengweireactor.com/images/hero.jpg",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Inicio</a>
+      <div class="nav-dropdown">
+        <a href="../nosotros.html" class="nav-link">Nosotros</a>
+        <a href="../certificaciones.html" class="nav-link">Certificaciones</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link active">Productos</a>
+        <ul class="dropdown-menu">
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de aleaciones especiales</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor basculante</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <a href="../sectores.html" class="nav-link">Sectores</a>
+      <a href="../soluciones.html" class="nav-link">Soluciones</a>
+      <a href="../mercados.html" class="nav-link">Mercados</a>
+      <a href="../servicios.html" class="nav-link">Servicios</a>
+      <a href="../casos.html" class="nav-link">Casos</a>
+      <a href="../sostenibilidad.html" class="nav-link">Sostenibilidad</a>
+      <a href="../contacto.html" class="nav-link">Contacto</a>
+      <a href="../contacto.html" class="nav-link nav-cta">Cotización</a>
+      <div class="lang-switch" role="group" aria-label="Language selector"><a href="/articles/scale-up-reactor-process" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/articulos/guia-escalado-proceso-reactor" hreflang="es" lang="es" class="lang-link" aria-current="true">ES</a><a href="/ru/stati/gid-po-masshtabirovaniyu-reaktora" hreflang="ru" lang="ru" class="lang-link">RU</a></div>
+    </nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="container">
+  <header>
+    <h1>Escalado de un proceso con reactor: qué cambia del laboratorio a la producción</h1>
+  <div class="subtitle">Escalado &middot; 8 min de lectura</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD &middot; Especialistas en reactores químicos &middot; Publicado el 14 dic 2026</div>
+  </header>
+
+  <article>
+<p>Escalar un proceso químico del laboratorio a la producción es uno de los aspectos más mal entendidos de la ingeniería de reactores. El error es suponer que &laquo;más grande es solo más grande&raquo;: que si una reacción funciona en un reactor de laboratorio de 5 L, funcionará en uno de producción de 5.000 L con dimensiones proporcionales.</p>
+<p>No lo hará. La mezcla, la transferencia de calor y la transferencia de materia se comportan de forma distinta a escalas distintas. Ignorar esas diferencias es cómo se arruinan lotes, se rediseñan reactores y se retrasan proyectos meses.</p>
+<p>Esta guía explica qué cambia durante el escalado y cómo planificarlo.</p>
+
+<h2>1. Semejanza geométrica &mdash; la base</h2>
+<p>El primer principio del escalado es la semejanza geométrica: la relación entre cada dimensión del reactor de producción debe coincidir con la del reactor de laboratorio.</p>
+<p>Esto significa:</p>
+<ul>
+  <li>La relación diámetro-altura se mantiene</li>
+  <li>La relación diámetro del impulsor-diámetro del tanque se mantiene</li>
+  <li>La relación holgura desde el fondo-diámetro del impulsor se mantiene</li>
+  <li>La relación ancho de deflector-diámetro del tanque se mantiene</li>
+</ul>
+<p>Sin semejanza geométrica no está escalando: está construyendo algo completamente distinto. Los patrones de flujo, las características de mezcla y el rendimiento de transferencia de calor cambiarán de forma impredecible.</p>
+
+<h2>2. El tiempo de mezcla aumenta con la escala</h2>
+<p>El tiempo de mezcla no escala linealmente. En un reactor de 5 L, la mezcla completa puede tardar 30 segundos. En un reactor de 5.000 L con semejanza geométrica, puede tardar 5&ndash;10 minutos.</p>
+<p>Esto importa para:</p>
+<ul>
+  <li><strong>Adición de reactivo:</strong> si añade reactivo más rápido de lo que se mezcla, las concentraciones locales pueden provocar reacciones secundarias</li>
+  <li><strong>Control de temperatura:</strong> una mala mezcla crea puntos calientes donde la reacción avanza demasiado rápido</li>
+  <li><strong>Calidad del producto:</strong> una mezcla inconsistente lleva a variación entre lotes</li>
+</ul>
+
+<h2>3. El coeficiente de transferencia de calor cae con la escala</h2>
+<p>El coeficiente de transferencia de calor (U) no se mantiene constante durante el escalado. Al aumentar el volumen del reactor, la relación superficie-volumen disminuye, lo que significa menos área de transferencia por unidad de masa de reacción.</p>
+<p>Por eso los reactores grandes suelen necesitar serpentines internos o bucles externos de intercambiador: la camisa sola no puede retirar calor lo bastante rápido a escala de producción.</p>
+
+<h2>4. Limitaciones de transferencia de materia en reactores grandes</h2>
+<p>En reacciones gas-líquido (hidrogenación, oxidación, fermentación), la transferencia de materia se vuelve un factor limitante con la escala. El área interfacial gas-líquido por unidad de volumen disminuye al crecer el reactor y la distribución del gas se vuelve menos uniforme.</p>
+<p>Por eso los reactores de hidrogenación a escala de producción suelen usar impulsores especializados (turbinas Rushton, impulsores autoaspirantes) diseñados para maximizar el contacto gas-líquido.</p>
+
+<h2>5. Cuándo usar un reactor piloto</h2>
+<p>Un reactor piloto (normalmente 100&ndash;1.000 L) está recomendado cuando:</p>
+<ul>
+  <li>La reacción es muy exotérmica (la retirada de calor es crítica)</li>
+  <li>El proceso implica transferencia de materia gas-líquido (hidrogenación, oxidación)</li>
+  <li>La calidad del producto es sensible al tiempo de mezcla o al control de temperatura</li>
+  <li>La reacción nunca se ha ejecutado a escala de producción</li>
+  <li>Los requisitos regulatorios exigen datos de validación del proceso</li>
+</ul>
+<div class="rule"><strong>El reactor piloto no es un lujo.</strong> Es una herramienta de mitigación de riesgo. El coste de un reactor piloto es siempre menor que el de un lote de producción fallido o de un rediseño del reactor tras la puesta en marcha.</div>
+
+<h2>6. Puntos de control del escalado</h2>
+<table>
+  <tr><td>Parámetro</td><td>Laboratorio (5 L)</td><td>Piloto (500 L)</td><td>Producción (5.000 L)</td></tr>
+  <tr><td>Tiempo de mezcla</td><td>~30 s</td><td>~2&ndash;3 min</td><td>~5&ndash;10 min</td></tr>
+  <tr><td>Área de transferencia/vol.</td><td>1,0 (referencia)</td><td>0,6</td><td>0,35</td></tr>
+  <tr><td>Velocidad de adición de reactivo</td><td>1,0&times;</td><td>0,5&times; (escalado)</td><td>0,25&times; (escalado)</td></tr>
+  <tr><td>Modificaciones necesarias</td><td>Ninguna</td><td>Puede necesitar serpentines internos</td><td>Casi siempre necesita serpentines o bucle externo</td></tr>
+</table>
+
+<div class="cta-box">
+  <p><strong>¿Planea escalar del laboratorio a la producción? Empiece por un reactor piloto. Envíenos sus datos de laboratorio y calcularemos los parámetros de piloto y producción.</strong></p>
+  <a href="../contacto.html">Solicitar cotización</a>
+</div>
+  </article>
+
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <h2 class="section-title">Contenido relacionado</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="guia-dimensionado-volumen-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Guía de dimensionado de volumen del reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Volumen nominal, de trabajo y de carga.</span></a>
+      <a href="guia-seleccion-agitador.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Guía de selección de agitador</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Familia de impulsor por banda de viscosidad.</span></a>
+      <a href="../casos.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Casos de proyecto</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Unidades entregadas en servicio químico.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. se fundó en 2004. Durante más de 20 años hemos diseñado y fabricado reactores con acoplamiento magnético y equipos de proceso completos. Cada equipo se calcula para su medio, temperatura y presión, no es un producto de catálogo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de aleaciones especiales</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor basculante</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="../nosotros.html">Nosotros</a></li>
+          <li><a href="../certificaciones.html">Certificaciones</a></li>
+          <li><a href="../casos.html">Casos</a></li>
+          <li><a href="../sectores.html">Sectores</a></li>
+          <li><a href="../soluciones.html">Soluciones</a></li>
+          <li><a href="../mercados.html">Mercados</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../sostenibilidad.html">Sostenibilidad</a></li>
+          <li><a href="../articulos.html">Base de conocimiento</a></li>
+          <li><a href="../contacto.html">Solicitud de cotización</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <address>
+          <p>Zaobu Industrial Park, Gushan Town,<br>Weihai Economic &amp; Technological Development Zone,<br>Shandong Province, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>&#128201; Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2004&ndash;2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. Todos los derechos reservados. | <a href="../privacidad.html" style="color:var(--copper-light);text-decoration:none;">Política de privacidad</a> | <a href="../terminos.html" style="color:var(--copper-light);text-decoration:none;">Términos</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../../js/main.js"></script>
+</body>
+</html>
