@@ -53,6 +53,7 @@ slugs**, never English ones (`/es/nosotros`, not `/es/about`):
 | `/sustainability` | `/es/sostenibilidad` | `/ru/ustoychivoe-razvitie` |
 | `/products/<en-slug>` | `/es/productos/<es-slug>` | `/ru/produktsiya/<ru-slug>` |
 | `/solutions`, `/solutions/<en-slug>` | `/es/soluciones`, `/es/soluciones/<es-slug>` | `/ru/resheniya`, `/ru/resheniya/<ru-slug>` |
+| `/articles`, `/articles/<en-slug>` | `/es/articulos`, `/es/articulos/<es-slug>` | `/ru/stati`, `/ru/stati/<ru-slug>` |
 | `/markets/mexico` | `/es/mercados/mexico` | — |
 | `/markets/russia`, `/markets/kazakhstan` | — | `/ru/rynki/rossiya`, `/ru/rynki/kazahstan` |
 
@@ -77,6 +78,20 @@ JSON-LD block, and the standard GTM/Clarity/HubSpot blocks. Nav label is
 header and footer).
 
 
+
+### Content sync rules (Vincent, 2026-12-17)
+
+1. **EN → ES/RU is mandatory.** Any change to an English page (copy, numbers, links,
+   structured data) is mirrored to the Spanish and Russian counterparts in the same
+   commit. Never ask whether to sync — just do it.
+2. **ES/RU → EN is NOT required.** Spanish and Russian may carry content that has no
+   English counterpart (market-specific pages, local news, regional offers). Do not
+   back-fill the English site because an ES/RU page has something new.
+3. **Anchors stay inside their language.** EN pages link only to EN pages, ES to ES,
+   RU to RU. The only cross-language references allowed are the
+   `<link rel="alternate" hreflang=...>` tags and the header language switcher. Programmatic check: no `href` on an
+   `es/` or `ru/` page may resolve to `articles/`, `products/`, `solutions/`, `cases/`
+   or `industries/` (root-level English trees).
 
 **One contact page per language — no enquiry page in any localization.**
 Rule (Vincent, 2026-12-12): every non-English language gets exactly one contact
