@@ -802,4 +802,214 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/hydrogenation</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/gidrirovanie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/polymerization</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/polymerization"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/polimerizatsiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/polymerization"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/api-intermediates</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/intermedios-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/api-intermediaty"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/fine-chemical</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/quimica-fina"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/tonkaya-khimiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/high-temperature</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/high-temperature"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/vysokotemperaturnye"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/high-temperature"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/solutions/solvent-recovery</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/rekuperatsiya-rastvoriteley"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/hidrogenacion</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/gidrirovanie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/gidrirovanie</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/gidrirovanie"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/hydrogenation"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/polimerizacion</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/polymerization"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/polimerizatsiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/polymerization"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/polimerizatsiya</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/polymerization"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/polimerizatsiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/polymerization"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/intermedios-api</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/intermedios-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/api-intermediaty"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/api-intermediaty</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/intermedios-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/api-intermediaty"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/api-intermediates"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/quimica-fina</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/quimica-fina"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/tonkaya-khimiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/tonkaya-khimiya</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/quimica-fina"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/tonkaya-khimiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/fine-chemical"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/alta-temperatura</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/high-temperature"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/vysokotemperaturnye"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/high-temperature"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/vysokotemperaturnye</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/high-temperature"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/vysokotemperaturnye"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/high-temperature"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/soluciones/recuperacion-disolventes</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/rekuperatsiya-rastvoriteley"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/resheniya/rekuperatsiya-rastvoriteley</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/soluciones/recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/resheniya/rekuperatsiya-rastvoriteley"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
+  </url>
 </urlset>
