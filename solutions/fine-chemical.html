@@ -118,6 +118,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Tell us the two extremes &mdash; the most shear-sensitive intermediate and the most viscous residue. One impeller seldom serves both without compromise; a changeable agitator and a drive sized on the worst case is the honest answer."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "C-276 or B2 &mdash; which grade should we specify?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "B2 for reducing, chloride-heavy media (hydrochloric, sulfuric-rich service); C-276 for the broader oxidising-plus-chloride envelope. The choice follows chloride chemistry, temperature and pressure together &mdash; send the medium data and we will grade it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How are the clad welds handled?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Welded with consumables matched to the alloy layer so the corrosion-resistant face carries through the joint, and covered by NDT. The weld procedure qualification and welder qualifications are part of the FAT package."
+   }
   }
  ]
 }
@@ -220,6 +236,60 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Sizing Guide</p>
+      <h2 class="section-title">Material by Medium &mdash; Which Grade and Why</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>If your medium…</th><th>We specify</th><th>Why</th></tr></thead>
+        <tbody>
+        <tr><td>Neutral solvent, no chlorides, below 100 &deg;C</td><td>S31603/316L (or Q345R where the recipe allows)</td><td>Stainless is enough; alloy is not a virtue by itself.</td></tr>
+        <tr><td>Chlorides, reducing (HCl, H&#8322;SO&#8324;-rich)</td><td>Hastelloy B2 &mdash; solid or explosively bonded clad</td><td>B2 is the grade for reducing, chloride-heavy service.</td></tr>
+        <tr><td>Chlorides with oxidising conditions</td><td>Hastelloy C-276 (solid or clad)</td><td>C-276 covers the broader oxidising-plus-chloride envelope.</td></tr>
+        <tr><td>Chlorides plus pressure &mdash; solid alloy price hurts</td><td>Explosively bonded clad: alloy liner on Q345R / 316L base</td><td>Delivered cost about 40% below solid Hastelloy; the base carries pressure, the liner carries corrosion.</td></tr>
+        <tr><td>Wet chlorine / hypochlorite / chlorine dioxide</td><td>C-276 wetted path; weld consumables matched to the alloy layer</td><td>Few materials survive these media; clad welds are covered by NDT.</td></tr>
+        <tr><td>Multi-product campaigns (solvents, pH swings)</td><td>Changeable agitator; seal and gaskets checked against the whole media list</td><td>Compatibility is checked against the full list, not the first product.</td></tr>
+        <tr><td>Chlorides above 300 &deg;C</td><td>Reviewed case by case &mdash; grade and joint design</td><td>In this window the grade and the gaskets decide service life.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Wrong Fit</p>
+      <h2 class="section-title">Five Cases Where This Line Is the Wrong Answer</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>The medium is neutral and chloride-free</h3>
+        <p>Paying for Hastelloy on a duty 316L handles is money spent on nothing. Send the medium table and we will say which grade is enough &mdash; even when the cheaper answer earns us less.</p>
+      </div>
+      <div class="app-card">
+        <h3>You need a glass-lined or PTFE-lined reactor</h3>
+        <p>We do not build glass-lined (MSGL) reactors. For strong acid at atmospheric pressure a glass-lined or lined vessel may be the right machine &mdash; we will say so rather than quote stainless that will not last.</p>
+      </div>
+      <div class="app-card">
+        <h3>You expect 316L to hold hot chloride</h3>
+        <p>316L is the default and usually fine &mdash; until chloride, temperature and pH combine. If your spec says 316L for a hot chloride stream, we flag it before fabrication.</p>
+      </div>
+      <div class="app-card">
+        <h3>You only need mixing or storage</h3>
+        <p>If the step is dissolve-and-hold, the right purchase is a steel or coated mixing tank &mdash; not a reactor with a pressure envelope you never pressurise.</p>
+      </div>
+      <div class="app-card">
+        <h3>The product list is still open</h3>
+        <p>Alloy or clad selection needs the media table. With an open-ended list, the honest answer is 316L now with a review plan, or wait for the list.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">The Line, Step by Step</p>
       <h2 class="section-title">What the Skid Includes and Why</h2>
     </div>
@@ -312,6 +382,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Reference Record</p>
+      <h2 class="section-title">Hastelloy Reactor System &mdash; Europe</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Record data</th><th>What the record shows</th></tr></thead>
+        <tbody>
+        <tr><td>Medium</td><td>Chloride-bearing, elevated temperature and pressure</td></tr>
+        <tr><td>Material</td><td>Hastelloy B2 / C-276; explosively bonded clad (alloy liner on carbon-steel or stainless base)</td></tr>
+        <tr><td>Result</td><td>Service life about 5&times; what 316L would give in this medium; cost about 40% below solid Hastelloy; no chloride stress-corrosion cracking after 2 years</td></tr>
+        <tr><td>Welds</td><td>Consumables matched to the alloy layer; corrosion-resistant face carried through the joint; covered by NDT</td></tr>
+        <tr><td>Acceptance</td><td>Witnessed 1.5&times; hydrostatic test, NDT reports, EN 10204 3.1 certificates, document-to-nameplate consistency check</td></tr>
+        <tr><td>Also delivered</td><td>Matched pair 5,000 L &times; 2 at 7 MPa, S31603 + Q345R composite plate (agrochemical, April 2021)</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -380,6 +467,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>How do I know my agitation scheme will work for the whole product list?</h3>
         <p>Tell us the two extremes &mdash; the most shear-sensitive intermediate and the most viscous residue. One impeller seldom serves both without compromise; a changeable agitator and a drive sized on the worst case is the honest answer.</p>
+      </div>
+      <div class="faq-item">
+        <h3>C-276 or B2 &mdash; which grade should we specify?</h3>
+        <p>B2 for reducing, chloride-heavy media (hydrochloric, sulfuric-rich service); C-276 for the broader oxidising-plus-chloride envelope. The choice follows chloride chemistry, temperature and pressure together &mdash; send the medium data and we will grade it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How are the clad welds handled?</h3>
+        <p>Welded with consumables matched to the alloy layer so the corrosion-resistant face carries through the joint, and covered by NDT. The weld procedure qualification and welder qualifications are part of the FAT package.</p>
       </div>
     </div>
   </div>

@@ -115,6 +115,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Ambas opciones. La camisa y su circuito de aceite se diseñan juntos; el calentador, la bomba y el depósito de expansión pueden ir en el paquete o adaptarse al equipo que ya tiene."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Por qué los vasos se construyen como tren emparejado y no uno a uno?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Porque la etapa de tratamiento térmico corre en trenes paralelos: la deriva entre vasos aparece como deriva de producto. Dimensiones, disposición de boquillas, FAT y documentación iguales son lo que mantiene cuatro vasos como una línea."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué limita el diseño a 470 &deg;C: la presión o la temperatura?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "La temperatura. 2,5 MPa es lo de menos; el punto de 470 &deg;C es la restricción, y el sellado y las juntas se eligen para el tope de la ventana mientras el comportamiento térmico del vaso es parte del diseño, no un supuesto."
+   }
   }
  ]
 }
@@ -203,6 +219,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="app-card">
         <h3>Un vaso especificado, cuatro construidos</h3>
         <p>Los trenes en paralelo se desvían si los vasos difieren. Dimensiones, disposición de boquillas, FAT y documentación iguales son lo que mantiene un tren de cuatro corriendo como una línea.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Guía de selección</p>
+      <h2 class="section-title">Fuente de calor, grado y ventana &mdash; qué decide qué</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Si su servicio…</th><th>Especificamos</th><th>Por qué</th></tr></thead>
+        <tbody>
+        <tr><td>Hasta ~200 &deg;C</td><td>Camisa de vapor o agua caliente</td><td>El vapor está limitado a unos 200 &deg;C a presiones prácticas.</td></tr>
+        <tr><td>200 &ndash; 350 &deg;C</td><td>Camisa de aceite térmico con calentador, bomba de circulación y depósito de expansión</td><td>La ruta estándar por encima del vapor.</td></tr>
+        <tr><td>350 &ndash; 470 &deg;C</td><td>S30408 o S31603 revisados contra temperatura, tiempo de permanencia y atmósfera; paquete de sellado y juntas de alta temperatura</td><td>Entregado: 15.000 L &times; 4 a 470 &deg;C / 2,5 MPa.</td></tr>
+        <tr><td>Más de 470 &deg;C</td><td>Se revisa &mdash; no es un sobre estándar</td><td>Se cotiza solo tras revisión de material; no de catálogo.</td></tr>
+        <tr><td>Presión a alta temperatura</td><td>2,5 MPa a 470 &deg;C entregados; hasta 10 MPa a temperaturas menores</td><td>La presión es lo de menos; la temperatura decide.</td></tr>
+        <tr><td>Un solo vaso</td><td>Tren emparejado: dimensiones, disposición de boquillas, FAT y documentación idénticos</td><td>Los trenes en paralelo se desvían si los vasos difieren: el producto sigue.</td></tr>
+        <tr><td>Rampas de calentamiento rápidas</td><td>Rampa de arranque y diseño de soportes y dilatación indicados en los planos</td><td>La dilatación de un vaso de 15 m es una entrada de diseño, no un problema de obra.</td></tr>
+        <tr><td>Comprobación de aislamiento</td><td>Lana mineral con chapa; pérdida térmica declarada</td><td>Cifra de pérdida en el papel, no supuesta.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Encaje equivocado</p>
+      <h2 class="section-title">Cinco casos en los que esta línea es la respuesta equivocada</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>El proceso necesita calentamiento directo a llama o gases de combustión</h3>
+        <p>Nuestro alcance es el vaso con camisa y su circuito de aceite térmico. Un horno de calentamiento directo es otra máquina: se lo diremos.</p>
+      </div>
+      <div class="app-card">
+        <h3>Solo necesita 150 &deg;C</h3>
+        <p>Por debajo de ~200 &deg;C una camisa de vapor o agua caliente es más barata y sencilla; el circuito de aceite térmico se compra para las temperaturas que tiene que alcanzar, no por defecto.</p>
+      </div>
+      <div class="app-card">
+        <h3>Quiere un solo vaso para un servicio en trenes</h3>
+        <p>Si su línea corre en trenes paralelos, un vaso no sirve: la deriva entre vasos aparece como deriva de producto. Compre el juego emparejado o planifique cambios.</p>
+      </div>
+      <div class="app-card">
+        <h3>Eligió el material por precio a 470 &deg;C</h3>
+        <p>A 470 &deg;C la selección de material, no el precio, decide si el vaso dura: el 304 mantiene fluencia y oxidación en un rango manejable; un grado más barato fuera de su ventana aparece como corrosión y parada.</p>
+      </div>
+      <div class="app-card">
+        <h3>Su servicio salta entre 200 y 470 &deg;C cada semana</h3>
+        <p>Un vaso diseñado para el tope de la ventana también tiene que sobrevivir los saltos: la fatiga térmica es un caso de diseño. Envíe el ciclo, no solo el pico.</p>
       </div>
     </div>
   </div>
@@ -303,6 +374,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Registro de referencia</p>
+      <h2 class="section-title">Microesferas de carbono mesofase &mdash; Binzhou, Shandong</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Dato del registro</th><th>Qué muestra el registro</th></tr></thead>
+        <tbody>
+        <tr><td>Volumen</td><td>15.000 L &times; 4 &mdash; tren emparejado</td></tr>
+        <tr><td>Servicio de diseño</td><td>2,5 MPa / 470 &deg;C</td></tr>
+        <tr><td>Material</td><td>S30408 (inoxidable 304)</td></tr>
+        <tr><td>Aplicación</td><td>Microesferas de carbono mesofase &mdash; tratamiento térmico</td></tr>
+        <tr><td>Registro</td><td>Registro de proyecto 2021&ndash;2026; 470 &deg;C es la temperatura de trabajo más alta entre nuestras entregas de producción</td></tr>
+        <tr><td>Por qué emparejado</td><td>Trenes paralelos; la deriva entre vasos aparece como deriva de producto &mdash; diseño, FAT y documentación iguales mantienen los cuatro como una línea</td></tr>
+        <tr><td>Restricción</td><td>El punto de 470 &deg;C, no los 2,5 MPa; sellado y juntas elegidos para el tope de la ventana</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -371,6 +460,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>¿Entregan el skid de aceite térmico o solo el vaso?</h3>
         <p>Ambas opciones. La camisa y su circuito de aceite se diseñan juntos; el calentador, la bomba y el depósito de expansión pueden ir en el paquete o adaptarse al equipo que ya tiene.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Por qué los vasos se construyen como tren emparejado y no uno a uno?</h3>
+        <p>Porque la etapa de tratamiento térmico corre en trenes paralelos: la deriva entre vasos aparece como deriva de producto. Dimensiones, disposición de boquillas, FAT y documentación iguales son lo que mantiene cuatro vasos como una línea.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Qué limita el diseño a 470 &deg;C: la presión o la temperatura?</h3>
+        <p>La temperatura. 2,5 MPa es lo de menos; el punto de 470 &deg;C es la restricción, y el sellado y las juntas se eligen para el tope de la ventana mientras el comportamiento térmico del vaso es parte del diseño, no un supuesto.</p>
       </div>
     </div>
   </div>

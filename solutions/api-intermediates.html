@@ -118,6 +118,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Full drain, zero dead legs, spray-ball coverage and a roughness that can be cleaned between campaigns. If you change solvents across campaigns, seal and gasket compatibility is checked against the full list of media, not only the first one."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Why a double mechanical seal with barrier fluid rather than magnetic coupling?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On the 2,000 L API unit in India the agitator is an anchor + Rushton turning in solvent: a double mechanical seal with barrier fluid system is the conventional API answer there, and the barrier fluid keeps the seal faces clean. Magnetic coupling stays the default where hydrogen, chlorides or very volatile solvents are present. The seal follows the medium and the agitator."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What did the customer&rsquo;s QA actually accept?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The documentation package as issued: material certificates per EN 10204 3.1, WPS and qualifications, NDT reports, hydrostatic report, finish verification report, as-built drawings and P&amp;ID, O&amp;M manual, certificate of conformity &mdash; accepted without follow-up requests. That is the part other suppliers usually get asked for again."
+   }
   }
  ]
 }
@@ -220,6 +236,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Sizing Guide</p>
+      <h2 class="section-title">Vessel, Finish, Temperature, Documentation &mdash; What Decides What</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>If your step…</th><th>We specify</th><th>Why</th></tr></thead>
+        <tbody>
+        <tr><td>Laboratory / early phase, 50&ndash;200 L</td><td>Pilot vessel, 316L, same agitator family, full-drain bottom</td><td>Scale-up stays a change of size; geometry and hydrodynamics carry over.</td></tr>
+        <tr><td>2,000 L typical API kettle</td><td>316L electropolished Ra &le; 0.4 &micro;m, anchor + Rushton, semi-coil jacket</td><td>Delivered: the 2,000 L API unit in India &mdash; 0.4 MPa vessel / 0.6 MPa jacket, &minus;10 to 180 &deg;C.</td></tr>
+        <tr><td>Multi-step recipe from &minus;10 to 180 &deg;C</td><td>Dual-circuit jacket: chilled water/brine + thermal oil</td><td>One jacket cannot both cool and reach 180 &deg;C.</td></tr>
+        <tr><td>Solvents (DCM, THF, methanol, toluene)</td><td>CT4 explosion-proof drive; magnetic coupling or double mechanical seal with barrier fluid</td><td>The seal sees solvent vapour, not water.</td></tr>
+        <tr><td>Chloride-bearing intermediate</td><td>Hastelloy C-276 or 904L wetted path, solid or clad</td><td>316L will not give an acceptable service life in hot chloride.</td></tr>
+        <tr><td>Finish checked by audit</td><td>Ra &le; 0.4 &micro;m measured and reported; CIP spray balls; sanitary tri-clamp throughout</td><td>A claim without a number is not a specification.</td></tr>
+        <tr><td>Pressure above atmospheric (H&#8322; step or pressure reaction)</td><td>Reviewed up to 10 MPa; standard API kettle envelope 0.4 MPa vessel / 0.6 MPa jacket</td><td>Quoted case by case.</td></tr>
+        <tr><td>Hydrogenation step</td><td>Quoted on the hydrogenation line scope: magnetic coupling, gas-inducing agitation, up to 10 MPa</td><td>The hydrogenation line covers the pressure envelope this line does not.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Wrong Fit</p>
+      <h2 class="section-title">Five Cases Where This Line Is the Wrong Answer</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>You only need a mixing tank</h3>
+        <p>If the step is dissolve-and-hold, not reaction, the right purchase is a jacketed tank with a simpler agitator and a standard finish &mdash; we would quote that, not an API reactor with a CIP package.</p>
+      </div>
+      <div class="app-card">
+        <h3>One product, no regulatory inspection</h3>
+        <p>If the product never faces a regulatory inspection, a 0.4 &micro;m electropolish, tri-clamp everywhere and a full qualification file is money you may not need to spend. Tell us the market you sell into.</p>
+      </div>
+      <div class="app-card">
+        <h3>You need filtration and drying in the same vessel</h3>
+        <p>Nutsche, candle or plate filters and dryers are not our product line. We integrate a customer-specified unit into the skid and keep one documentation package; the filter itself is specified with its maker.</p>
+      </div>
+      <div class="app-card">
+        <h3>The process climbs above 10 MPa</h3>
+        <p>Above 10 MPa we stop at small-volume autoclaves. For a production API kettle that usually means the step is a hydrogenation and belongs on the hydrogenation line at &le;10 MPa &mdash; tell us before the drawing.</p>
+      </div>
+      <div class="app-card">
+        <h3>Single-temperature recipe with no CIP regime</h3>
+        <p>If the step runs at one temperature with one cleaning regime, the dual-circuit jacket and the spray-ball package can come out of the specification. Paying for a case you never run is waste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">The Line, Step by Step</p>
       <h2 class="section-title">What the Skid Includes and Why</h2>
     </div>
@@ -235,7 +306,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="step-num">2</div>
         <div class="step-content">
           <h3>Agitation &amp; seal</h3>
-          <p>Anchor + Rushton turbine, or pitched blade for shear-sensitive steps; magnetic coupling; CT4 explosion-proof motor and drive.</p>
+          <p>Anchor + Rushton turbine, or pitched blade for shear-sensitive steps; magnetic coupling or double mechanical seal with barrier fluid system; CT4 explosion-proof motor and drive.</p>
         </div>
       </div>
       <div class="process-step">
@@ -275,7 +346,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tbody>
         <tr><td>Reactor vessel</td><td>50&ndash;5,000 L, 316L wetted, Ra &le; 0.4 &micro;m electropolish, full drain</td><td>Included</td></tr>
         <tr><td>Agitator &amp; drive</td><td>Anchor + Rushton, pitched blade; CT4 explosion-proof motor</td><td>Included</td></tr>
-        <tr><td>Shaft seal</td><td>Magnetic coupling</td><td>Included</td></tr>
+        <tr><td>Shaft seal</td><td>Magnetic coupling or double mechanical seal with barrier fluid system (the 2,000 L API unit: double seal with barrier fluid)</td><td>Included</td></tr>
         <tr><td>Thermal circuit</td><td>Dual-circuit jacket / semi-coil, chilled water/brine + thermal oil</td><td>Included</td></tr>
         <tr><td>CIP</td><td>Spray ball, CIP connections, zero dead-leg nozzles</td><td>Included</td></tr>
         <tr><td>Overhead</td><td>Vent condenser, receiver</td><td>Optional</td></tr>
@@ -306,10 +377,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tr><td>Design pressure</td><td>&minus;0.1 to 0.4 MPa typical; up to 10 MPa for hydrogenation steps</td></tr>
         <tr><td>Design temperature</td><td>&minus;10 &deg;C to 180 &deg;C in one vessel (dual circuit)</td></tr>
         <tr><td>Agitator</td><td>Anchor + Rushton turbine; pitched blade</td></tr>
-        <tr><td>Shaft seal</td><td>Magnetic coupling</td></tr>
+        <tr><td>Shaft seal</td><td>Magnetic coupling or double mechanical seal with barrier fluid system</td></tr>
         <tr><td>Connections</td><td>Sanitary clamp or DIN; CIP spray ball; full-drain outlet</td></tr>
         <tr><td>Design code</td><td>ASME VIII Div.1 design basis; Class I, II &amp; III pressure vessel manufacturing licence (China); ISO 9001:2015</td></tr>
         <tr><td>Documentation</td><td>EN 10204 3.1, weld map, NDT, roughness report, hydrostatic report, O&amp;M manual</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Reference Record</p>
+      <h2 class="section-title">2,000 L API Reactor &mdash; India</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Record data</th><th>What the record shows</th></tr></thead>
+        <tbody>
+        <tr><td>Vessel</td><td>2,000 L, 316L</td></tr>
+        <tr><td>Finish</td><td>Ra &le; 0.4 &micro;m electropolished, verified by report</td></tr>
+        <tr><td>Design pressure</td><td>0.4 MPa vessel / 0.6 MPa jacket</td></tr>
+        <tr><td>Temperature</td><td>&minus;10 &deg;C to 180 &deg;C</td></tr>
+        <tr><td>Agitator</td><td>Anchor + Rushton turbine; semi-coil jacket (about 35% higher coefficient than a flat jacket)</td></tr>
+        <tr><td>Shaft seal</td><td>Double mechanical seal with barrier fluid system</td></tr>
+        <tr><td>CIP &amp; connections</td><td>CIP spray balls; sanitary tri-clamp throughout; level gauge with sanitary connection; PT100 at multiple points</td></tr>
+        <tr><td>Documentation</td><td>EN 10204 3.1 certificates, WPS and welder qualifications, NDT (RT/PT/MT), hydrostatic report, surface-finish verification report, as-built drawings and P&amp;ID, O&amp;M manual, certificate of conformity</td></tr>
+        <tr><td>Outcome</td><td>Passed incoming inspection with no observations; 14+ months in operation, multiple batches per week; zero cross-contamination incidents; documentation accepted by QA without follow-up requests</td></tr>
         </tbody>
       </table>
     </div>
@@ -381,6 +472,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>How do you handle a multi-product campaign changeover?</h3>
         <p>Full drain, zero dead legs, spray-ball coverage and a roughness that can be cleaned between campaigns. If you change solvents across campaigns, seal and gasket compatibility is checked against the full list of media, not only the first one.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why a double mechanical seal with barrier fluid rather than magnetic coupling?</h3>
+        <p>On the 2,000 L API unit in India the agitator is an anchor + Rushton turning in solvent: a double mechanical seal with barrier fluid system is the conventional API answer there, and the barrier fluid keeps the seal faces clean. Magnetic coupling stays the default where hydrogen, chlorides or very volatile solvents are present. The seal follows the medium and the agitator.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What did the customer&rsquo;s QA actually accept?</h3>
+        <p>The documentation package as issued: material certificates per EN 10204 3.1, WPS and qualifications, NDT reports, hydrostatic report, finish verification report, as-built drawings and P&amp;ID, O&amp;M manual, certificate of conformity &mdash; accepted without follow-up requests. That is the part other suppliers usually get asked for again.</p>
       </div>
     </div>
   </div>

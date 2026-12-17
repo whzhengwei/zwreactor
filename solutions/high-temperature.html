@@ -118,6 +118,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Both options. The jacket and its oil circuit are designed together; the heater, pump and expansion tank can be supplied as part of the package or matched to equipment you already have."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are the vessels built as a matched train rather than one at a time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because the thermal-treatment stage runs in parallel trains: vessel-to-vessel drift shows up as product drift. Matched dimensions, nozzle layout, FAT and documentation are what keep four vessels running as one line."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What limits the design at 470 &deg;C &mdash; the pressure or the temperature?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The temperature. 2.5 MPa is unremarkable; the 470 &deg;C operating point is the constraint, and the seal and gasket packages are selected for the top of the window while the thermal behaviour of the vessel is part of the design, not an assumption."
+   }
   }
  ]
 }
@@ -208,6 +224,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="app-card">
         <h3>One vessel specified, four built</h3>
         <p>Parallel trains drift if the vessels differ. Matched dimensions, matched nozzle layout, matched FAT and matched documentation are what keep a four-vessel train running as one line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Sizing Guide</p>
+      <h2 class="section-title">Heat Source, Grade and Window &mdash; What Decides What</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>If your duty…</th><th>We specify</th><th>Why</th></tr></thead>
+        <tbody>
+        <tr><td>Up to ~200 &deg;C</td><td>Steam or hot-water jacket</td><td>Steam is limited to roughly 200 &deg;C at practical pressures.</td></tr>
+        <tr><td>200 &ndash; 350 &deg;C</td><td>Thermal-oil jacket with heater, circulation pump and expansion tank</td><td>The standard route above steam.</td></tr>
+        <tr><td>350 &ndash; 470 &deg;C</td><td>S30408 or S31603 reviewed against temperature, hold time and atmosphere; high-temperature seal and gasket package</td><td>Delivered: 15,000 L &times; 4 at 470 &deg;C / 2.5 MPa.</td></tr>
+        <tr><td>Above 470 &deg;C</td><td>Reviewed &mdash; not a standard envelope</td><td>Quoted only after material review; not from a catalogue line.</td></tr>
+        <tr><td>Pressure at high temperature</td><td>2.5 MPa at 470 &deg;C delivered; up to 10 MPa at lower temperatures</td><td>Pressure is unremarkable; temperature decides.</td></tr>
+        <tr><td>One vessel at a time</td><td>Matched train: identical dimensions, nozzle layout, FAT and documentation</td><td>Parallel trains drift if the vessels differ &mdash; product drift follows.</td></tr>
+        <tr><td>Fast ramp-up</td><td>Start-up ramp rate and support/expansion design stated in the drawings</td><td>Thermal expansion of a 15 m vessel is a design input, not a site problem.</td></tr>
+        <tr><td>Insulation check</td><td>Mineral wool with cladding; heat loss stated</td><td>A heat-loss figure on paper, not assumed.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Wrong Fit</p>
+      <h2 class="section-title">Five Cases Where This Line Is the Wrong Answer</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>The process needs direct flame or flue-gas heating</h3>
+        <p>Our scope is the jacketed vessel and its thermal-oil loop. A direct-fired or flue-gas furnace is another machine &mdash; we will say so.</p>
+      </div>
+      <div class="app-card">
+        <h3>You only need 150 &deg;C</h3>
+        <p>Below ~200 &deg;C a steam or hot-water jacket is cheaper and simpler; the thermal-oil loop is bought for the temperatures it has to reach, not as a default.</p>
+      </div>
+      <div class="app-card">
+        <h3>You want one vessel for a train duty</h3>
+        <p>If your line runs parallel trains, one vessel will not do: drift between vessels shows up as product drift. Buy the matched set or plan a changeover.</p>
+      </div>
+      <div class="app-card">
+        <h3>Material chosen by price at 470 &deg;C</h3>
+        <p>At 470 &deg;C material selection, not price, decides whether the vessel lasts: 304 keeps creep and oxidation in a workable band; a cheaper grade outside its window shows up as corrosion and downtime.</p>
+      </div>
+      <div class="app-card">
+        <h3>The duty swings between 200 and 470 &deg;C every week</h3>
+        <p>A vessel designed for the top of the window also has to survive the swings: thermal fatigue is a design case. Send the cycle, not just the peak.</p>
       </div>
     </div>
   </div>
@@ -308,6 +379,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Reference Record</p>
+      <h2 class="section-title">Mesophase Carbon Microspheres &mdash; Binzhou, Shandong</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Record data</th><th>What the record shows</th></tr></thead>
+        <tbody>
+        <tr><td>Volume</td><td>15,000 L &times; 4 &mdash; matched train</td></tr>
+        <tr><td>Design service</td><td>2.5 MPa / 470 &deg;C</td></tr>
+        <tr><td>Material</td><td>S30408 (304 stainless)</td></tr>
+        <tr><td>Application</td><td>Mesophase carbon microspheres &mdash; thermal treatment</td></tr>
+        <tr><td>Record</td><td>2021&ndash;2026 project record; 470 &deg;C is the highest working temperature among our production-scale deliveries</td></tr>
+        <tr><td>Why matched</td><td>Parallel trains; vessel-to-vessel drift shows up as product drift &mdash; matched design, FAT and documentation keep the four running as one line</td></tr>
+        <tr><td>Constraint</td><td>The 470 &deg;C operating point, not the 2.5 MPa; seal and gasket packages selected for the top of the window</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -376,6 +465,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>Do you provide the thermal-oil skid or only the vessel?</h3>
         <p>Both options. The jacket and its oil circuit are designed together; the heater, pump and expansion tank can be supplied as part of the package or matched to equipment you already have.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why are the vessels built as a matched train rather than one at a time?</h3>
+        <p>Because the thermal-treatment stage runs in parallel trains: vessel-to-vessel drift shows up as product drift. Matched dimensions, nozzle layout, FAT and documentation are what keep four vessels running as one line.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What limits the design at 470 &deg;C &mdash; the pressure or the temperature?</h3>
+        <p>The temperature. 2.5 MPa is unremarkable; the 470 &deg;C operating point is the constraint, and the seal and gasket packages are selected for the top of the window while the thermal behaviour of the vessel is part of the design, not an assumption.</p>
       </div>
     </div>
   </div>

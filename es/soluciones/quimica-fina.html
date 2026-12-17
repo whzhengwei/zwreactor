@@ -115,6 +115,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Díganos los dos extremos: el intermedio más sensible al cizallamiento y el residuo más viscoso. Un solo impulsor rara vez sirve para ambos sin concesiones; agitador intercambiable y accionamiento dimensionado con el peor caso es la respuesta honesta."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "¿C-276 o B2: qué grado especificamos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "B2 para medios reductores con mucho cloruro (servicio con ácido clorhídrico o sulfúrico); C-276 para un sobre más amplio de oxidante más cloruro. La elección sigue a la química del cloruro, la temperatura y la presión juntas: envíe los datos del medio y lo graduamos."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo se sueldan las juntas chapadas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Con consumibles ajustados a la capa de aleación para que la cara resistente a la corrosión siga a través de la junta, y cubiertas por END. La calificación del procedimiento y de los soldadores forma parte del paquete FAT."
+   }
   }
  ]
 }
@@ -215,6 +231,60 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Guía de selección</p>
+      <h2 class="section-title">Material según el medio &mdash; qué grado y por qué</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Si su medio…</th><th>Especificamos</th><th>Por qué</th></tr></thead>
+        <tbody>
+        <tr><td>Disolvente neutro, sin cloruros, por debajo de 100 &deg;C</td><td>S31603/316L (o Q345R donde la receta lo permite)</td><td>El inoxidable basta; la aleación no es una virtud en sí misma.</td></tr>
+        <tr><td>Cloruros en medio reductor (HCl, H&#8322;SO&#8324;)</td><td>Hastelloy B2 &mdash; macizo o chapado por explosión</td><td>B2 es el grado para servicio reductor con cloruros.</td></tr>
+        <tr><td>Cloruros con condiciones oxidantes</td><td>Hastelloy C-276 (macizo o chapado)</td><td>C-276 cubre el sobre más amplio de oxidante más cloruro.</td></tr>
+        <tr><td>Cloruros con presión: el precio del metal macizo duele</td><td>Chapa chapada por explosión: revestimiento de aleación sobre base Q345R / 316L</td><td>Coste entregado ~40 % por debajo del Hastelloy macizo; la base lleva la presión, el revestimiento la corrosión.</td></tr>
+        <tr><td>Cloro húmedo / hipoclorito / dióxido de cloro</td><td>Camino húmedo en C-276; consumibles de soldadura ajustados a la capa de aleación</td><td>Pocos materiales resisten estos medios; las soldaduras chapadas se cubren con END.</td></tr>
+        <tr><td>Campañas multiproducto (disolventes, saltos de pH)</td><td>Agitador intercambiable; sellado y juntas revisados contra toda la lista de medios</td><td>La compatibilidad se revisa contra la lista completa, no contra el primer producto.</td></tr>
+        <tr><td>Cloruros por encima de 300 &deg;C</td><td>Revisión caso por caso &mdash; grado y diseño de juntas</td><td>En esa ventana el grado y las juntas deciden la vida útil.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Encaje equivocado</p>
+      <h2 class="section-title">Cinco casos en los que esta línea es la respuesta equivocada</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>El medio es neutro y sin cloruros</h3>
+        <p>Pagar Hastelloy en un servicio que el 316L aguanta es dinero gastado en nada. Envíe la tabla de medios y le diremos qué grado basta &mdash; aunque la respuesta barata nos deje menos margen.</p>
+      </div>
+      <div class="app-card">
+        <h3>Necesita un reactor con vidriado o revestido de PTFE</h3>
+        <p>No fabricamos reactores de vidrio esmaltado (MSGL). Para ácido fuerte a presión atmosférica un vaso vidriado o revestido puede ser la máquina correcta: se lo diremos en lugar de cotizarle un inoxidable que no va a durar.</p>
+      </div>
+      <div class="app-card">
+        <h3>Espera que el 316L aguante cloruro caliente</h3>
+        <p>El 316L es lo habitual y casi siempre vale &mdash; hasta que cloruro, temperatura y pH se combinan. Si su especificación dice 316L para una corriente con cloruros en caliente, lo señalamos antes de fabricar.</p>
+      </div>
+      <div class="app-card">
+        <h3>Solo hay mezcla o almacenamiento</h3>
+        <p>Si la etapa es disolver y mantener, la compra correcta es un tanque de mezcla en acero o revestido &mdash; no un reactor con un envolvente de presión que no va a presurizar.</p>
+      </div>
+      <div class="app-card">
+        <h3>La lista de productos aún no está cerrada</h3>
+        <p>La elección de aleación o chapado necesita la tabla de medios. Con una lista abierta, la respuesta honesta es 316L ahora con plan de revisión, o esperar a la lista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">La línea, paso a paso</p>
       <h2 class="section-title">Qué incluye el skid y por qué</h2>
     </div>
@@ -307,6 +377,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Registro de referencia</p>
+      <h2 class="section-title">Sistema de reactor de Hastelloy &mdash; Europa</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Dato del registro</th><th>Qué muestra el registro</th></tr></thead>
+        <tbody>
+        <tr><td>Medio</td><td>Con cloruros, temperatura y presión elevadas</td></tr>
+        <tr><td>Material</td><td>Hastelloy B2 / C-276; chapa chapada por explosión (revestimiento sobre base de acero al carbono o inoxidable)</td></tr>
+        <tr><td>Resultado</td><td>Vida útil ~5&times; lo que daría el 316L en ese medio; coste ~40 % por debajo del Hastelloy macizo; sin corrosión bajo tensión por cloruros después de 2 años</td></tr>
+        <tr><td>Soldaduras</td><td>Consumibles ajustados a la capa de aleación; cara resistente a la corrosión a través de la junta; cubiertas por END</td></tr>
+        <tr><td>Aceptación</td><td>Prueba hidrostática 1,5&times; presenciada, informes de END, certificados EN 10204 3.1, control de consistencia documento-placa</td></tr>
+        <tr><td>También entregado</td><td>Par emparejado de 5.000 L &times; 2 a 7 MPa, chapa compuesta S31603 + Q345R (agroquímica, abril 2021)</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -375,6 +462,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>¿Cómo sé que mi esquema de agitación sirve para toda la lista?</h3>
         <p>Díganos los dos extremos: el intermedio más sensible al cizallamiento y el residuo más viscoso. Un solo impulsor rara vez sirve para ambos sin concesiones; agitador intercambiable y accionamiento dimensionado con el peor caso es la respuesta honesta.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿C-276 o B2: qué grado especificamos?</h3>
+        <p>B2 para medios reductores con mucho cloruro (servicio con ácido clorhídrico o sulfúrico); C-276 para un sobre más amplio de oxidante más cloruro. La elección sigue a la química del cloruro, la temperatura y la presión juntas: envíe los datos del medio y lo graduamos.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cómo se sueldan las juntas chapadas?</h3>
+        <p>Con consumibles ajustados a la capa de aleación para que la cara resistente a la corrosión siga a través de la junta, y cubiertas por END. La calificación del procedimiento y de los soldadores forma parte del paquete FAT.</p>
       </div>
     </div>
   </div>

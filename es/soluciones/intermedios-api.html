@@ -115,6 +115,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Vaciado total, cero volúmenes muertos, cobertura de bola de lavado y una rugosidad que se pueda limpiar entre campañas. Si cambia de disolvente entre campañas, la compatibilidad de sellado y juntas se revisa contra toda la lista de medios, no solo contra el primero."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Por qué doble sello mecánico con fluido barrera y no acoplamiento magnético?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En la unidad de API de 2.000 L de India el agitador es ancla + Rushton girando en disolvente: allí el doble sello mecánico con sistema de fluido barrera es la respuesta convencional de API, y el fluido barrera mantiene limpias las caras del sello. El acoplamiento magnético sigue siendo la opción por defecto cuando hay hidrógeno, cloruros o disolventes muy volátiles. El sellado sigue al medio y al agitador."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué aceptó realmente el QA del cliente?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "El expediente tal como se emitió: certificados de material EN 10204 3.1, WPS y calificaciones, informes de END, informe hidrostático, informe de verificación de acabado, planos as-built y P&amp;ID, manual de operación y certificado de conformidad &mdash; aceptado sin pedir información adicional. Esa es la parte por la que suelen volver a preguntar a otros proveedores."
+   }
   }
  ]
 }
@@ -215,6 +231,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Guía de selección</p>
+      <h2 class="section-title">Vaso, acabado, temperatura y documentación &mdash; qué decide qué</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Si su etapa…</th><th>Especificamos</th><th>Por qué</th></tr></thead>
+        <tbody>
+        <tr><td>Laboratorio / fase temprana, 50&ndash;200 L</td><td>Vaso piloto, 316L, misma familia de agitador, fondo con vaciado total</td><td>El escalado sigue siendo un cambio de tamaño; la geometría y la hidrodinámica se trasladan.</td></tr>
+        <tr><td>Olla de API típica de 2.000 L</td><td>316L electropulido Ra &le; 0,4 &micro;m, ancla + Rushton, camisa mediacaña</td><td>Entregado: la unidad de API de 2.000 L en India &mdash; 0,4 MPa vaso / 0,6 MPa camisa, &minus;10 a 180 &deg;C.</td></tr>
+        <tr><td>Receta de varios pasos de &minus;10 a 180 &deg;C</td><td>Camisa de doble circuito: agua enfriada/salmuera + aceite térmico</td><td>Una sola camisa no enfría y llega a 180 &deg;C a la vez.</td></tr>
+        <tr><td>Disolventes (DCM, THF, metanol, tolueno)</td><td>Accionamiento antideflagrante CT4; acoplamiento magnético o doble sello mecánico con fluido barrera</td><td>El sellado ve vapor de disolvente, no agua.</td></tr>
+        <tr><td>Intermedio con cloruros</td><td>Camino húmedo en Hastelloy C-276 o 904L, macizo o chapado</td><td>El 316L no da una vida útil aceptable en cloruro caliente.</td></tr>
+        <tr><td>Acabado verificado en auditoría</td><td>Ra &le; 0,4 &micro;m medido e informado; bolas de lavado CIP; tri-clamp sanitario en todo el recorrido</td><td>Una afirmación sin número no es una especificación.</td></tr>
+        <tr><td>Presión por encima de la atmosférica (etapa de H&#8322; o reacción a presión)</td><td>Hasta 10 MPa se revisa; sobre estándar de olla API 0,4 MPa vaso / 0,6 MPa camisa</td><td>Se cotiza caso por caso.</td></tr>
+        <tr><td>Etapa de hidrogenación</td><td>Se cotiza con el alcance de la línea de hidrogenación: acoplamiento magnético, agitación autoaspirante, hasta 10 MPa</td><td>La línea de hidrogenación cubre el sobre de presión que esta línea no cubre.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Encaje equivocado</p>
+      <h2 class="section-title">Cinco casos en los que esta línea es la respuesta equivocada</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>Solo necesita un tanque de mezcla</h3>
+        <p>Si la etapa es disolver y mantener, no reaccionar, la compra correcta es un tanque con camisa, agitador más sencillo y acabado estándar: le cotizaríamos eso, no un reactor de API con paquete CIP.</p>
+      </div>
+      <div class="app-card">
+        <h3>Producto único, sin inspección regulatoria</h3>
+        <p>Si el producto no va a enfrentar una inspección regulatoria, un electropulido de 0,4 &micro;m, tri-clamp en todo y un expediente de calificación completo es dinero que puede no necesitar gastar. Díganos a qué mercado vende.</p>
+      </div>
+      <div class="app-card">
+        <h3>Necesita filtración y secado en el mismo vaso</h3>
+        <p>Los filtros Nutsche, de bujía o de placas y los secadores no son nuestra línea. Integramos en el skid la unidad que el cliente especifique y mantenemos un solo expediente; el filtro se especifica con su fabricante.</p>
+      </div>
+      <div class="app-card">
+        <h3>El proceso sube de 10 MPa</h3>
+        <p>Por encima de 10 MPa nos quedamos en autoclaves de pequeño volumen. Para una olla de API de producción eso suele significar que la etapa es una hidrogenación y va en la línea de hidrogenación a &le;10 MPa &mdash; díganoslo antes del plano.</p>
+      </div>
+      <div class="app-card">
+        <h3>Receta de una sola temperatura y sin régimen CIP</h3>
+        <p>Si la etapa corre a una temperatura con un solo régimen de limpieza, la camisa de doble circuito y el paquete de bolas de lavado pueden salir de la especificación. Pagar por un caso que no usa es gasto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">La línea, paso a paso</p>
       <h2 class="section-title">Qué incluye el skid y por qué</h2>
     </div>
@@ -230,7 +301,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="step-num">2</div>
         <div class="step-content">
           <h3>Agitación y sellado</h3>
-          <p>Ancla + turbina Rushton, o palas inclinadas para etapas sensibles al cizallamiento; acoplamiento magnético; motor y accionamiento antideflagrantes CT4.</p>
+          <p>Ancla + turbina Rushton, o palas inclinadas para etapas sensibles al cizallamiento; acoplamiento magnético o doble sello mecánico con sistema de fluido barrera; motor y accionamiento antideflagrantes CT4.</p>
         </div>
       </div>
       <div class="process-step">
@@ -270,7 +341,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tbody>
         <tr><td>Vaso de reacción</td><td>50&ndash;5.000 L, húmedo en 316L, electropulido Ra &le; 0,4 &micro;m, vaciado total</td><td>Incluido</td></tr>
         <tr><td>Agitador y accionamiento</td><td>Ancla + Rushton, palas inclinadas; motor antideflagrante CT4</td><td>Incluido</td></tr>
-        <tr><td>Sellado del eje</td><td>Acoplamiento magnético</td><td>Incluido</td></tr>
+        <tr><td>Sellado del eje</td><td>Acoplamiento magnético o doble sello mecánico con sistema de fluido barrera (la unidad API de 2.000 L: doble sello con fluido barrera)</td><td>Incluido</td></tr>
         <tr><td>Circuito térmico</td><td>Camisa / mediacaña de doble circuito, agua enfriada/salmuera + aceite térmico</td><td>Incluido</td></tr>
         <tr><td>CIP</td><td>Bola de lavado, conexiones CIP, boquillas sin volumen muerto</td><td>Incluido</td></tr>
         <tr><td>Cabeza</td><td>Condensador de venteo, receptor</td><td>Opcional</td></tr>
@@ -301,10 +372,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tr><td>Presión de diseño</td><td>&minus;0,1 a 0,4 MPa típico; hasta 10 MPa en etapas de hidrogenación</td></tr>
         <tr><td>Temperatura de diseño</td><td>&minus;10 &deg;C a 180 &deg;C en un vaso (doble circuito)</td></tr>
         <tr><td>Agitador</td><td>Ancla + turbina Rushton; palas inclinadas</td></tr>
-        <tr><td>Sellado del eje</td><td>Acoplamiento magnético</td></tr>
+        <tr><td>Sellado del eje</td><td>Acoplamiento magnético o doble sello mecánico con sistema de fluido barrera</td></tr>
         <tr><td>Conexiones</td><td>Sanitarias o DIN; bola de lavado CIP; salida de vaciado total</td></tr>
         <tr><td>Código de diseño</td><td>Base ASME VIII Div.1; licencia Clases I, II y III (China); ISO 9001:2015</td></tr>
         <tr><td>Documentación</td><td>EN 10204 3.1, mapa de soldadura, END, rugosidad, hidrostática, manual</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Registro de referencia</p>
+      <h2 class="section-title">Reactor de API 2.000 L &mdash; India</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Dato del registro</th><th>Qué muestra el registro</th></tr></thead>
+        <tbody>
+        <tr><td>Vaso</td><td>2.000 L, 316L</td></tr>
+        <tr><td>Acabado</td><td>Ra &le; 0,4 &micro;m electropulido, verificado con informe</td></tr>
+        <tr><td>Presión de diseño</td><td>0,4 MPa vaso / 0,6 MPa camisa</td></tr>
+        <tr><td>Temperatura</td><td>&minus;10 &deg;C a 180 &deg;C</td></tr>
+        <tr><td>Agitador</td><td>Ancla + turbina Rushton; camisa mediacaña (alrededor de 35 % más de coeficiente que una camisa simple)</td></tr>
+        <tr><td>Sellado del eje</td><td>Doble sello mecánico con sistema de fluido barrera</td></tr>
+        <tr><td>CIP y conexiones</td><td>Bolas de lavado CIP; tri-clamp sanitario en todo el recorrido; indicador de nivel con conexión sanitaria; PT100 en varios puntos</td></tr>
+        <tr><td>Documentación</td><td>Certificados EN 10204 3.1, WPS y calificación de soldadores, END (RT/PT/MT), informe de hidrostática, informe de verificación de acabado, planos as-built y P&amp;ID, manual de operación, certificado de conformidad</td></tr>
+        <tr><td>Resultado</td><td>Pasó la inspección de recepción sin observaciones; más de 14 meses en operación, varios lotes por semana; cero incidentes de contaminación cruzada; documentación aceptada por QA sin pedir información adicional</td></tr>
         </tbody>
       </table>
     </div>
@@ -376,6 +467,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>¿Cómo se gestiona el cambio entre campañas de varios productos?</h3>
         <p>Vaciado total, cero volúmenes muertos, cobertura de bola de lavado y una rugosidad que se pueda limpiar entre campañas. Si cambia de disolvente entre campañas, la compatibilidad de sellado y juntas se revisa contra toda la lista de medios, no solo contra el primero.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Por qué doble sello mecánico con fluido barrera y no acoplamiento magnético?</h3>
+        <p>En la unidad de API de 2.000 L de India el agitador es ancla + Rushton girando en disolvente: allí el doble sello mecánico con sistema de fluido barrera es la respuesta convencional de API, y el fluido barrera mantiene limpias las caras del sello. El acoplamiento magnético sigue siendo la opción por defecto cuando hay hidrógeno, cloruros o disolventes muy volátiles. El sellado sigue al medio y al agitador.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Qué aceptó realmente el QA del cliente?</h3>
+        <p>El expediente tal como se emitió: certificados de material EN 10204 3.1, WPS y calificaciones, informes de END, informe hidrostático, informe de verificación de acabado, planos as-built y P&amp;ID, manual de operación y certificado de conformidad &mdash; aceptado sin pedir información adicional. Esa es la parte por la que suelen volver a preguntar a otros proveedores.</p>
       </div>
     </div>
   </div>
