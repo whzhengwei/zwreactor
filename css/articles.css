@@ -270,10 +270,11 @@ tr:nth-child(even) td { background: var(--surface); }
 /* ---------- footer (site dark footer) ---------- */
 .footer { background: var(--hull); color: rgba(255, 255, 255, 0.6); padding: 64px 0 0; position: relative; }
 .footer::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--copper), transparent); opacity: 0.4; }
-.footer .container { padding: 0 20px; }
+.footer .container { max-width: 1200px; padding: 0 20px; }
 .footer-logo { margin-bottom: 16px; }
 .footer h4 { color: #fff; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 1px; }
-.footer p, .footer address { font-size: 0.88rem; line-height: 1.8; font-style: normal; }
+.footer p, .footer address { font-size: 0.88rem; line-height: 1.8; font-style: normal; color: rgba(255, 255, 255, 0.6); }
+.footer img { height: 40px; width: auto; }
 .footer ul { list-style: none; padding: 0; }
 .footer ul li { margin-bottom: 10px; }
 .footer ul a { color: rgba(255, 255, 255, 0.55); font-size: 0.88rem; text-decoration: none; transition: var(--transition); display: inline-flex; align-items: center; gap: 6px; }
@@ -319,8 +320,10 @@ tr:nth-child(even) td { background: var(--surface); }
   h2 { font-size: 1.25rem; margin-top: 32px; }
   .two-col { grid-template-columns: 1fr; gap: 16px; }
   .cta-box, .cta-section { padding: 24px 18px; }
-  table, .cost-table, .price-table, .specs-table { display: block; overflow-x: auto; white-space: nowrap; }
-  th, td { white-space: nowrap; }
+  table, .cost-table, .price-table, .specs-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: normal; }
+  th, td { white-space: normal; overflow-wrap: break-word; }
+  th { padding: 10px 10px; }
+  td { padding: 10px 10px; }
 }
 
 @media (max-width: 480px) {
@@ -342,4 +345,16 @@ tr:nth-child(even) td { background: var(--surface); }
 /* reduce motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- FAQ blocks ---------- */
+.faq-item {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 20px; margin: 14px 0;
+}
+.faq-item h3 { margin: 0 0 6px; color: var(--hull); font-size: 1.02rem; }
+.faq-item p { margin: 0; font-size: 0.96rem; color: var(--ink-soft); }
+
+@media (max-width: 480px) {
+  .faq-item { padding: 14px 16px; }
 }

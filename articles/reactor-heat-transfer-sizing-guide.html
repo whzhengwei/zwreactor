@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Reactor Heat Transfer Sizing: Is the Jacket Area Enough?</title>
+<meta name="description" content="Worked example of reactor heat transfer sizing: Q = U A LMTD, realistic U values, why a jacket runs short at 2,000 L, and what a quotation should state.">
+<meta property="og:title" content="Reactor Heat Transfer Sizing Guide — Q = U A LMTD with a Worked Example | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Worked example of reactor heat transfer sizing: Q = U A LMTD, realistic U values, why a jacket runs short at 2,000 L, and what a quotation should state.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-hydrogenation.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reactor Heat Transfer Sizing Guide — Q = U A LMTD with a Worked Example | WEIHAI ZHENGWEI">
+<meta name="twitter:description" content="Worked example of reactor heat transfer sizing: Q = U A LMTD, realistic U values, why a jacket runs short at 2,000 L, and what a quotation should state.">
+<link rel="canonical" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide">
+<link rel="stylesheet" href="../css/articles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://zhengweireactor.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles",
+   "item": "https://zhengweireactor.com/articles"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Reactor Heat Transfer Sizing Guide: Is Your Jacket or Coil Area Actually Enough?",
+   "item": "https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Reactor Heat Transfer Sizing Guide: Is Your Jacket or Coil Area Actually Enough?",
+ "description": "How to check whether a reactor jacket or coil has enough area: the two equations, indicative U values, a worked example and the limits nobody states.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/"
+ },
+ "datePublished": "2026-12-17",
+ "dateModified": "2026-12-17",
+ "image": "https://zhengweireactor.com/images/hero.jpg",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a realistic overall U for a stirred reactor jacket?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For an organic liquid in a stirred vessel, 200&ndash;400 W/m&sup2;&middot;K is the usual range for a plain jacket; a semi-coil is 30&ndash;50% higher. Viscous batches are lower, and the inside coefficient depends on the impeller, so treat the range as indicative and let a calculation with your duty settle it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need an internal coil if the jacket area is close?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If the cooling duty is marginal at the design U, add coil area. The right time is before the shell is rolled &mdash; coil area, nozzle position and jacket circuit are fixed at the drawing stage."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I check the numbers in a supplier quote?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Divide the duty in watts by (U &times; LMTD) and compare with the area quoted. If the quote does not give you U or LMTD, that is the question to ask first."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the agitator change the heat transfer I paid for?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes &mdash; it sets the inside film coefficient. A poor impeller on a viscous batch can cut the effective U by a third, which is why the agitator and the jacket are one design problem, not two."
+   }
+  }
+ ]
+}
+</script>
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <a href="../about.html" class="nav-link">About</a>
+        <a href="../certificates.html" class="nav-link">Certifications</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link">Products</a>
+        <ul class="dropdown-menu">
+          <li><a href="../products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="../products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="../products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="../products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="../products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="../products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
+          <li><a href="../products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="../products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="../products/storage-tank.html">Storage Tank</a></li>
+          <li><a href="../products/pressure-vessel.html">Pressure Vessel</a></li>
+          <li><a href="../products/nylon66-resin-reactor.html">Nylon 66 Resin Reactor</a></li>
+        </ul>
+      </div>
+      <a href="../industries.html" class="nav-link">Industries</a>
+      <a href="../solutions.html" class="nav-link">Solutions</a>
+      <a href="../markets.html" class="nav-link">Markets</a>
+      <a href="../services.html" class="nav-link">Services</a>
+      <a href="../cases.html" class="nav-link">Cases</a>
+      <a href="../sustainability.html" class="nav-link">Sustainability</a>
+      <a href="../contact.html" class="nav-link">Contact</a>
+      <a href="../inquiry.html" class="nav-link nav-cta">Get a Quote</a>
+    </nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<div class="container">
+  <header>
+    <h1>Reactor Heat Transfer Sizing Guide: Is Your Jacket or Coil Area Actually Enough?</h1>
+  <div class="subtitle">Selection Guide &middot; 10 min read</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD &middot; Chemical Reactor Specialists &middot; Published 17 Dec 2026</div>
+  </header>
+
+  <article>
+<p>&ldquo;The jacket is 3.2 m&sup2;, that should be enough.&rdquo; This sentence has started more slow batches than any other. Whether 3.2 m&sup2; is enough depends on the coefficient, the logarithmic mean temperature difference and the time you allowed &mdash; three numbers that are usually missing from the quotation.</p>
+<p>This guide runs the arithmetic on a real-sized example so you can check your own specification before you sign.</p>
+
+<h2>1. The two equations that decide the design</h2>
+<div class="formula-box">
+  <strong>Heat to move:</strong> Q = m &middot; c<sub>p</sub> &middot; &Delta;T / t &nbsp;&nbsp;(kW)<br>
+  <strong>Area to do it:</strong> A = Q / (U &middot; &Delta;T<sub>lm</sub>) &nbsp;&nbsp;(m&sup2;)
+</div>
+<p>Nothing in a reactor quotation replaces these two lines. If a supplier cannot show you the U, the &Delta;T<sub>lm</sub> and the resulting area against your duty, the area figure is a guess.</p>
+
+<h2>2. Worked example — heating 1,600 kg in 1.5 hours</h2>
+<p>Take a 2,000 L reactor charged with 1,600 kg of organic liquid, c<sub>p</sub> &asymp; 2.5 kJ/(kg&middot;K), to be heated from 25&nbsp;&deg;C to 150&nbsp;&deg;C in 1.5 h using thermal oil at 180&nbsp;&deg;C:</p>
+<table>
+  <thead><tr><th>Step</th><th>Value</th></tr></thead>
+  <tbody>
+    <tr><td>Duty Q</td><td>1600 &times; 2.5 &times; 125 / 5400 s &asymp; <strong>92.6 kW</strong></td></tr>
+    <tr><td>&Delta;T<sub>lm</sub> against 180&nbsp;&deg;C oil</td><td>((180&minus;25) &minus; (180&minus;150)) / ln(155/30) &asymp; <strong>76.1 K</strong></td></tr>
+    <tr><td>Area at U = 400 W/m&sup2;&middot;K (semi-coil)</td><td>92,600 / (400 &times; 76.1) &asymp; <strong>3.0 m&sup2;</strong></td></tr>
+  </tbody>
+</table>
+<p>For a 2,000 L kettle that is right at the edge of what a standard semi-coil provides. If the batch were 2,000 kg instead of 1,600 &mdash; or the time 45 minutes instead of 90 &mdash; the area needed would jump past what the shell has, and the honest answer would be more coil, a larger vessel, or a longer batch.</p>
+
+<h2>3. The cooling case is the one that bites</h2>
+<p>Cooling an exotherm is harder than heating because the driving force collapses as your process temperature approaches the coolant temperature. Consider holding a batch at 150&nbsp;&deg;C while removing a 40 kW exotherm, with coolant entering at 85&nbsp;&deg;C and leaving at 95&nbsp;&deg;C:</p>
+<table>
+  <thead><tr><th>Assumption</th><th>Area needed</th></tr></thead>
+  <tbody>
+    <tr><td>U = 400 W/m&sup2;&middot;K (&Delta;T<sub>lm</sub> &asymp; 59.9 K)</td><td>1.67 m&sup2;</td></tr>
+    <tr><td>U = 250 W/m&sup2;&middot;K (viscous batch, same &Delta;T<sub>lm</sub>)</td><td>2.67 m&sup2;</td></tr>
+  </tbody>
+</table>
+<div class="rule"><strong>The trap:</strong> the same vessel and the same exotherm need 60% more area the moment the batch gets viscous. A design quoted at U = 400 and run at 250 is a design that quietly lost its cooling.</div>
+
+<h2>4. Where U really comes from</h2>
+<ul>
+  <li><strong>Plain jacket:</strong> typically 200&ndash;400 W/m&sup2;&middot;K with an organic liquid in the vessel and a stirred wall.</li>
+  <li><strong>Semi-coil (half-pipe):</strong> 30&ndash;50% higher than a plain jacket &mdash; on the 10,000 L epoxy unit the measured difference was about 40%.</li>
+  <li><strong>Internal coil:</strong> highest area per unit volume, but occupies 10&ndash;20% of the working volume and complicates cleaning.</li>
+  <li><strong>Viscosity, fouling and agitator type</strong> all push U down. The inside coefficient is a function of the mixer, not a constant.</li>
+</ul>
+<p>The full comparison of the four heat paths is in the <a href="jacket-vs-coil-heat-transfer.html">jacket vs coil article</a>; the selection logic is in the <a href="reactor-type-selection-guide.html">reactor type guide</a>.</p>
+
+<h2>5. What a quotation should state</h2>
+<div class="checklist">
+  <h3>Before you accept an area figure, ask for</h3>
+  <ul>
+    <li>U assumed for your medium, and whether it is a jacket or coil value</li>
+    <li>&Delta;T<sub>lm</sub> for your real heating medium and coolant &mdash; not a rule of thumb</li>
+    <li>The duty in kW for heat-up, and separately for the exotherm hold</li>
+    <li>The jacket medium: steam, thermal oil, chilled water or brine &mdash; and its temperature range</li>
+    <li>What area the design delivers at the <em>end</em> of the batch when viscosity is highest</li>
+  </ul>
+</div>
+<p>These are exactly the inputs we ask for in the <a href="reactor-data-sheet-guide.html">reactor data sheet guide</a>, and the reason we size <a href="../solutions/hydrogenation.html">hydrogenation lines</a> and <a href="../solutions/polymerization.html">polymerization lines</a> coil-first rather than jacket-first once the duty crosses a few tens of kilowatts.</p>
+
+  <h2>Frequently Asked Questions</h2>
+<div class="faq-item"><h3>What is a realistic overall U for a stirred reactor jacket?</h3><p>For an organic liquid in a stirred vessel, 200&ndash;400 W/m&sup2;&middot;K is the usual range for a plain jacket; a semi-coil is 30&ndash;50% higher. Viscous batches are lower, and the inside coefficient depends on the impeller, so treat the range as indicative and let a calculation with your duty settle it.</p></div>
+<div class="faq-item"><h3>Do I need an internal coil if the jacket area is close?</h3><p>If the cooling duty is marginal at the design U, add coil area. The right time is before the shell is rolled &mdash; coil area, nozzle position and jacket circuit are fixed at the drawing stage.</p></div>
+<div class="faq-item"><h3>How do I check the numbers in a supplier quote?</h3><p>Divide the duty in watts by (U &times; LMTD) and compare with the area quoted. If the quote does not give you U or LMTD, that is the question to ask first.</p></div>
+<div class="faq-item"><h3>Does the agitator change the heat transfer I paid for?</h3><p>Yes &mdash; it sets the inside film coefficient. A poor impeller on a viscous batch can cut the effective U by a third, which is why the agitator and the jacket are one design problem, not two.</p></div>
+
+  <div class="cta-box">
+    <p><strong>Send the batch mass, heat duty and utilities. We will calculate the jacket or coil area against your duty &mdash; and tell you if the specification you have will run short.</strong></p>
+    <a href="../inquiry.html">Request a Quote</a>
+  </div>
+  
+  </article>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <h2 class="section-title">Related Content</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="jacket-vs-coil-heat-transfer.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Jacket vs Internal Coil</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">The four heat-transfer configurations compared.</span></a>
+      <a href="../solutions/polymerization.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Polymerization & Resin Line</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Semi-coil, zoned jacket, 40% higher coefficient than a flat jacket.</span></a>
+      <a href="reactor-type-selection-guide.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Reactor Type Selection Guide</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Which of the four heat paths fits your duty.</span></a>
+      <a href="../products/heat-exchanger.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Heat Exchanger</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Shell-and-tube exchangers for jacket loops and overhead condensation.</span></a>
+      <a href="reactor-data-sheet-guide.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Reactor Data Sheet Guide</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">The fields that turn a guess into a design.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. was founded in 2004. For over 20 years we have designed and manufactured magnetic coupling reactors and complete chemical process equipment. Every reactor is calculated for your medium, temperature and pressure &mdash; not a catalogue item.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="../products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="../products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="../products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="../products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="../products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="../products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
+          <li><a href="../products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="../products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="../products/storage-tank.html">Storage Tank</a></li>
+          <li><a href="../products/pressure-vessel.html">Pressure Vessel</a></li>
+          <li><a href="../products/nylon66-resin-reactor.html">Nylon 66 Resin Reactor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../certificates.html">Certifications</a></li>
+          <li><a href="../cases.html">Project Cases</a></li>
+          <li><a href="../industries.html">Industries</a></li>
+          <li><a href="../solutions.html">Solutions</a></li>
+          <li><a href="../markets.html">Markets</a></li>
+          <li><a href="../services.html">Services</a></li>
+          <li><a href="../sustainability.html">Sustainability</a></li>
+          <li><a href="../articles.html">Knowledge Base</a></li>
+          <li><a href="../inquiry.html">Request a Quote</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          <p>Zaobu Industrial Park, Gushan Town,<br>Weihai Economic &amp; Technological Development Zone,<br>Shandong Province, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>&#128201; Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2004&ndash;2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. All rights reserved. | <a href="../privacy-policy.html" style="color:var(--copper-light);text-decoration:none;">Privacy Policy</a> | <a href="../terms.html" style="color:var(--copper-light);text-decoration:none;">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

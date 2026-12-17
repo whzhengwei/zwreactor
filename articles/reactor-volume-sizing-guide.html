@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Reactor Volume Sizing Guide: Fill Ratio & Turndown</title>
+<meta name="description" content="Working volume versus nominal volume, fill ratios, headspace for foam, batch time to annual capacity, and the turndown case for two matched vessels over one oversized kettle.">
+<meta property="og:title" content="Reactor Volume Sizing Guide — Fill Ratio, Turndown, Two Vessels | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Working volume versus nominal volume, fill ratios, headspace for foam, batch time to annual capacity, and the turndown case for two matched vessels over one oversized kettle.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/articles/reactor-volume-sizing-guide">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-hydrogenation.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reactor Volume Sizing Guide — Fill Ratio, Turndown, Two Vessels | WEIHAI ZHENGWEI">
+<meta name="twitter:description" content="Working volume versus nominal volume, fill ratios, headspace for foam, batch time to annual capacity, and the turndown case for two matched vessels over one oversized kettle.">
+<link rel="canonical" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide">
+<link rel="stylesheet" href="../css/articles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://zhengweireactor.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles",
+   "item": "https://zhengweireactor.com/articles"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Reactor Volume Sizing Guide: Working Volume, Fill Ratio and Why Two Vessels Beat One Oversized Kettle",
+   "item": "https://zhengweireactor.com/articles/reactor-volume-sizing-guide"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Reactor Volume Sizing Guide: Working Volume, Fill Ratio and Why Two Vessels Beat One Oversized Kettle",
+ "description": "How to size reactor volume: working volume and fill ratio, headspace, batch time to annual capacity, and the case for two matched vessels over one oversized kettle.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/"
+ },
+ "datePublished": "2026-12-17",
+ "dateModified": "2026-12-17",
+ "image": "https://zhengweireactor.com/images/hero.jpg",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How full can a reactor be charged?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Typically 60&ndash;80% of nominal volume for a stirred vessel; less if the batch foams or needs a deep vapour space for gas-liquid duty."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I buy one big reactor or two smaller ones?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If batch size varies by more than about 2&times;, two matched vessels give better turndown and usually cost less than one oversized vessel of the same total volume."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I increase capacity without buying a bigger vessel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Shorten the cycle: better cooling (semi-coil or coil area), better agitation, or faster turnaround. Cutting a 10-hour cycle to 8 hours is a 20% capacity increase on the same steel."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What size pilot reactor should I use?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "50&ndash;500 L with the same agitator family as the production vessel. Geometric and hydrodynamic similarity are what make the scale-up predictable."
+   }
+  }
+ ]
+}
+</script>
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Home</a>
+      <div class="nav-dropdown">
+        <a href="../about.html" class="nav-link">About</a>
+        <a href="../certificates.html" class="nav-link">Certifications</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link">Products</a>
+        <ul class="dropdown-menu">
+          <li><a href="../products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="../products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="../products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="../products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="../products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="../products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
+          <li><a href="../products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="../products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="../products/storage-tank.html">Storage Tank</a></li>
+          <li><a href="../products/pressure-vessel.html">Pressure Vessel</a></li>
+          <li><a href="../products/nylon66-resin-reactor.html">Nylon 66 Resin Reactor</a></li>
+        </ul>
+      </div>
+      <a href="../industries.html" class="nav-link">Industries</a>
+      <a href="../solutions.html" class="nav-link">Solutions</a>
+      <a href="../markets.html" class="nav-link">Markets</a>
+      <a href="../services.html" class="nav-link">Services</a>
+      <a href="../cases.html" class="nav-link">Cases</a>
+      <a href="../sustainability.html" class="nav-link">Sustainability</a>
+      <a href="../contact.html" class="nav-link">Contact</a>
+      <a href="../inquiry.html" class="nav-link nav-cta">Get a Quote</a>
+    </nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<div class="container">
+  <header>
+    <h1>Reactor Volume Sizing Guide: Working Volume, Fill Ratio and Why Two Vessels Beat One Oversized Kettle</h1>
+  <div class="subtitle">Selection Guide &middot; 8 min read</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD &middot; Chemical Reactor Specialists &middot; Published 17 Dec 2026</div>
+  </header>
+
+  <article>
+<p>&ldquo;We need a 5,000 L reactor.&rdquo; The question worth asking before that sentence: 5,000 L of what &mdash; nominal volume, working volume, or the batch charge you actually need to process? The three are not the same number, and treating them as one is how plants end up with a vessel that is either too small for the batch or too big for the mixer.</p>
+
+<h2>1. Nominal, working and batch</h2>
+<ul>
+  <li><strong>Nominal (gross) volume</strong> &mdash; the vessel volume to the top of the shell before anything is subtracted.</li>
+  <li><strong>Working volume</strong> &mdash; the volume you can safely charge: typically 60&ndash;80% of nominal for a stirred vessel, lower if the batch foams or needs a deep vapour space.</li>
+  <li><strong>Batch charge</strong> &mdash; the mass or volume of process material (solvent, reactants, catalyst). This is the number your heat duty and mixing calculations use.</li>
+</ul>
+<table>
+  <thead><tr><th>Nominal</th><th>Typical working volume</th><th>Batch charge example</th></tr></thead>
+  <tbody>
+    <tr><td>2,000 L</td><td>~1,400&ndash;1,600 L</td><td>1,600 kg at 0.9 kg/L</td></tr>
+    <tr><td>5,000 L</td><td>~3,500&ndash;4,000 L</td><td>3,600 kg</td></tr>
+    <tr><td>10,000 L</td><td>~7,000&ndash;8,000 L</td><td>7,500 kg</td></tr>
+  </tbody>
+</table>
+
+<h2>2. Headspace is for foam, not for capacity</h2>
+<p>The freeboard above the working level has a job: foam, vapour release and the vortex of the agitator. A batch that foams needs more of it &mdash; and a gas-liquid duty needs a headspace for gas as well. Charge a vessel to 90% with a foaming batch and the foam leaves through the overhead line.</p>
+
+<h2>3. From batch time to annual capacity</h2>
+<div class="formula-box">
+  <strong>Batches per year</strong> = available hours / (batch cycle time + turnaround)<br>
+  <strong>Annual output</strong> = batches per year &times; batch charge &times; yield
+</div>
+<p>Example: a 5,000 L kettle charged at 3,600 kg, 10-hour cycle and 2-hour turnaround, 6,000 available hours a year: 6000 / 12 = 500 batches, &times; 3,600 kg = about 1,800 t/year. Cut the cycle to 8 hours and that becomes 600 batches &mdash; a 20% capacity increase with no new steel. That is why cooling duty and agitator choice matter more than the next size up.</p>
+
+<h2>4. The turndown case: two vessels beat one oversized kettle</h2>
+<p>When batch size varies &mdash; 3 t on one product, 1 t on another &mdash; one very large kettle is the wrong answer:</p>
+<ul>
+  <li>Charged at a third of volume, the agitator runs in a thin heel: wall heat transfer, level control and mixing all degrade.</li>
+  <li>Cycle time stays long because the wall area is unchanged while the batch is smaller.</li>
+  <li>Two matched vessels give the same total volume with turndown and are usually cheaper than one vessel of the same combined volume.</li>
+</ul>
+<div class="rule"><strong>Rule of thumb:</strong> if your batch size swings by more than about 2&times;, price two matched vessels before you price one oversized one.</div>
+
+<h2>5. What the record shows</h2>
+<p>The 10,000 L epoxy resin reactor replaced a 5,000 L unit for a Southeast Asian manufacturer: <strong>batch capacity doubled</strong>, the cooling phase came down about 25% (semi-coil jacket, zoned), and after 500+ batches there was no fouling or dead zone. The detail is on the <a href="../cases/polymerization.html">polymerization reactor case page</a>; the <a href="../solutions/polymerization.html">polymerization line page</a> covers the configuration.</p>
+
+<h2>6. Where the pilot fits</h2>
+<p>Volume decisions made at 5 L rarely survive at 5,000 L. A pilot vessel &mdash; our <a href="../products/pilot-reactor.html">pilot reactors</a> run 50&ndash;500 L &mdash; with the same agitator family as the production unit makes scale-up a change of size rather than a change of design. The scale-up effects are covered in the <a href="scale-up-reactor-process.html">scale-up article</a>.</p>
+
+  <h2>Frequently Asked Questions</h2>
+<div class="faq-item"><h3>How full can a reactor be charged?</h3><p>Typically 60&ndash;80% of nominal volume for a stirred vessel; less if the batch foams or needs a deep vapour space for gas-liquid duty.</p></div>
+<div class="faq-item"><h3>Should I buy one big reactor or two smaller ones?</h3><p>If batch size varies by more than about 2&times;, two matched vessels give better turndown and usually cost less than one oversized vessel of the same total volume.</p></div>
+<div class="faq-item"><h3>How do I increase capacity without buying a bigger vessel?</h3><p>Shorten the cycle: better cooling (semi-coil or coil area), better agitation, or faster turnaround. Cutting a 10-hour cycle to 8 hours is a 20% capacity increase on the same steel.</p></div>
+<div class="faq-item"><h3>What size pilot reactor should I use?</h3><p>50&ndash;500 L with the same agitator family as the production vessel. Geometric and hydrodynamic similarity are what make the scale-up predictable.</p></div>
+
+  <div class="cta-box">
+    <p><strong>Send the batch charge, cycle time and product list. We will tell you which nominal volume the batch actually needs &mdash; and whether two vessels would serve you better than one.</strong></p>
+    <a href="../inquiry.html">Request a Quote</a>
+  </div>
+  
+  </article>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <h2 class="section-title">Related Content</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="scale-up-reactor-process.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Scale-Up: Lab to Production</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Mixing, heat and mass transfer as the size changes.</span></a>
+      <a href="../solutions/polymerization.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Polymerization & Resin Line</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Ribbon, semi-coil, vacuum shell as one system.</span></a>
+      <a href="../cases/polymerization.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Case — 10,000 L Epoxy Resin Reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Capacity doubled vs the 5,000 L unit replaced.</span></a>
+      <a href="../products/industrial-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Industrial Reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">100 L &ndash; 50,000 L vessels.</span></a>
+      <a href="../products/pilot-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Pilot Scale Reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">50&ndash;500 L for process development.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. was founded in 2004. For over 20 years we have designed and manufactured magnetic coupling reactors and complete chemical process equipment. Every reactor is calculated for your medium, temperature and pressure &mdash; not a catalogue item.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="../products/industrial-reactor.html">Industrial Reactor</a></li>
+          <li><a href="../products/hydrogenation-reactor.html">Hydrogenation Reactor</a></li>
+          <li><a href="../products/non-ferrous-reactor.html">Non-Ferrous Metal Reactor</a></li>
+          <li><a href="../products/pilot-reactor.html">Pilot Scale Reactor</a></li>
+          <li><a href="../products/lab-reactor.html">Laboratory Reactor</a></li>
+          <li><a href="../products/lift-flip-reactor.html">Lift &amp; Flip Reactor</a></li>
+          <li><a href="../products/reactor-system.html">Complete Reactor System</a></li>
+          <li><a href="../products/heat-exchanger.html">Heat Exchanger</a></li>
+          <li><a href="../products/storage-tank.html">Storage Tank</a></li>
+          <li><a href="../products/pressure-vessel.html">Pressure Vessel</a></li>
+          <li><a href="../products/nylon66-resin-reactor.html">Nylon 66 Resin Reactor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../certificates.html">Certifications</a></li>
+          <li><a href="../cases.html">Project Cases</a></li>
+          <li><a href="../industries.html">Industries</a></li>
+          <li><a href="../solutions.html">Solutions</a></li>
+          <li><a href="../markets.html">Markets</a></li>
+          <li><a href="../services.html">Services</a></li>
+          <li><a href="../sustainability.html">Sustainability</a></li>
+          <li><a href="../articles.html">Knowledge Base</a></li>
+          <li><a href="../inquiry.html">Request a Quote</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          <p>Zaobu Industrial Park, Gushan Town,<br>Weihai Economic &amp; Technological Development Zone,<br>Shandong Province, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>&#128201; Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2004&ndash;2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. All rights reserved. | <a href="../privacy-policy.html" style="color:var(--copper-light);text-decoration:none;">Privacy Policy</a> | <a href="../terms.html" style="color:var(--copper-light);text-decoration:none;">Terms &amp; Conditions</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

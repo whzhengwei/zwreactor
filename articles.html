@@ -134,6 +134,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .articles-hero h1 { font-size: 1.8rem; }
     .articles-grid { padding: 40px 15px; gap: 20px; }
   }
+  .articles-section-head {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 20px 0;
+  }
+  .articles-section-head h2 {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--hull);
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .articles-section-head p {
+    font-size: 1rem;
+    color: var(--steel);
+    max-width: 780px;
+    line-height: 1.6;
+  }
+  @media (max-width: 600px) {
+    .articles-section-head { padding: 32px 15px 0; }
+    .articles-section-head h2 { font-size: 1.35rem; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -211,6 +233,136 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <h1>Technical Articles</h1>
         <p>Engineering insights from 20+ years of reactor design and manufacturing. Practical knowledge for making better decisions.</p>
 </section>
+
+<!-- ===== SELECTION GUIDES ===== -->
+<div class="articles-section-head">
+  <h2>Selection Guides</h2>
+  <p>Step-by-step decision guides: process duty &rarr; what to specify &rarr; what to avoid. Each guide links to the process line, the product page and the delivered case behind every recommendation.</p>
+</div>
+<div class="articles-grid" style="padding-top:30px;">
+  <a href="articles/reactor-type-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Reactor Type Selection Guide — Jacket, Coil, Loop or Batch?</h3>
+      <p>Which configuration fits your duty: batch vs CSTR, the four heat paths compared, and one vessel or a matched train. Selection tables you can check your spec against.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/agitator-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Agitator Selection Guide — Impeller Type by Viscosity &amp; Duty</h3>
+      <p>Pitched blade, Rushton, gas-inducing, anchor, helical ribbon: which viscosity band each belongs to, how baffles and fill level change the answer, and the torque margin for cold starts.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/reactor-heat-transfer-sizing-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Reactor Heat Transfer Sizing Guide — Is the Jacket Area Enough?</h3>
+      <p>Q = U × A × LMTD with a worked example: a 92.6 kW heating duty needs 3.0 m² at U = 400 — and 60% more the moment the batch gets viscous.</p>
+      <div class="article-meta">10 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/reactor-seal-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Reactor Shaft Seal Selection Guide — Packing, Mechanical, Barrier Fluid or Magnetic</h3>
+      <p>The decision layer above the pairwise comparisons: duty table for each seal family, magnet limits, and when a double mechanical seal with barrier fluid is the right answer.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/hydrogenation-reactor-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Hydrogenation Reactor Selection Guide — Pressure, Agitator, Seal, Coil</h3>
+      <p>The four numbers that decide the design, the 10 MPa cap on production volumes, self-priming impellers, magnetic coupling and coil area for the exotherm.</p>
+      <div class="article-meta">10 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/polymerization-reactor-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Polymerization &amp; Resin Reactor Selection Guide — Viscosity, Vacuum, Heat Duty</h3>
+      <p>The viscosity curve sets the agitator; semi-coil and zoned jacket for the late exotherm; vacuum as an external-pressure case; overhead column and the 10,000 L epoxy record.</p>
+      <div class="article-meta">10 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/api-reactor-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>API &amp; Intermediates Reactor Selection Guide — Finish, Drainage, CIP, Documentation</h3>
+      <p>Ra 0.4 µm measured and reported, full-drain geometry, the dual circuit for −10 to 180 °C, seal choice for solvent steps and the documentation package QA accepts.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/chloride-service-material-selection.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Chloride Service Material Selection — 316L, Duplex 2205, 904L or Hastelloy C-276</h3>
+      <p>What chlorides actually break, the grades in order of cost and capability, how to choose B2 or C-276, and why explosively bonded clad plate runs about 40% below solid alloy.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/high-temperature-reactor-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>High-Temperature Reactor Selection Guide — Thermal Oil, Grade and Seal to 470 °C</h3>
+      <p>Steam stops near 200 °C; thermal oil takes over; grade review at 400 °C and above; seal and gasket at the top of the window; why matched trains matter.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/solvent-recovery-selection-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Solvent Recovery System Selection Guide — Condenser, Receiver, Vacuum</h3>
+      <p>Size on vapour load, not vessel volume: a 117 kW / 3.5 m² ethanol condenser example, receiver by batch mass balance, vacuum as an external-pressure design case.</p>
+      <div class="article-meta">10 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/reactor-data-sheet-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>How to Write a Reactor Data Sheet — The 12 Fields That Decide the Design and the Price</h3>
+      <p>The twelve fields a data sheet must contain, what goes wrong when each one is blank, a filled example, and the three blanks that cost the most.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/reactor-volume-sizing-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Reactor Volume Sizing Guide — Working Volume, Fill Ratio, Why Two Vessels Beat One</h3>
+      <p>Nominal vs working vs batch volume, the 60–80% fill rule, batches per year from cycle time, and when two matched vessels are the cheaper answer.</p>
+      <div class="article-meta">8 min read · Selection Guide</div>
+    </div>
+  </a>
+
+  <a href="articles/reactor-inspection-documentation-guide.html" class="article-card">
+    <div class="article-card-body">
+      <span class="article-tag">Selection Guide</span>
+      <h3>Reactor Inspection &amp; Documentation Guide — What to Demand Before the Vessel Ships</h3>
+      <p>1.5× hydrostatic test, NDT coverage, EN 10204 3.1 traceability, document-to-nameplate consistency, witnessed FAT and the full shipment document list.</p>
+      <div class="article-meta">9 min read · Selection Guide</div>
+    </div>
+  </a>
+
+</div>
+
+<div class="articles-section-head">
+  <h2>More technical articles</h2>
+  <p>Reference articles on seals, materials, heat transfer, maintenance and buying.</p>
+</div>
 
 <!-- ===== ARTICLES GRID ===== -->
 <div class="articles-grid">
