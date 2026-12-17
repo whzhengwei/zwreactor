@@ -115,6 +115,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Trabajan las zonas de camisa, el circuito de aceite térmico y la transferencia por pared del agitador. En una cocción de resina el calor de reacción llega tarde: el enfriamiento tiene que estar disponible justo cuando la masa es más espesa, que es cuando una camisa simple es más débil."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Por qué doble sello mecánico con barrera de nitrógeno en esa unidad de epoxi y no acoplamiento magnético?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Porque aquí el sellado ve resina, no hidrógeno. La cinta gira despacio y con par alto, y en ese servicio el doble sello mecánico con barrera de nitrógeno es la respuesta estándar: es lo que suministramos en la unidad de 10.000 L. El acoplamiento magnético sigue siendo la opción por defecto para hidrógeno, cloruros o disolventes volátiles. El sellado se elige por el medio y el agitador."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Puede una línea trabajar varias resinas?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. La línea de poliéster insaturado que suministramos se especificó para ser transferible a poliéster insaturado, fenólica, epoxi, ABS y recubrimientos: la misma arquitectura de reacción más cabeza, dimensionada por tipo de resina y tamaño de lote."
+   }
   }
  ]
 }
@@ -211,6 +227,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Guía de selección</p>
+      <h2 class="section-title">Viscosidad, vacío y material &mdash; qué decide qué</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Si su lote…</th><th>Especificamos</th><th>Por qué</th></tr></thead>
+        <tbody>
+        <tr><td>Menos de ~1.000 cP</td><td>Agitador de palas inclinadas o turbina sobre olla con camisa</td><td>Par bajo, buena circulación; la cinta helicoidal solo añade coste.</td></tr>
+        <tr><td>1.000 &ndash; 10.000 cP</td><td>Ancla + dispersor, o cinta helicoidal</td><td>La capa en la pared empieza a retener: el ancla la barre, el dispersor alimenta el seno.</td></tr>
+        <tr><td>10.000 &ndash; 50.000 cP</td><td>Cinta helicoidal + ancla, barrido total de pared, accionamiento con margen de par 3&times;</td><td>Entregado en la unidad de epoxi de 10.000 L: 100 &rarr; 50.000 cP en un lote de 10 horas.</td></tr>
+        <tr><td>Más de 50.000 cP</td><td>Se revisa: curva de viscosidad, premezcla / válvula de muestreo, elección de sellado</td><td>Se cotiza tras revisión, no de catálogo.</td></tr>
+        <tr><td>Vacío hasta &minus;0,1 MPa</td><td>Cuerpo y cabezas comprobados a presión externa, rigidizados; prueba de vacío en la FAT</td><td>El vacío es un caso de diseño, no un signo menos en la ficha.</td></tr>
+        <tr><td>Presión hasta +0,3 MPa</td><td>Cuerpo normal con camisa o mediacaña</td><td>El sobre estándar de los reactores de resina.</td></tr>
+        <tr><td>Cloruros o ácido libre en la formulación</td><td>S31603/316L o chapa compuesta</td><td>El Q345R es correcto para una cocción neutra &mdash; no con cloruros.</td></tr>
+        <tr><td>Más de 200 &deg;C</td><td>Revisión caso por caso</td><td>Material y juntas se revisan contra la temperatura.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Encaje equivocado</p>
+      <h2 class="section-title">Cinco casos en los que esta línea es la respuesta equivocada</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>El lote nunca pasa de unos 1.000 cP</h3>
+        <p>La cinta helicoidal es dinero gastado en par que no se usa. En un lote fluido, palas inclinadas o turbina circulan mejor y cuestan menos: se lo diremos en la cotización en lugar de venderle la línea.</p>
+      </div>
+      <div class="app-card">
+        <h3>Necesita acabado con película fina o extrusora</h3>
+        <p>Esta línea termina en un vaso agitado con columna, condensador, receptor y vacío. Si el último porcentaje de volátiles tiene que salir en evaporador de película fina, amasadora o extrusora desvolatilizadora, ese equipo queda fuera de nuestro alcance: dimensionamos la olla y la interfaz de vacío alrededor de él.</p>
+      </div>
+      <div class="app-card">
+        <h3>El tamaño de lote varía cinco veces</h3>
+        <p>Un vaso de 30.000 L cargado con 3.000 L hace girar la cinta en un residuo: la transmisión por pared, el control de nivel y la circulación del agitador se degradan. Dos vasos iguales dan la misma capacidad con regulación, y normalmente cuestan menos que un cuerpo sobredimensionado.</p>
+      </div>
+      <div class="app-card">
+        <h3>No necesita despojamiento al vacío</h3>
+        <p>Entonces quite el caso de vacío: sin él, cuerpo y cabezas no necesitan comprobación ni rigidización por presión externa, y la prueba de vacío desaparece de la FAT. Pagar por un caso que nunca usa es gasto.</p>
+      </div>
+      <div class="app-card">
+        <h3>Sin cloruros ni ácido: Q345R basta</h3>
+        <p>Si la formulación es neutra y sin cloruros, el acero al carbono Q345R es con lo que se construyó la unidad de epoxi de 10.000 L. Especificar 316L por costumbre no compra nada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">La línea, paso a paso</p>
       <h2 class="section-title">Qué incluye el skid y por qué</h2>
     </div>
@@ -226,7 +297,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="step-num">2</div>
         <div class="step-content">
           <h3>Agitador</h3>
-          <p>Cinta helicoidal + ancla con barrido total de pared para masa de alta viscosidad; ancla + dispersor para otros servicios. Par dimensionado con la viscosidad pico y el arranque en frío.</p>
+          <p>Cinta helicoidal + ancla con barrido total de pared para masa de alta viscosidad; ancla + dispersor para otros servicios. Par dimensionado con la viscosidad pico y el arranque en frío &mdash; la unidad de epoxi de 10.000 L lleva un margen de par 3&times;.</p>
         </div>
       </div>
       <div class="process-step">
@@ -266,7 +337,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tbody>
         <tr><td>Olla de reacción</td><td>1.000&ndash;30.000 L, cuerpo apto para vacío, camisa o mediacaña, Q345R / 316L / compuesto</td><td>Incluido</td></tr>
         <tr><td>Agitador y accionamiento</td><td>Cinta helicoidal + ancla, ancla + dispersor; motor antideflagrante CT4</td><td>Incluido</td></tr>
-        <tr><td>Sellado del eje</td><td>Acoplamiento magnético</td><td>Incluido</td></tr>
+        <tr><td>Sellado del eje</td><td>Acoplamiento magnético; doble sello mecánico con barrera de N&#8322; cuando el accionamiento de cinta lo exige (como en la unidad de epoxi de 10.000 L)</td><td>Incluido</td></tr>
         <tr><td>Circuito térmico</td><td>Aceite térmico, intercambiador, depósito de expansión, camisa con zonas</td><td>Incluido</td></tr>
         <tr><td>Cabeza</td><td>Columna de fraccionamiento vertical, condensador horizontal, depósito de agua, receptor</td><td>Incluido</td></tr>
         <tr><td>Dilución / descarga</td><td>Tanque de dilución y disposición de trasvase (líneas de resina)</td><td>Opcional</td></tr>
@@ -304,6 +375,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Registro de referencia</p>
+      <h2 class="section-title">Reactor de resina epoxi 10.000 L &mdash; Sudeste Asiático</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Dato del registro</th><th>Qué muestra el registro</th></tr></thead>
+        <tbody>
+        <tr><td>Viscosidad</td><td>100 cP a 50.000 cP a lo largo de un lote de 10 horas</td></tr>
+        <tr><td>Agitador</td><td>Cinta helicoidal + ancla, barrido total de pared, accionamiento con margen de par 3&times;</td></tr>
+        <tr><td>Camisa</td><td>Mediacaña (media tubería), alrededor de 40 % más de coeficiente que una camisa simple</td></tr>
+        <tr><td>Vaso</td><td>10.000 L, Q345R, &minus;0,1 a 0,3 MPa, temperatura ambiente a 200 &deg;C</td></tr>
+        <tr><td>Sellado del eje</td><td>Doble sello mecánico con barrera de nitrógeno</td></tr>
+        <tr><td>Detalles de servicio</td><td>Camisa con zonas para calentar y enfriar por etapas; boca de acceso de apertura rápida; puerto de muestreo sanitario</td></tr>
+        <tr><td>Resultado</td><td>Capacidad de lote duplicada frente a la unidad de 5.000 L sustituida; fase de enfriamiento 25 % más corta; sin ensuciamiento ni zonas muertas tras más de 500 lotes</td></tr>
+        </tbody>
+      </table>
+    </div>
+
   </div>
 </section>
 
@@ -372,6 +462,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>¿Cómo se mantiene el perfil de temperatura del lote?</h3>
         <p>Trabajan las zonas de camisa, el circuito de aceite térmico y la transferencia por pared del agitador. En una cocción de resina el calor de reacción llega tarde: el enfriamiento tiene que estar disponible justo cuando la masa es más espesa, que es cuando una camisa simple es más débil.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Por qué doble sello mecánico con barrera de nitrógeno en esa unidad de epoxi y no acoplamiento magnético?</h3>
+        <p>Porque aquí el sellado ve resina, no hidrógeno. La cinta gira despacio y con par alto, y en ese servicio el doble sello mecánico con barrera de nitrógeno es la respuesta estándar: es lo que suministramos en la unidad de 10.000 L. El acoplamiento magnético sigue siendo la opción por defecto para hidrógeno, cloruros o disolventes volátiles. El sellado se elige por el medio y el agitador.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Puede una línea trabajar varias resinas?</h3>
+        <p>Sí. La línea de poliéster insaturado que suministramos se especificó para ser transferible a poliéster insaturado, fenólica, epoxi, ABS y recubrimientos: la misma arquitectura de reacción más cabeza, dimensionada por tipo de resina y tamaño de lote.</p>
       </div>
     </div>
   </div>

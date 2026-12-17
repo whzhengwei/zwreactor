@@ -118,6 +118,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Answer",
     "text": "Jacket zones, the thermal-oil circuit and the agitator&rsquo;s wall heat transfer do the work. In a resin cook the exotherm arrives late, so the cooling duty has to be available at the moment the mass is thickest &mdash; which is exactly when a plain jacket is weakest."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Why a double mechanical seal with nitrogen barrier on the epoxy unit instead of magnetic coupling?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because the seal there sees resin, not hydrogen. The ribbon turns slowly at high torque, and on that duty a double mechanical seal with nitrogen barrier is the standard answer &mdash; it is what we supplied on the 10,000 L unit. Magnetic coupling stays the default for hydrogen, chloride or volatile-solvent service. The seal is chosen for the medium and the agitator."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can one line run several resin types?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The unsaturated polyester line we supplied was specified to be transferable across unsaturated polyester, phenolic, epoxy and ABS resin and coatings &mdash; the same reaction-plus-overhead architecture, sized per resin type and batch size."
+   }
   }
  ]
 }
@@ -216,6 +232,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="section">
   <div class="container">
     <div class="section-header">
+      <p class="section-eyebrow">Sizing Guide</p>
+      <h2 class="section-title">Viscosity, Vacuum and Material &mdash; What Decides What</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>If your batch…</th><th>We specify</th><th>Why</th></tr></thead>
+        <tbody>
+        <tr><td>Under ~1,000 cP</td><td>Pitched-blade or turbine agitator on a jacketed pot</td><td>Low torque, high circulation; a helical ribbon adds cost and nothing else.</td></tr>
+        <tr><td>1,000 &ndash; 10,000 cP</td><td>Anchor + disperser, or helical ribbon</td><td>The wall layer starts to hold: the anchor sweeps it, the disperser feeds the bulk.</td></tr>
+        <tr><td>10,000 &ndash; 50,000 cP</td><td>Helical ribbon + anchor, full-wall clearance, drive with 3&times; torque overload margin</td><td>Delivered on the 10,000 L epoxy unit: 100 &rarr; 50,000 cP over a 10-hour batch.</td></tr>
+        <tr><td>Above 50,000 cP</td><td>Reviewed: viscosity curve, premix / sampling valve, seal choice</td><td>Quoted after review, not from a catalogue line.</td></tr>
+        <tr><td>Vacuum to &minus;0.1 MPa</td><td>Shell and heads checked for external pressure, stiffened; vacuum hold test at FAT</td><td>The vacuum case is a design case, not a minus sign on the data sheet.</td></tr>
+        <tr><td>Pressure to +0.3 MPa</td><td>Standard jacketed or semi-coil shell</td><td>The normal envelope for a resin reactor.</td></tr>
+        <tr><td>Chlorides or free acid in the formulation</td><td>S31603/316L or composite plate</td><td>Q345R is right for a neutral cook &mdash; not for a chloride-bearing one.</td></tr>
+        <tr><td>Above 200 &deg;C</td><td>Reviewed case by case</td><td>Material and gasket package reviewed against the temperature.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Wrong Fit</p>
+      <h2 class="section-title">Five Cases Where This Line Is the Wrong Answer</h2>
+    </div>
+    <div class="applications-grid">
+      <div class="app-card">
+        <h3>The batch never gets past roughly 1,000 cP</h3>
+        <p>A helical ribbon is money spent on torque you never use. On a thin batch a pitched-blade or turbine circulates better and costs less &mdash; we will say so at quotation instead of selling the line.</p>
+      </div>
+      <div class="app-card">
+        <h3>You need thin-film or extruder finishing</h3>
+        <p>This line ends at a stirred vessel with column, condenser, receiver and vacuum. If the last percent of volatiles has to come out in a thin-film evaporator, a kneader or a devolatilising extruder, that machine is outside our scope &mdash; we size the kettle and the vacuum interface around it.</p>
+      </div>
+      <div class="app-card">
+        <h3>Batch size swings by a factor of five</h3>
+        <p>A 30,000 L vessel charged at 3,000 L runs the ribbon in a heel: wall heat transfer, level control and the agitator&rsquo;s circulation all degrade. Two matched vessels give the same capacity with turndown &mdash; usually for less money than one oversized shell.</p>
+      </div>
+      <div class="app-card">
+        <h3>You don&rsquo;t need vacuum stripping at all</h3>
+        <p>Then drop the vacuum case. Without it the shell and heads need no external-pressure check or stiffening, and the vacuum hold test disappears from the FAT. Paying for a design case you never run is waste.</p>
+      </div>
+      <div class="app-card">
+        <h3>No chlorides, no acid &mdash; Q345R is enough</h3>
+        <p>If the formulation is neutral and chloride-free, carbon steel Q345R is what the 10,000 L epoxy unit was built in. Specifying 316L out of habit buys nothing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
       <p class="section-eyebrow">The Line, Step by Step</p>
       <h2 class="section-title">What the Skid Includes and Why</h2>
     </div>
@@ -231,7 +302,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="step-num">2</div>
         <div class="step-content">
           <h3>Agitator</h3>
-          <p>Helical ribbon + anchor with full-wall clearance for high-viscosity mass; anchor + disperser for other duties. Torque sized on peak viscosity and cold start.</p>
+          <p>Helical ribbon + anchor with full-wall clearance for high-viscosity mass; anchor + disperser for other duties. Torque sized on peak viscosity and cold start &mdash; the 10,000 L epoxy unit carries a 3&times; overload margin.</p>
         </div>
       </div>
       <div class="process-step">
@@ -271,7 +342,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tbody>
         <tr><td>Reaction pot</td><td>1,000&ndash;30,000 L, vacuum-rated shell, jacket or semi-coil, Q345R / 316L / composite</td><td>Included</td></tr>
         <tr><td>Agitator &amp; drive</td><td>Helical ribbon + anchor, anchor + disperser; CT4 explosion-proof motor</td><td>Included</td></tr>
-        <tr><td>Shaft seal</td><td>Magnetic coupling</td><td>Included</td></tr>
+        <tr><td>Shaft seal</td><td>Magnetic coupling; double mechanical seal with N&#8322; barrier where the ribbon drive calls for it (as on the 10,000 L epoxy unit)</td><td>Included</td></tr>
         <tr><td>Thermal circuit</td><td>Thermal-oil jacket loop, heat exchanger, expansion tank, zoned jacket</td><td>Included</td></tr>
         <tr><td>Overhead</td><td>Vertical fractionating column, horizontal condenser, water reservoir, receiver</td><td>Included</td></tr>
         <tr><td>Dilution / let-down</td><td>Dilution tank and transfer arrangement (resin lines)</td><td>Optional</td></tr>
@@ -309,6 +380,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </tbody>
       </table>
     </div>
+    <div class="section-header" style="margin-top:3.5rem;">
+      <p class="section-eyebrow">Reference Record</p>
+      <h2 class="section-title">10,000 L Epoxy Resin Reactor &mdash; Southeast Asia</h2>
+    </div>
+    <div class="specs-table-wrapper">
+      <table class="specs-table">
+        <thead><tr><th>Record data</th><th>What the record shows</th></tr></thead>
+        <tbody>
+        <tr><td>Viscosity</td><td>100 cP to 50,000 cP across a 10-hour batch</td></tr>
+        <tr><td>Agitator</td><td>Helical ribbon + anchor, full-wall clearance, drive sized for 3&times; torque overload</td></tr>
+        <tr><td>Jacket</td><td>Semi-coil (half-pipe), about 40% higher heat-transfer coefficient than a flat jacket</td></tr>
+        <tr><td>Vessel</td><td>10,000 L, Q345R, &minus;0.1 to 0.3 MPa, room temperature to 200 &deg;C</td></tr>
+        <tr><td>Shaft seal</td><td>Double mechanical seal with nitrogen barrier</td></tr>
+        <tr><td>Service details</td><td>Zoned jacket for staged heating and cooling; quick-opening manway; sanitary sampling port</td></tr>
+        <tr><td>Outcome</td><td>Batch capacity doubled against the 5,000 L unit it replaced; cooling phase 25% shorter; no fouling or dead zones after 500+ batches</td></tr>
+        </tbody>
+      </table>
+    </div>
+
   </div>
 </section>
 
@@ -377,6 +467,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="faq-item">
         <h3>How is the batch temperature profile held?</h3>
         <p>Jacket zones, the thermal-oil circuit and the agitator&rsquo;s wall heat transfer do the work. In a resin cook the exotherm arrives late, so the cooling duty has to be available at the moment the mass is thickest &mdash; which is exactly when a plain jacket is weakest.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why a double mechanical seal with nitrogen barrier on the epoxy unit instead of magnetic coupling?</h3>
+        <p>Because the seal there sees resin, not hydrogen. The ribbon turns slowly at high torque, and on that duty a double mechanical seal with nitrogen barrier is the standard answer &mdash; it is what we supplied on the 10,000 L unit. Magnetic coupling stays the default for hydrogen, chloride or volatile-solvent service. The seal is chosen for the medium and the agitator.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can one line run several resin types?</h3>
+        <p>Yes. The unsaturated polyester line we supplied was specified to be transferable across unsaturated polyester, phenolic, epoxy and ABS resin and coatings &mdash; the same reaction-plus-overhead architecture, sized per resin type and batch size.</p>
       </div>
     </div>
   </div>
