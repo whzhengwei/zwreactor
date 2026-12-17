@@ -209,21 +209,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <h3>Три основных материала в сравнении</h3>
 <table>
-  <thead>
-    <tr><th>Критерий</th><th>316L SS</th><th>Эмалированный (GLS)</th><th>Hastelloy C-276</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>PREN (стойкость к питтингу)</strong></td><td>&asymp; 24</td><td>Н/Д (неметалл)</td><td>&asymp; 68</td></tr>
-    <tr><td><strong>HCl (соляная кислота)</strong></td><td>✗ Не подходит</td><td>✓✓✓ Отлично</td><td>✓✓✓ Отлично</td></tr>
-    <tr><td><strong>H&#8322;SO&#8324; (серная кислота)</strong></td><td>△ Только холодная разбавленная (&lt;5 %)</td><td>✓✓✓ Отлично</td><td>✓✓ Хорошо</td></tr>
-    <tr><td><strong>HF (плавиковая кислота)</strong></td><td>✗ Быстрая коррозия</td><td>✗✗ Стекло растворяется мгновенно!</td><td>✓✓✓ Отлично</td></tr>
-    <tr><td><strong>Сильное основание (NaOH pH&gt;12)</strong></td><td>✓✓ Хорошо (&lt;80 °C)</td><td>△ Быстрая эрозия выше 80 °C</td><td>✓✓✓ Не подвержен</td></tr>
-    <tr><td><strong>Термоудар &Delta;T</strong></td><td>✓✓✓ &gt;250 °C OK</td><td>✗✗ Нагрев &le;120 °C / охлаждение &le;110 °C</td><td>✓✓✓ &gt;250 °C OK</td></tr>
-    <tr><td><strong>Теплопроводность</strong></td><td>~16,2 Вт/м·К</td><td>~1,1 Вт/м·К (в 15&times; меньше)</td><td>~11 Вт/м·К</td></tr>
-    <tr><td><strong>Относительный CAPEX</strong></td><td>1,0&times; (база)</td><td>1,8&times;–2,2&times;</td><td>4,5&times;–6,0&times;</td></tr>
-    <tr><td><strong>Ремонт на месте</strong></td><td>✓ Свариваемый</td><td>✗ На завод (35–50 % стоимости)</td><td>✓ Свариваемый</td></tr>
-  </tbody>
-</table>
+      <thead>
+        <tr><th>Критерий</th><th>316L SS</th><th>Плакировка C-276<br><small>взрывом на стальной основе</small></th><th>Hastelloy C-276</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>PREN (стойкость к питтингу)</strong></td><td>&asymp; 24</td><td>&asymp; 68 (поверхность C-276)</td><td>&asymp; 68</td></tr>
+        <tr><td><strong>HCl (соляная кислота)</strong></td><td><span class="tag tag-danger">✗ Не подходит</span></td><td><span class="tag tag-success">✓✓✓ Отлично</span></td><td><span class="tag tag-success">✓✓✓ Отлично</span></td></tr>
+        <tr><td><strong>H&#8322;SO&#8324; (серная кислота)</strong></td><td><span class="tag tag-warn">△ Только холодная разбавленная (&lt;5 %)</span></td><td><span class="tag tag-success">✓✓ Хорошо</span></td><td><span class="tag tag-success">✓✓ Хорошо</span></td></tr>
+        <tr><td><strong>HF (плавиковая кислота)</strong></td><td><span class="tag tag-danger">✗ Быстрая коррозия</span></td><td><span class="tag tag-success">✓✓✓ Отлично</span></td><td><span class="tag tag-success">✓✓✓ Отлично</span></td></tr>
+        <tr><td><strong>Сильное основание (NaOH pH&gt;12)</strong></td><td><span class="tag tag-success">✓✓ Хорошо (&lt;80 °C)</span></td><td><span class="tag tag-success">✓✓✓ Не подвержен</span></td><td><span class="tag tag-success">✓✓✓ Не подвержен</span></td></tr>
+        <tr><td><strong>Термоудар &Delta;T</strong></td><td><span class="tag tag-success">✓✓✓ &gt;250 °C OK</span></td><td><span class="tag tag-success">✓✓✓ &gt;250 °C OK</span></td><td><span class="tag tag-success">✓✓✓ &gt;250 °C OK</span></td></tr>
+        <tr><td><strong>Теплопроводность</strong></td><td>~16,2 Вт/м&middot;К</td><td>~45 Вт/м&middot;К (стальная основа)</td><td>~11 Вт/м&middot;К</td></tr>
+        <tr><td><strong>Относительный CAPEX</strong></td><td>1,0&times; (база)</td><td>2,5&times; &ndash; 3,5&times; (цельный: 4,5&times;&ndash;6,0&times;)</td><td>4,5&times; &ndash; 6,0&times;</td></tr>
+        <tr><td><strong>Ремонт на месте</strong></td><td><span class="tag tag-success">✓ Свариваемый</span></td><td><span class="tag tag-success">✓ Свариваемый, расходники под сплав</span></td><td><span class="tag tag-success">✓ Свариваемый</span></td></tr>
+      </tbody>
+    </table>
 
 <div class="forum-quote">
   «Случай 2017 года в Юго-Восточной Азии: химзавод использовал 304 SS для реактора на HCl ради экономии. Через шесть месяцев сильный питтинг привёл к перфорации и разрыву реактора — миллионы убытков. Правильным материалом был Hastelloy C-276.»
@@ -232,24 +232,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <h3>Дерево решений по выбору материала</h3>
 <div class="decision-tree">
-  <p><strong>Шаг 1:</strong> в среде есть хлориды И температура &gt; 60 °C?</p>
-  <ul>
-    <li>Да → 316L ✗ → проверьте плавиковую кислоту</li>
-    <li>HF есть → Hastelloy C-276 или аппарат с футеровкой PTFE</li>
-    <li>HF нет → Hastelloy C-276 (высокое давление) или GLS (атмосфера)</li>
-    <li>Нет → далее</li>
-  </ul>
-  <p><strong>Шаг 2:</strong> сильная кислота (HCl / концентрированная H&#8322;SO&#8324;) + атмосферное давление + низкая температура?</p>
-  <ul>
-    <li>Да → эмалированный ✓ (наиболее рентабельно)</li>
-    <li>Нет → далее</li>
-  </ul>
-  <p><strong>Шаг 3:</strong> сильное основание (pH &gt; 12) или высокая температура (&gt; 200 °C)?</p>
-  <ul>
-    <li>Да → Hastelloy C-276 или 316L</li>
-    <li>Нет → 316L ✓ (лучшее соотношение цена/качество)</li>
-  </ul>
-</div>
+      <p><strong>Шаг 1:</strong> в среде есть хлориды И температура &gt; 60 °C?</p>
+      <ul>
+        <li>Да → 316L ✗ → проверьте плавиковую кислоту</li>
+        <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ HF есть → Hastelloy C-276 или Monel (HF растворяет стекло)</li>
+        <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ HF нет → Hastelloy C-276; при атмосферном давлении — плакировка C-276 или B2</li>
+        <li>Нет → далее</li>
+      </ul>
+      <p><strong>Шаг 2:</strong> сильная кислота (HCl / концентрированная H&#8322;SO&#8324;) + атмосферное давление + низкая температура?</p>
+      <ul>
+        <li>Да → плакировка B2 (восстановительная, тип HCl) или C-276 (окислительная) ✓ &mdash; металлический вариант эмалированного ответа</li>
+        <li>Нет → далее</li>
+      </ul>
+      <p><strong>Шаг 3:</strong> сильное основание (pH &gt; 12) или высокая температура (&gt; 200 °C)?</p>
+      <ul>
+        <li>Да → Hastelloy C-276 или 316L</li>
+        <li>Нет → 316L ✓ (лучшее соотношение цена/качество)</li>
+      </ul>
+    </div>
+    <div class="rule"><strong>Когда учебник говорит «эмалированный»:</strong> стеклоэмалевые аппараты (MSGL) мы не производим — такой линии в цехе нет. Для сильной кислоты при атмосферном давлении предлагаем металлический эквивалент: плакирование взрывом B2 или C-276 на основе Q345R / 316L (поверхность сплава по всему мокрому тракту, 2,5–3,5× от 316L вместо 4,5–6,0× у цельного сплава), либо Monel для плавиковой кислоты. Если задаче нужно именно стекло — скажем сразу.</div>
 
 <h3>Плакированная сталь — выгодный компромисс</h3>
 <div class="rule rule-warn">
@@ -356,15 +357,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </div>
 
-<h3>Особые требования к уплотнению эмалированных реакторов</h3>
-<div class="rule rule-danger">
-  <strong>Три табу при уплотнении эмалированных реакторов:</strong>
-  <ol>
-    <li><strong>Никогда не перетягивайте фланцевые болты:</strong> используйте откалиброванный динамометрический ключ; эмаль отколется</li>
-    <li><strong>Никогда не допускайте, чтобы тепловое расширение трубопровода действовало на эмалированный фланец:</strong> ставьте компенсаторы PTFE или металлические сильфоны</li>
-    <li><strong>Никогда не используйте стандартные резиновые прокладки:</strong> только прокладки PTFE в оболочке или металлические спиральные</li>
-  </ol>
-</div>
+<h3>Заметки по уплотнению плакированных и сплавных реакторов</h3>
+
+    <div class="rule rule-danger">
+      <strong>Три правила уплотнения плакированных и сплавных реакторов:</strong>
+      <ol>
+        <li><strong>Никогда не перетягивайте фланцевые болты:</strong> используйте откалиброванный динамометрический ключ; раздавленная прокладка или деформированный край плакировки — так плакированный реактор начинает течь через полгода</li>
+        <li><strong>Никогда не допускайте, чтобы тепловое расширение трубопровода действовало на фланец:</strong> ставьте компенсаторы PTFE или металлические сильфоны</li>
+        <li><strong>Никогда не используйте стандартные резиновые прокладки:</strong> только прокладки PTFE в оболочке или металлические спиральные</li>
+      </ol>
+    </div>
 
 <h2>Часть 4: Указатель обсуждений на форумах</h2>
 <p>Ниже прямые ссылки на исходные обсуждения. Переходите, чтобы читать технические дискуссии целиком:</p>
