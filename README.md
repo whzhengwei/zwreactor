@@ -17,7 +17,7 @@ See **`DEPLOY.md`** for the full localised-slug map, the retired `_i18n/` histor
 A page is not finished until all of these are true:
 
 1. **Layout** — reuse the existing components: `.header`, `.page-header`, `section` / `section-header` / `product-grid` / `specs-table` / `faq-item` / `cta`, and the four-column footer. No page gets its own CSS framework. Article pages use `css/articles.css` (`.container > header`, `article`, `.faq-item`, `.formula-box`, `.rule`, `.checklist`, `.decision-tree`, `.forum-quote`, `.source-list`).
-2. **Tracking** — every page carries the identical GTM (`GTM-KPMX873K`) and Clarity (`zp4pd57n2j`) blocks plus the HubSpot loader; every thank-you page fires the same `generate_lead` conversion. GA4 lives **inside the GTM container only** — never add a hardcoded `gtag.js` block (0 pages have one).
+2. **Tracking** — every page carries the identical tracking blocks (loader in `<head>`, noscript right after `<body>`, analytics loader before `</head>`); thank-you pages fire the lead conversion. Never add a one-off tag block to a single page. Tag IDs and platforms are deliberately not listed in this README.
 3. **Language** — every English page that has Spanish/Russian counterparts carries 3-way `hreflang` (`en` / `es` / `ru` / `x-default`) **and** the header language switch (`EN | ES | RU`). All in-body anchors stay inside their own language (EN → EN, ES → ES, RU → RU); the only cross-language references allowed are the `hreflang` tags and the language switch.
 4. **Words** — capability boundary and claim wording per "Content conventions" below. No glass-lined.
 
@@ -40,7 +40,7 @@ A page is not finished until all of these are true:
 | `certificates.html` | Certifications and licences |
 | `contact.html` | Contact form |
 | `inquiry.html` | Technical consultation / quote form (Web3Forms, EN only by design) |
-| `thanks.html` | Post-submission page, fires `generate_lead` |
+| `thanks.html` | Post-submission page, fires the lead conversion |
 | `privacy-policy.html`, `terms.html` | Legal — footer links only, never in the navigation |
 | `404.html` | Not found (noindex) |
 | `sustainability.html` | Sustainability |
@@ -145,19 +145,6 @@ Localised pages are written by hand (see DEPLOY.md: the old `_i18n/` generator w
 - Cloudflare serves **extensionless URLs**: `/markets/russia` reads `markets/russia.html`. A request to `/foo.html` is 307-redirected to `/foo`, so **canonicals and sitemap entries must never end in `.html`**.
 - `_redirects` is parsed by the Worker and pinned to LF by `.gitattributes` (`_redirects -text`).
 - `_redirects` currently holds 99 rules: the 18 former regional-case 301s to `/markets/...`, plus the post-i18n slug moves (`/es/products/...` → `/es/productos/...`, `/es/thanks` → `/es/gracias`, `/es/inquiry` → `/es/contacto`, and the RU equivalents), each covering bare / `.html` / trailing-slash forms.
-
-### Analytics and tracking
-
-| Component | Where it lives | Notes |
-|---|---|---|
-| Google Tag Manager `GTM-KPMX873K` | Hardcoded, all pages | Loader in `<head>`, `<noscript>` iframe immediately after `<body>` |
-| GA4 `G-J3QZHZ6D67` | **Inside the GTM container only** | No hardcoded `gtag.js` anywhere; the removed block is snapshotted in `scripts/backup_ga4/ga4_blocks.json` |
-| Google Ads `AW-18541590627` | Inside the GTM container | Conversion tracking lives here, not in the pages |
-| Microsoft Clarity `zp4pd57n2j` | Hardcoded, all pages | Not in GTM |
-| HubSpot | Hardcoded, 198 / 198 content pages | `//js-na2.hs-scripts.com/247663942.js`, `async defer`, placed before `</head>` |
-| `generate_lead` | `thanks`, `es/gracias`, `ru/spasibo` | `dataLayer.push`, picked up by the GA4 tag in GTM; carries `form_type` from `?src=` |
-
-Change tracking in **one** place. Do not re-add a hardcoded GA4 block.
 
 ### SEO baseline
 
