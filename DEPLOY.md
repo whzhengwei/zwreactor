@@ -52,10 +52,31 @@ slugs**, never English ones (`/es/nosotros`, not `/es/about`):
 | `/terms` | `/es/terminos` | `/ru/usloviya` |
 | `/sustainability` | `/es/sostenibilidad` | `/ru/ustoychivoe-razvitie` |
 | `/products/<en-slug>` | `/es/productos/<es-slug>` | `/ru/produktsiya/<ru-slug>` |
+| `/solutions`, `/solutions/<en-slug>` | `/es/soluciones`, `/es/soluciones/<es-slug>` | `/ru/resheniya`, `/ru/resheniya/<ru-slug>` |
 | `/markets/mexico` | `/es/mercados/mexico` | — |
 | `/markets/russia`, `/markets/kazakhstan` | — | `/ru/rynki/rossiya`, `/ru/rynki/kazahstan` |
 
 Page files and URL path match one-to-one (`es/nosotros.html` ↔ `/es/nosotros`).
+
+### /solutions section (added 2026-12-17)
+
+7 EN pages (`solutions.html` + 6 under `solutions/`) with full ES/RU sets:
+
+| EN | ES | RU |
+|---|---|---|
+| `/solutions/hydrogenation` | `/es/soluciones/hidrogenacion` | `/ru/resheniya/gidrirovanie` |
+| `/solutions/polymerization` | `/es/soluciones/polimerizacion` | `/ru/resheniya/polimerizatsiya` |
+| `/solutions/api-intermediates` | `/es/soluciones/intermedios-api` | `/ru/resheniya/api-intermediaty` |
+| `/solutions/fine-chemical` | `/es/soluciones/quimica-fina` | `/ru/resheniya/tonkaya-khimiya` |
+| `/solutions/high-temperature` | `/es/soluciones/alta-temperatura` | `/ru/resheniya/vysokotemperaturnye` |
+| `/solutions/solvent-recovery` | `/es/soluciones/recuperacion-disolventes` | `/ru/resheniya/rekuperatsiya-rastvoriteley` |
+
+All 21 pages carry hreflang alternates, a lang-switch, a FAQPage + BreadcrumbList
+JSON-LD block, and the standard GTM/Clarity/HubSpot blocks. Nav label is
+`Solutions` / `Soluciones` / `Решения` (inserted after Industries in every page's
+header and footer).
+
+
 
 **One contact page per language — no enquiry page in any localization.**
 Rule (Vincent, 2026-12-12): every non-English language gets exactly one contact
