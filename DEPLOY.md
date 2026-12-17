@@ -92,10 +92,11 @@ header and footer).
    `<link rel="alternate" hreflang=...>` tags and the header language switcher. Programmatic check: no `href` on an
    `es/` or `ru/` page may resolve to `articles/`, `products/`, `solutions/`, `cases/`
    or `industries/` (root-level English trees).
-4. **We do not build glass-lined (MSGL) or PTFE-lined reactors.** Where a textbook
-   decision flow lands on glass, point to what we do make: 316L / duplex 2205 / 904L /
-   Hastelloy B2 & C-276 (solid or explosion-bonded clad on Q345R/316L) / Monel / titanium /
-   zirconium. Say plainly that glass is outside our range — never recommend the lining as ours.
+4. **We do not build glass-lined (MSGL) reactors.** Where a textbook decision flow lands on
+   glass, point to what we do make: 316L / duplex 2205 / 904L / Hastelloy B2 & C-276 (solid
+   or explosion-bonded clad on Q345R/316L) / Monel / titanium / zirconium. Say plainly that
+   glass is outside our range — never recommend a glass-lined vessel as ours. (PTFE-lined
+   mentions stay as they are — Vincent, 2026-12-17.)
 
 **One contact page per language — no enquiry page in any localization.**
 Rule (Vincent, 2026-12-12): every non-English language gets exactly one contact
