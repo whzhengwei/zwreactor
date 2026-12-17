@@ -39,6 +39,16 @@ Key facts:
 - [Food](https://zhengweireactor.com/industries/food): Sanitary 316L reactors for beverage, flavor and food additive production, CIP-compatible.
 - [Ethanol & Sugar](https://zhengweireactor.com/industries/ethanol-sugar): Fermenters, molasses tanks, saccharification reactors and distillation-side heat exchangers.
 
+## Solutions (process-line pages)
+
+- [Reactor Line Solutions](https://zhengweireactor.com/solutions): Index of the six process lines below.
+- [Hydrogenation Line](https://zhengweireactor.com/solutions/hydrogenation): Reactor, self-priming impeller, magnetic coupling, coil heat removal and relief devices for hydrogen service up to 10 MPa in production volumes.
+- [Polymerization & Resin Line](https://zhengweireactor.com/solutions/polymerization): Ribbon and anchor agitator, semi-coil jacket, vacuum shell and overhead column for resin and polymer production.
+- [API & Intermediates Line](https://zhengweireactor.com/solutions/api-intermediates): Ra 0.4 um polish, full-drain geometry, dual-circuit temperature control (-10 to 180 C) and documentation packages for QA.
+- [Fine Chemical Line](https://zhengweireactor.com/solutions/fine-chemical): Material selection by chloride level, oxidising character and temperature: 316L, duplex 2205, 904L, Hastelloy B2/C-276, explosion-bonded clad plate.
+- [High-Temperature Line](https://zhengweireactor.com/solutions/high-temperature): Thermal-oil jacket reactors 300-470 C, grade review above 400 C, matched trains.
+- [Solvent Recovery Line](https://zhengweireactor.com/solutions/solvent-recovery): Column, condenser, receiver and vacuum sized on vapour load and batch mass balance, not vessel volume.
+
 ## Case Studies
 
 - [Petrochemical Hydrogenation — 2,000 L at 5 MPa / 250 C](https://zhengweireactor.com/cases/petrochemical-hydrogenation): Catalytic hydrogenation reactor with self-priming agitation, delivered to a major Chinese oil and gas group.
@@ -69,6 +79,22 @@ Key facts:
 - [Premium vs Factory-Direct Reactors](https://zhengweireactor.com/articles/premium-vs-factory-direct-reactors): What the price difference between premium mixing brands and factory-direct reactors actually buys.
 - [Stainless Steel Reactor Manufacturer](https://zhengweireactor.com/articles/stainless-steel-reactor-manufacturer): Capabilities, capacity range and documentation standard of our stainless steel reactors.
 
+## Selection Guides
+
+- [Reactor Type Selection Guide](https://zhengweireactor.com/articles/reactor-type-selection-guide): Batch or CSTR, jacket / semi-coil / internal coil / external loop compared, one vessel or a matched train.
+- [Agitator Selection Guide](https://zhengweireactor.com/articles/agitator-selection-guide): Impeller family by viscosity band and duty, baffles, fill level and torque margin.
+- [Reactor Heat Transfer Sizing Guide](https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide): Q = U x A x LMTD with a worked example (92.6 kW needs 3.0 m2 at U = 400) and the 60% penalty once the batch becomes viscous.
+- [Reactor Shaft Seal Selection Guide](https://zhengweireactor.com/articles/reactor-seal-selection-guide): Packing, single mechanical, double mechanical with barrier fluid, or magnetic coupling - decision table by duty and limits.
+- [Hydrogenation Reactor Selection Guide](https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide): The four numbers that decide the design, 10 MPa cap for production volumes, self-priming impeller, seal and coil area.
+- [Polymerization & Resin Reactor Selection Guide](https://zhengweireactor.com/articles/polymerization-reactor-selection-guide): Viscosity curve, ribbon + anchor, semi-coil and zoned jacket, vacuum as external pressure, overhead column.
+- [API & Intermediates Reactor Selection Guide](https://zhengweireactor.com/articles/api-reactor-selection-guide): Ra 0.4 um measured and reported, full drain, dual circuit -10 to 180 C, seal selection and the documentation package QA accepts.
+- [Chloride Service Material Selection](https://zhengweireactor.com/articles/chloride-service-material-selection): Why chlorides break 304, the grades in order, B2 versus C-276, and why explosion-bonded clad plate runs about 40% below solid alloy.
+- [High-Temperature Reactor Selection Guide](https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide): Thermal oil to 470 C, grade review at 400 C and above, seal and gasket at the top of the temperature window.
+- [Solvent Recovery System Selection Guide](https://zhengweireactor.com/articles/solvent-recovery-selection-guide): Condenser sized on vapour load (117 kW / 3.5 m2 ethanol example), receiver by batch balance, vacuum as an external-pressure case.
+- [Reactor Data Sheet Guide](https://zhengweireactor.com/articles/reactor-data-sheet-guide): The 12 fields that decide the design and the price, and what goes wrong when each is left blank.
+- [Reactor Volume Sizing Guide](https://zhengweireactor.com/articles/reactor-volume-sizing-guide): Nominal vs working volume, 60-80% fill rule, batches per year from cycle time, two matched vessels versus one oversized kettle.
+- [Reactor Inspection & Documentation Guide](https://zhengweireactor.com/articles/reactor-inspection-documentation-guide): 1.5x hydrostatic test, NDT coverage, EN 10204 3.1 traceability, witnessed FAT and the shipment document list.
+
 ## Markets
 
 - [Southeast Asia](https://zhengweireactor.com/markets/southeast-asia)
@@ -90,13 +116,15 @@ Key facts:
 
 ## Languages
 
-- Spanish: https://zhengweireactor.com/es/
-- Russian: https://zhengweireactor.com/ru/
+Spanish and Russian copies exist for the main pages (products, solutions, industries, cases, articles):
+- Spanish: https://zhengweireactor.com/es/ · solutions: https://zhengweireactor.com/es/soluciones · articles: https://zhengweireactor.com/es/articulos
+- Russian: https://zhengweireactor.com/ru/ · solutions: https://zhengweireactor.com/ru/resheniya · articles: https://zhengweireactor.com/ru/stati
 
 ## Optional
 
 - [Full sitemap](https://zhengweireactor.com/sitemap.xml)
 - [All articles](https://zhengweireactor.com/articles)
+- [All solutions](https://zhengweireactor.com/solutions)
 - [All case studies](https://zhengweireactor.com/cases)
 - [All industries](https://zhengweireactor.com/industries)
 - [All markets](https://zhengweireactor.com/markets)
