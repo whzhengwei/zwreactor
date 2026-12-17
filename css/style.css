@@ -1288,3 +1288,16 @@ ul { list-style: none; }
   }
   .lang-link { font-size: 0.9rem; padding: 10px 14px; }
 }
+/* Tighter nav on mid-width desktops: ES/RU labels are longer than EN and the
+   language switcher was clipped past the right edge between 1025 and ~1400px. */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .nav-link { padding: 8px 10px; }
+  .lang-switch { margin-left: 4px; padding-left: 6px; }
+}
+@media (min-width: 1025px) and (max-width: 1180px) {
+  .nav { gap: 0; }
+  .nav-link { padding: 8px 5px; font-size: 0.8rem; }
+  .lang-switch { margin-left: 2px; padding-left: 4px; }
+  .lang-link { padding: 6px 5px; }
+}
+

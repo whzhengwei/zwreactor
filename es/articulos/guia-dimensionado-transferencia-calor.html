@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Dimensionado de transferencia de calor del reactor: ¿basta el área?</title>
+<meta name="description" content="Ejemplo trabajado de dimensionado: Q = U A LMTD, valores realistas de U, por qué una camisa queda corta a 2.000 L, y qué debe indicar una cotización.">
+<meta property="og:title" content="Guía de dimensionado de transferencia de calor — Q = U A LMTD con ejemplo | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Ejemplo trabajado de dimensionado: Q = U A LMTD, valores realistas de U, por qué una camisa queda corta a 2.000 L, y qué debe indicar una cotización.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-hydrogenation.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Guía de dimensionado de transferencia de calor — Q = U A LMTD con ejemplo | WEIHAI ZHENGWEI">
+<meta name="twitter:description" content="Ejemplo trabajado de dimensionado: Q = U A LMTD, valores realistas de U, por qué una camisa queda corta a 2.000 L, y qué debe indicar una cotización.">
+<link rel="canonical" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor">
+<link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide">
+<link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor">
+<link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-teploobmena-reaktora">
+<link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide">
+<meta property="og:locale" content="es_ES">
+<link rel="stylesheet" href="../../css/articles.css">
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Inicio",
+   "item": "https://zhengweireactor.com/es/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Guías de selección",
+   "item": "https://zhengweireactor.com/es/articulos"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Guía de dimensionado de transferencia de calor del reactor: ¿el área de camisa o serpentín realmente basta?",
+   "item": "https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Guía de dimensionado de transferencia de calor del reactor: ¿el área de camisa o serpentín realmente basta?",
+ "description": "Cómo comprobar si la camisa o el serpentín de un reactor tienen área suficiente: las dos ecuaciones, valores orientativos de U, un ejemplo trabajado y los límites que nadie indica.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/"
+ },
+ "datePublished": "2026-12-17",
+ "dateModified": "2026-12-17",
+ "inLanguage": "es",
+ "image": "https://zhengweireactor.com/images/hero.jpg",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Qué U global es realista para la camisa de un reactor agitado?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Para un líquido orgánico en un recipiente agitado, 200&ndash;400 W/m&sup2;&middot;K es el rango habitual para una camisa simple; una media caña es 30&ndash;50 % más. Los lotes viscosos están por debajo, y el coeficiente interior depende del impulsor, así que tome el rango como indicativo y deje que lo decida un cálculo con su servicio."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Necesito un serpentín interno si el área de camisa está justa?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Si el servicio de enfriamiento es marginal con la U de diseño, añada área de serpentín. El momento correcto es antes de rolar el cuerpo: el área de serpentín, la posición de boquillas y el circuito de camisa se fijan en el plano."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo compruebo los números de una cotización de proveedor?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Divida el servicio en vatios entre (U &times; LMTD) y compárelo con el área cotizada. Si la cotización no le da U ni LMTD, esa es la primera pregunta que hay que hacer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿El agitador cambia la transferencia que pagué?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí: fija el coeficiente de película interior. Un impulsor pobre en un lote viscoso puede reducir la U efectiva un tercio, y por eso agitador y camisa son un solo problema de diseño y no dos."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Inicio</a>
+      <div class="nav-dropdown">
+        <a href="../nosotros.html" class="nav-link">Nosotros</a>
+        <a href="../certificaciones.html" class="nav-link">Certificaciones</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link active">Productos</a>
+        <ul class="dropdown-menu">
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de aleaciones especiales</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor basculante</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <a href="../sectores.html" class="nav-link">Sectores</a>
+      <a href="../soluciones.html" class="nav-link">Soluciones</a>
+      <a href="../mercados.html" class="nav-link">Mercados</a>
+      <a href="../servicios.html" class="nav-link">Servicios</a>
+      <a href="../casos.html" class="nav-link">Casos</a>
+      <a href="../sostenibilidad.html" class="nav-link">Sostenibilidad</a>
+      <a href="../contacto.html" class="nav-link">Contacto</a>
+      <a href="../contacto.html" class="nav-link nav-cta">Cotización</a>
+      <div class="lang-switch" role="group" aria-label="Language selector"><a href="/articles/reactor-heat-transfer-sizing-guide" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/articulos/guia-dimensionado-transferencia-calor" hreflang="es" lang="es" class="lang-link" aria-current="true">ES</a><a href="/ru/stati/gid-rascheta-teploobmena-reaktora" hreflang="ru" lang="ru" class="lang-link">RU</a></div>
+    </nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="container">
+  <header>
+    <h1>Guía de dimensionado de transferencia de calor del reactor: ¿el área de camisa o serpentín realmente basta?</h1>
+    <div class="subtitle">Guía de selección &middot; 10 min</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD &middot; Especialistas en reactores químicos &middot; Publicado el 17 dic 2026</div>
+  </header>
+
+  <article>
+<p>&laquo;La camisa tiene 3,2 m&sup2;, debería bastar.&raquo; Esta frase ha arrancado más lotes lentos que ninguna otra. Que 3,2 m&sup2; basten depende del coeficiente, de la diferencia de temperatura media logarítmica y del tiempo que usted se ha dado: tres números que normalmente faltan en la cotización.</p>
+<p>Esta guía recorre la aritmética con un ejemplo real para que pueda comprobar su propia especificación antes de firmar.</p>
+
+<h2>1. Las dos ecuaciones que deciden el diseño</h2>
+<div class="formula-box">
+  <strong>Calor a mover:</strong> Q = m &middot; c<sub>p</sub> &middot; &Delta;T / t &nbsp;&nbsp;(kW)<br>
+  <strong>Área para hacerlo:</strong> A = Q / (U &middot; &Delta;T<sub>lm</sub>) &nbsp;&nbsp;(m&sup2;)
+</div>
+<p>Ninguna línea de una cotización sustituye estas dos ecuaciones. Si un proveedor no le puede mostrar la U, la &Delta;T<sub>lm</sub> y el área resultante contra su servicio, la cifra de área es una suposición.</p>
+
+<h2>2. Ejemplo trabajado: calentar 1.600 kg en 1,5 horas</h2>
+<p>Tome un reactor de 2.000 L cargado con 1.600 kg de líquido orgánico, c<sub>p</sub> &asymp; 2,5 kJ/(kg&middot;K), a calentar de 25&nbsp;&deg;C a 150&nbsp;&deg;C en 1,5 h con aceite térmico a 180&nbsp;&deg;C:</p>
+<table>
+  <thead><tr><th>Paso</th><th>Valor</th></tr></thead>
+  <tbody>
+    <tr><td>Servicio Q</td><td>1600 &times; 2,5 &times; 125 / 5400 s &asymp; <strong>92,6 kW</strong></td></tr>
+    <tr><td>&Delta;T<sub>lm</sub> contra aceite a 180&nbsp;&deg;C</td><td>((180&minus;25) &minus; (180&minus;150)) / ln(155/30) &asymp; <strong>76,1 K</strong></td></tr>
+    <tr><td>Área con U = 400 W/m&sup2;&middot;K (media caña)</td><td>92.600 / (400 &times; 76,1) &asymp; <strong>3,0 m&sup2;</strong></td></tr>
+  </tbody>
+</table>
+<p>Para una olla de 2.000 L eso está justo en el borde de lo que da una media caña estándar. Si el lote fuera de 2.000 kg en lugar de 1.600, o el tiempo de 45 minutos en lugar de 90, el área necesaria superaría lo que tiene el cuerpo, y la respuesta honesta sería más serpentín, un recipiente mayor o un lote más largo.</p>
+
+<h2>3. El caso de enfriamiento es el que muerde</h2>
+<p>Enfriar una exotermia es más difícil que calentar porque la fuerza motriz se derrumba cuando la temperatura del proceso se acerca a la del refrigerante. Considere mantener un lote a 150&nbsp;&deg;C retirando una exotermia de 40 kW, con refrigerante que entra a 85&nbsp;&deg;C y sale a 95&nbsp;&deg;C:</p>
+<table>
+  <thead><tr><th>Supuesto</th><th>Área necesaria</th></tr></thead>
+  <tbody>
+    <tr><td>U = 400 W/m&sup2;&middot;K (&Delta;T<sub>lm</sub> &asymp; 59,9 K)</td><td>1,67 m&sup2;</td></tr>
+    <tr><td>U = 250 W/m&sup2;&middot;K (lote viscoso, misma &Delta;T<sub>lm</sub>)</td><td>2,67 m&sup2;</td></tr>
+  </tbody>
+</table>
+<div class="rule"><strong>La trampa:</strong> el mismo recipiente y el mismo exotermia necesitan un 60 % más de área en el momento en que el lote se vuelve viscoso. Un diseño cotizado con U = 400 y ejecutado con 250 es un diseño que perdió su enfriamiento en silencio.</div>
+
+<h2>4. De dónde sale realmente U</h2>
+<ul>
+  <li><strong>Camisa simple:</strong> típicamente 200&ndash;400 W/m&sup2;&middot;K con un líquido orgánico en el recipiente y una pared agitada.</li>
+  <li><strong>Media caña:</strong> 30&ndash;50 % más que una camisa simple; en la unidad de epoxi de 10.000 L la diferencia medida fue de aproximadamente 40 %.</li>
+  <li><strong>Serpentín interno:</strong> la mayor área por unidad de volumen, pero ocupa 10&ndash;20 % del volumen útil y complica la limpieza.</li>
+  <li><strong>Viscosidad, ensuciamiento y tipo de agitador</strong> empujan la U hacia abajo. El coeficiente interior es función del mezclador, no una constante.</li>
+</ul>
+<p>La comparación completa de las cuatro rutas térmicas está en la <a href="guia-seleccion-tipo-reactor.html">guía del tipo de reactor</a>.</p>
+
+<h2>5. Qué debe indicar una cotización</h2>
+<div class="checklist">
+  <h3>Antes de aceptar una cifra de área, pida</h3>
+  <ul>
+    <li>La U supuesta para su medio, y si es valor de camisa o de serpentín</li>
+    <li>La &Delta;T<sub>lm</sub> con su medio de calentamiento y su refrigerante reales, no una regla de tres</li>
+    <li>El servicio en kW para el calentamiento y, por separado, para el mantenimiento dla exotermia</li>
+    <li>El medio de camisa: vapor, aceite térmico, agua enfriada o salmuera, y su rango de temperatura</li>
+    <li>El área que el diseño entrega al <em>final</em> del lote, cuando la viscosidad es máxima</li>
+  </ul>
+</div>
+<p>Estos son exactamente los datos que pedimos en la <a href="guia-hoja-datos-reactor.html">guía de la hoja de datos</a>, y la razón por la que dimensionamos primero el serpentín en las <a href="../soluciones/hidrogenacion.html">líneas de hidrogenación</a> y de <a href="../soluciones/polimerizacion.html">polimerización</a> cuando el servicio pasa de unas decenas de kilovatios.</p>
+
+  <h2>Preguntas frecuentes</h2>
+<div class="faq-item"><h3>¿Qué U global es realista para la camisa de un reactor agitado?</h3><p>Para un líquido orgánico en un recipiente agitado, 200&ndash;400 W/m&sup2;&middot;K es el rango habitual para una camisa simple; una media caña es 30&ndash;50 % más. Los lotes viscosos están por debajo, y el coeficiente interior depende del impulsor, así que tome el rango como indicativo y deje que lo decida un cálculo con su servicio.</p></div>
+<div class="faq-item"><h3>¿Necesito un serpentín interno si el área de camisa está justa?</h3><p>Si el servicio de enfriamiento es marginal con la U de diseño, añada área de serpentín. El momento correcto es antes de rolar el cuerpo: el área de serpentín, la posición de boquillas y el circuito de camisa se fijan en el plano.</p></div>
+<div class="faq-item"><h3>¿Cómo compruebo los números de una cotización de proveedor?</h3><p>Divida el servicio en vatios entre (U &times; LMTD) y compárelo con el área cotizada. Si la cotización no le da U ni LMTD, esa es la primera pregunta que hay que hacer.</p></div>
+<div class="faq-item"><h3>¿El agitador cambia la transferencia que pagué?</h3><p>Sí: fija el coeficiente de película interior. Un impulsor pobre en un lote viscoso puede reducir la U efectiva un tercio, y por eso agitador y camisa son un solo problema de diseño y no dos.</p></div>
+
+  <div class="cta-box">
+    <p><strong>Envíe la masa del lote, el servicio térmico y los servicios disponibles. Calcularemos el área de camisa o serpentín contra su servicio, y le diremos si la especificación que tiene quedará corta.</strong></p>
+    <a href="../contacto.html">Solicitar cotización</a>
+  </div>
+  </article>
+
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <h2 class="section-title">Contenido relacionado</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="guia-seleccion-tipo-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Guía de selección del tipo de reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Las cuatro configuraciones de transferencia comparadas.</span></a>
+      <a href="../soluciones/polimerizacion.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Línea de polimerización y resinas</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Media caña, camisa con zonas, 40 % más de coeficiente que una camisa simple.</span></a>
+      <a href="../productos/intercambiador-de-calor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Intercambiador de calor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Intercambiadores de tubo y carcasa para circuitos de camisa y condensación.</span></a>
+      <a href="guia-hoja-datos-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Guía de la hoja de datos del reactor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Los campos que convierten una suposición en un diseño.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. se fundó en 2004. Durante más de 20 años hemos diseñado y fabricado reactores con acoplamiento magnético y equipos de proceso completos. Cada equipo se calcula para su medio, temperatura y presión, no es un producto de catálogo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de aleaciones especiales</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor basculante</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="../nosotros.html">Nosotros</a></li>
+          <li><a href="../certificaciones.html">Certificaciones</a></li>
+          <li><a href="../casos.html">Casos</a></li>
+          <li><a href="../sectores.html">Sectores</a></li>
+          <li><a href="../soluciones.html">Soluciones</a></li>
+          <li><a href="../mercados.html">Mercados</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../sostenibilidad.html">Sostenibilidad</a></li>
+          <li><a href="../articulos.html">Base de conocimiento</a></li>
+          <li><a href="../contacto.html">Solicitud de cotización</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <address>
+          <p>Zaobu Industrial Park, Gushan Town,<br>Weihai Economic &amp; Technological Development Zone,<br>Shandong Province, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>&#128201; Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2004&ndash;2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. Todos los derechos reservados. | <a href="../privacidad.html" style="color:var(--copper-light);text-decoration:none;">Política de privacidad</a> | <a href="../terminos.html" style="color:var(--copper-light);text-decoration:none;">Términos</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../../js/main.js"></script>
+</body>
+</html>

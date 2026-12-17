@@ -18,12 +18,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://zhengweireactor.com/articles</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://zhengweireactor.com/articles/batch-reactor-article</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -1013,81 +1007,423 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/solutions/solvent-recovery"/>
   </url>
   <url>
+    <loc>https://zhengweireactor.com/articles</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles"/>
+  </url>
+  <url>
     <loc>https://zhengweireactor.com/articles/reactor-type-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-tipo-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-tipa-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-tipo-reactor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-tipo-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-tipa-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-tipa-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-tipo-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-tipa-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-type-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/agitator-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-agitador"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-meshalki"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-agitador</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-agitador"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-meshalki"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-meshalki</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-agitador"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-meshalki"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/agitator-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-teploobmena-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-teploobmena-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-rascheta-teploobmena-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-transferencia-calor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-teploobmena-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-heat-transfer-sizing-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/reactor-seal-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-sellado-eje-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-uplotneniya-vala"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-sellado-eje-reactor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-sellado-eje-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-uplotneniya-vala"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-uplotneniya-vala</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-sellado-eje-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-uplotneniya-vala"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-seal-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-gidrirovaniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-hidrogenacion</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-gidrirovaniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-gidrirovaniya</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-hidrogenacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-gidrirovaniya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/hydrogenation-reactor-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/polymerization-reactor-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-polimerizatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-polimerizacion</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-polimerizatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-polimerizatsii</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-polimerizacion"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-polimerizatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/polymerization-reactor-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/api-reactor-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-api</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-api</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-api"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-reaktora-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/api-reactor-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/chloride-service-material-selection</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/seleccion-material-servicio-cloruros"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/vybor-materiala-dlya-hloridnyh-sred"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/seleccion-material-servicio-cloruros</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/seleccion-material-servicio-cloruros"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/vybor-materiala-dlya-hloridnyh-sred"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/vybor-materiala-dlya-hloridnyh-sred</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/seleccion-material-servicio-cloruros"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/vybor-materiala-dlya-hloridnyh-sred"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/chloride-service-material-selection"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-vysokotemperaturnogo-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-alta-temperatura</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-vysokotemperaturnogo-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-vysokotemperaturnogo-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-reactor-alta-temperatura"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-vysokotemperaturnogo-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/high-temperature-reactor-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/solvent-recovery-selection-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-sistemy-rekuperatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-seleccion-recuperacion-disolventes</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-sistemy-rekuperatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-vybora-sistemy-rekuperatsii</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-seleccion-recuperacion-disolventes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-vybora-sistemy-rekuperatsii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/solvent-recovery-selection-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/reactor-data-sheet-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-hoja-datos-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-oprosnomu-listu-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-hoja-datos-reactor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-hoja-datos-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-oprosnomu-listu-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-po-oprosnomu-listu-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-hoja-datos-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-oprosnomu-listu-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-data-sheet-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/reactor-volume-sizing-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-volumen-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-obyoma-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-dimensionado-volumen-reactor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-volumen-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-obyoma-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-rascheta-obyoma-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-dimensionado-volumen-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-rascheta-obyoma-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-volume-sizing-guide"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/articles/reactor-inspection-documentation-guide</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-inspeccion-documentacion-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-priyomki-i-dokumentatsii-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/articulos/guia-inspeccion-documentacion-reactor</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-inspeccion-documentacion-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-priyomki-i-dokumentatsii-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/stati/gid-priyomki-i-dokumentatsii-reaktora</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-inspeccion-documentacion-reactor"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-priyomki-i-dokumentatsii-reaktora"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/reactor-inspection-documentation-guide"/>
   </url>
 </urlset>
