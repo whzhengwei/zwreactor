@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Cómo los parámetros de proceso mueven el rendimiento del reactor</title>
+<meta name="description" content="El rendimiento es conversión por selectividad. Qué parámetros realmente aumentan el rendimiento al cambiarlos, cuáles sacrifican la selectividad y dónde te detienen los límites del recipiente.">
+<meta property="og:title" content="Cómo los parámetros de proceso mueven el rendimiento | WEIHAI ZHENGWEI">
+<meta property="og:description" content="El rendimiento es conversión por selectividad. Qué parámetros realmente aumentan el rendimiento al cambiarlos, cuáles sacrifican la selectividad y dónde te detienen los límites del recipiente.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/es/articulos/guia-parametros-proceso-rendimiento">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-industrial.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://zhengweireactor.com/es/articulos/guia-parametros-proceso-rendimiento">
+<link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/process-parameters-yield-guide">
+<link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-parametros-proceso-rendimiento">
+<link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-parametram-protsessa-i-vyhodu">
+<link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/process-parameters-yield-guide">
+<meta property="og:locale" content="es_ES">
+<link rel="stylesheet" href="../../css/articles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://zhengweireactor.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Artículos"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cómo los parámetros de proceso afectan el rendimiento",
+      "item": "https://zhengweireactor.com/es/articulos/guia-parametros-proceso-rendimiento"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Cómo los parámetros de proceso afectan el rendimiento",
+ "description": "El rendimiento es conversión por selectividad. Qué parámetros realmente aumentan el rendimiento al cambiarlos, cuáles sacrifican la selectividad y dónde te detienen los límites del recipiente.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/es/"
+ },
+ "datePublished": "2026-12-15",
+ "dateModified": "2026-12-15",
+ "inLanguage": "es",
+ "image": "https://zhengweireactor.com/images/prod-industrial.webp",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/es/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/es/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Aumentar la temperatura siempre incrementa el rendimiento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Aumenta la conversión, pero las reacciones secundarias suelen responder más fuertemente a la temperatura que la reacción principal. El rendimiento normalmente alcanza un máximo en una ventana de temperatura y cae por encima de ella."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Aumentar la presión mejora el rendimiento de la hidrogenación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo mientras la reacción esté limitada por la concentración de hidrógeno disuelto. Si el reactor está limitado por transferencia de masa — el gas no puede llegar al catalizador lo suficientemente rápido — más presión añade costo con poca ganancia. Aumenta primero el área interfacial (agitación, dispersor, impulsor)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es la prueba más rápida para detectar limitación por transferencia de masa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Añade más catalizador. Si la velocidad no cambia, la reacción está limitada por transferencia de gas o calor, no por cinética. Luego verifica si aumentar la velocidad de agitación cambia la velocidad de reacción."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué cayó el rendimiento cuando el mismo proceso pasó a un reactor más grande?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El área de transferencia de calor por metro cúbico disminuye a medida que crecen los recipientes, el tiempo de mezcla aumenta y el área interfacial gas–líquido por volumen cambia. La química es la misma; el transporte no. Para eso existe la ingeniería de escalamiento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede una mejora del reactor recuperar el rendimiento de laboratorio a escala de producción?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A veces — más superficie de enfriamiento (capas de serpentín), un mejor impulsor o dispersor, un control de temperatura más estricto y deflectores correctos abordan cada uno un mecanismo específico. Envíanos los perfiles de lote y te diremos contra cuál está perdiendo rendimiento el tuyo."
+      }
+    }
+  ]
+}
+</script>
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Inicio</a>
+      <div class="nav-dropdown">
+        <a href="../nosotros.html" class="nav-link">Nosotros</a>
+        <a href="../certificaciones.html" class="nav-link">Certificaciones</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link">Productos</a>
+        <ul class="dropdown-menu">
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de metal no ferroso</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor a escala piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor de elevación y volteo</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <a href="../sectores.html" class="nav-link">Industrias</a>
+      <a href="../soluciones.html" class="nav-link">Soluciones</a>
+      <a href="../mercados.html" class="nav-link">Mercados</a>
+      <a href="../servicios.html" class="nav-link">Servicios</a>
+      <a href="../casos.html" class="nav-link">Casos</a>
+      <a href="../sostenibilidad.html" class="nav-link">Sostenibilidad</a>
+      <a href="../contacto.html" class="nav-link">Contacto</a>
+      <a href="../contacto.html" class="nav-link nav-cta">Solicitar cotización</a>
+    <div class="lang-switch" role="group" aria-label="Language selector"><a href="/articles/process-parameters-yield-guide" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/articulos/guia-parametros-proceso-rendimiento" hreflang="es" lang="es" class="lang-link" aria-current="true">ES</a><a href="/ru/stati/gid-po-parametram-protsessa-i-vyhodu" hreflang="ru" lang="ru" class="lang-link">RU</a></div>
+</nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<div class="container">
+  <header>
+    <h1>Cómo los parámetros de proceso afectan el rendimiento: temperatura, presión, agitación, tiempo de residencia</h1>
+  <div class="subtitle">Ingeniería de procesos · 9 min de lectura</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD · Especialistas en reactores químicos · Publicado el 15 dic 2026</div>
+  </header>
+
+  <article>
+<p>Toda pregunta sobre rendimiento termina siendo la misma pregunta: ¿qué perilla giro? La química es tuya y no pretendemos conocerla — pero hemos construido reactores para suficientes procesos como para saber qué parámetros el recipiente realmente puede mantener estables, y dónde el equipo limita silenciosamente lo que crees que es un resultado de la química.</p>
+<p>Este es un mapa práctico de los cuatro parámetros que todos preguntan — temperatura, presión, agitación, tiempo de residencia — más el que nadie pone en una diapositiva: qué tan rápido puedes sacar el calor.</p>
+
+  <h2>1. El rendimiento tiene dos mitades: conversión y selectividad</h2>
+  <p>El rendimiento es la conversión multiplicada por la selectividad. Ambos importan, y no se mueven en la misma dirección.</p>
+  <ul>
+    <li><strong>Conversión</strong> es cuánto material de partida reaccionó. Responde a la temperatura, el tiempo, la concentración y la presión.</li>
+    <li><strong>Selectividad</strong> es cuánto del material reaccionado se convirtió en el producto que usted quiere. Disminuye cuando las reacciones secundarias —con una energía de activación distinta o con una menor concentración de un reactivo— ganan más capacidad de ocurrir.</li>
+  </ul>
+  <p>La mayoría de las historias de “subimos la temperatura y bajó el rendimiento” son pérdidas de selectividad que superan las ganancias de conversión. El óptimo es una ventana, no un ajuste.</p>
+
+  <h2>2. Temperatura: una ventana, no un número</h2>
+  <p>Como regla general, la velocidad de reacción se duplica aproximadamente por cada aumento de 10 °C. Pero las reacciones secundarias y la degradación suelen tener una dependencia de la temperatura más pronunciada que la reacción principal. Así, la conversión sigue subiendo mientras la selectividad cae más rápido — y la suma de ambas se invierte.</p>
+  <p>Dos efectos del equipo deciden si la temperatura que usted fija es la temperatura que ve el fluido:</p>
+  <ul>
+    <li><strong>Retardo y sobreimpulso.</strong> El calor tiene que atravesar la pared antes de llegar al fluido. Si la camisa está mucho más caliente que el punto de consigna, la película en la pared sobrecalienta el producto antes de que el sensor del seno del fluido lo detecte. De ahí provienen el color, el alquitrán y las impurezas de isómeros.</li>
+    <li><strong>La capacidad de enfriamiento fija el techo.</strong> Un lote exotérmico con una etapa de adición no está limitado por la temperatura que usted desea, sino por cuánto calor puede retirar la camisa o el serpentín a la velocidad máxima de adición. Si se excede, la temperatura se descontrola o hay que reducir la velocidad de dosificación — en cualquiera de los dos casos, el rendimiento se resiente.</li>
+  </ul>
+  <div class="rule"><strong>Regla:</strong> el punto de consigna es lo fácil. Pregunte cuál es la temperatura de la pared, cuál es la velocidad máxima de retiro del exotermo y qué tan rápido responde el lazo. Esos tres factores deciden si su ventana óptima es alcanzable a escala de producción.</div>
+
+  <h2>3. Presión: qué aporta y cuándo no aporta nada</h2>
+  <p>En las reacciones gas–líquido, la concentración disuelta del gas en saturación es proporcional a su presión parcial (ley de Henry). Por lo tanto, duplicar la presión de hidrógeno duplica el hidrógeno disuelto disponible en la interfase — si la reacción está limitada por la concentración de gas disuelto.</p>
+  <p>Pero dos advertencias valen más que la fórmula:</p>
+  <ul>
+    <li><strong>La presión total no es la presión parcial.</strong> El gas inerte de una alimentación, un problema de purga del espacio superior o una fuga diluyen el gas activo. Una lectura de 10 MPa en el manómetro puede ser 6 MPa de hidrógeno. Purge y analice, no suponga.</li>
+    <li><strong>Si la reacción está limitada por transferencia de masa, más presión aporta muy poco.</strong> El gas puede disolverse más rápido de lo que puede llegar al catalizador; más presión aumenta la fuerza impulsora, pero el área de transferencia interfacial es el cuello de botella. Cómo saberlo: vea <a href="#mt-check">sección 7</a>.</li>
+  </ul>
+  <p>La presión también es el parámetro más costoso de aumentar: el espesor de pared, las bridas y toda la línea de gas aguas arriba escalan con ella. Auméntela solo cuando el diagnóstico indique que la reacción está limitada por la presión.</p>
+
+  <h2>4. Agitación: tres tareas, un motor</h2>
+  <p>Un agitador hace tres cosas a la vez, y cada una de ellas afecta el rendimiento:</p>
+  <ul>
+    <li><strong>Mezcla.</strong> El tiempo para uniformizar el recipiente escala con el tamaño del recipiente. Un tanque grande sin deflectores puede tardar minutos en mezclar lo que el reactor debería mantener estable en segundos.</li>
+    <li><strong>Dispersión de gas (sistemas gas–líquido).</strong> El tamaño de burbuja y la retención de gas fijan el área de transferencia de masa. Un anillo de dispersión por sí solo no es dispersión — el impulsor tiene que romper el gas en burbujas pequeñas sin inundarse.</li>
+    <li><strong>Transferencia de calor.</strong> El coeficiente de película en la pared de la camisa o del serpentín depende de la agitación. Una mezcla más rápida también evita puntos calientes locales en la pared.</li>
+  </ul>
+  <p>Y se puede exagerar: demasiada velocidad puede emulsionar un sistema bifásico (separación más difícil aguas abajo), romper cristales de catalizador o generar un vórtice si los deflectores y el nivel de llenado no son los adecuados. La velocidad de punta no es cizallamiento en todas partes — con alta viscosidad, la holgura entre el impulsor y el fondo es el número que importa.</p>
+
+  <h2>5. Tiempo de residencia y velocidad de alimentación</h2>
+  <p>En un lote, el reloj es suyo — pero el tiempo no es gratis para la selectividad: los subproductos se acumulan cuanto más tiempo permanece caliente, y una cola larga al final de un lote a menudo compra el último 2% de conversión a costa de varios puntos de pureza.</p>
+  <p>En un semilote, la <em>velocidad de dosificación</em> es el control subutilizado. Alimentar un reactivo de forma dosificada mantiene su concentración baja durante toda la adición, lo que suprime las reacciones secundarias de segundo orden que necesitan dos moléculas de él. Si la liberación de calor lo permite, más lento y constante suele superar a una carga rápida.</p>
+
+  <h2>6. La variable oculta: sacar el calor</h2>
+  <p>Las reacciones exotérmicas están limitadas en rendimiento por la eliminación de calor mucho antes de alcanzar la presión o la temperatura nominal del reactor. Una camisa sola elimina calor a través de un área relativamente pequeña con un coeficiente global modesto; un serpentín interno multiplica el área y el coeficiente. En nuestros recipientes de hidrogenación usamos 2–6 capas de serpentín precisamente porque el tiempo de lote y el perfil de impurezas están determinados por la rapidez con que se puede retirar el exotermo.</p>
+  <p>Aquí es donde la escala más perjudica: el área de transferencia de calor por metro cúbico disminuye a medida que crece el recipiente, por lo que un recipiente de 10,000 L tiene una fracción de la capacidad de enfriamiento por litro de un piloto de 100 L. La química de la reacción no cambió; la ruta del calor sí.</p>
+
+  <h2 id="mt-check">7. Cuando cae el rendimiento, revise estos cinco en orden</h2>
+  <ol>
+    <li><strong>¿Está limitado por transferencia de masa?</strong> Si agregar más catalizador no cambia nada, o la velocidad responde a la velocidad de agitación en lugar de a la temperatura, el gas no está llegando al catalizador con suficiente rapidez. La presión y la temperatura no lo solucionarán.</li>
+    <li><strong>¿Se mantiene realmente el punto de ajuste?</strong> Un sobrepaso de 3 °C al inicio de una adición es un evento de selectividad. Grafique la tendencia del sensor frente a la temperatura de la camisa; busque el retardo.</li>
+    <li><strong>¿Está alimentando más rápido de lo que el enfriamiento puede absorber?</strong> La traza de temperatura lo mostrará como una rampa durante la adición, no como una meseta.</li>
+    <li><strong>¿Hay una zona muerta o sólidos sedimentados?</strong> Un recipiente sin deflectores, o con un impulsor demasiado alto respecto al fondo, puede dejar un residuo estancado que nunca reacciona antes de la descarga.</li>
+    <li><strong>¿Está perdiendo producto en los bordes?</strong> El muestreo, la carga, la filtración y las pérdidas de residuo también son pérdidas de rendimiento, y a menudo se registran en el expediente del lote como “pérdida de proceso”.</li>
+  </ol>
+
+  <h2>8. Qué preguntamos antes de cotizar una mejora motivada por el rendimiento</h2>
+  <p>Cuando un cliente nos dice “necesitamos mejor rendimiento”, las preguntas útiles son concretas, y se refieren al recipiente tanto como a la química:</p>
+  <ul>
+    <li>Rendimiento actual, perfil de impurezas y tiempo de lote — y cuál fue el rendimiento en el laboratorio.</li>
+    <li>Perfiles de temperatura, presión y agitación a lo largo del lote.</li>
+    <li>Exotermo máximo y en qué punto del lote ocurre.</li>
+    <li>Potencia actual del agitador por m³ y tipo de impulsor, número de deflectores, nivel de llenado.</li>
+    <li>Si el recipiente actual puede soportar la presión o la superficie de enfriamiento que requiere el nuevo punto de ajuste.</li>
+  </ul>
+  <p>Esas cinco respuestas suelen indicar si la brecha de rendimiento es una cuestión de química, de control o de transferencia de calor — y solo la última es nuestra para resolver. Ese es el orden correcto: preferimos decirle que el rendimiento no es un problema del recipiente antes que venderle un recipiente que no cambia nada.</p>
+
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq-item"><h3>¿Aumentar la temperatura siempre incrementa el rendimiento?</h3><p>No. Aumenta la conversión, pero las reacciones secundarias suelen responder más fuertemente a la temperatura que la reacción principal. El rendimiento normalmente alcanza un máximo en una ventana de temperatura y cae por encima de ella.</p></div>
+  <div class="faq-item"><h3>¿Aumentar la presión mejora el rendimiento de la hidrogenación?</h3><p>Solo mientras la reacción esté limitada por la concentración de hidrógeno disuelto. Si el reactor está limitado por transferencia de masa — el gas no puede llegar al catalizador lo suficientemente rápido — más presión añade costo con poca ganancia. Aumenta primero el área interfacial (agitación, dispersor, impulsor).</p></div>
+  <div class="faq-item"><h3>¿Cuál es la prueba más rápida para detectar limitación por transferencia de masa?</h3><p>Añade más catalizador. Si la velocidad no cambia, la reacción está limitada por transferencia de gas o calor, no por cinética. Luego verifica si aumentar la velocidad de agitación cambia la velocidad de reacción.</p></div>
+  <div class="faq-item"><h3>¿Por qué cayó el rendimiento cuando el mismo proceso pasó a un reactor más grande?</h3><p>El área de transferencia de calor por metro cúbico disminuye a medida que crecen los recipientes, el tiempo de mezcla aumenta y el área interfacial gas–líquido por volumen cambia. La química es la misma; el transporte no. Para eso existe la ingeniería de escalamiento.</p></div>
+  <div class="faq-item"><h3>¿Puede una mejora del reactor recuperar el rendimiento de laboratorio a escala de producción?</h3><p>A veces — más superficie de enfriamiento (capas de serpentín), un mejor impulsor o dispersor, un control de temperatura más estricto y deflectores correctos abordan cada uno un mecanismo específico. Envíanos los perfiles de lote y te diremos contra cuál está perdiendo rendimiento el tuyo.</p></div>
+  </article>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <h2 class="section-title">Contenido relacionado</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="guia-rendimiento-hidrogenacion-transferencia-masa.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Rendimiento en hidrogenación: transferencia de masa</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Por qué la presión suele ser la palanca equivocada.</span></a>
+      <a href="guia-escalado-proceso-reactor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Guía de escalamiento</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Por qué el rendimiento cambia del laboratorio a la producción.</span></a>
+      <a href="guia-dimensionado-transferencia-calor.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Dimensionamiento de transferencia de calor</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Cuánta área de enfriamiento requiere su carga térmica.</span></a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. fue fundada en 2004. Durante más de 20 años hemos diseñado y fabricado reactores de acoplamiento magnético y equipos completos de proceso químico. Cada reactor se calcula para su medio, temperatura y presión, no es un artículo de catálogo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de metal no ferroso</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor a escala piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor de elevación y volteo</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="../nosotros.html">Sobre nosotros</a></li>
+          <li><a href="../certificaciones.html">Certificaciones</a></li>
+          <li><a href="../casos.html">Casos de proyecto</a></li>
+          <li><a href="../sectores.html">Industrias</a></li>
+          <li><a href="../soluciones.html">Soluciones</a></li>
+          <li><a href="../mercados.html">Mercados</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../sostenibilidad.html">Sostenibilidad</a></li>
+          <li><a href="../articulos.html">Base de conocimiento</a></li>
+          <li><a href="../contacto.html">Solicitar cotización</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <address>
+          <p>Parque Industrial Zaobu, Pueblo de Gushan,<br>Zona de Desarrollo Económico y Tecnológico de Weihai,<br>Provincia de Shandong, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>📉 Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2004–2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. Todos los derechos reservados. | <a href="../privacidad.html" style="color:var(--copper-light);text-decoration:none;">Política de privacidad</a> | <a href="../terminos.html" style="color:var(--copper-light);text-decoration:none;">Términos y condiciones</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../../js/main.js"></script>
+</body>
+</html>

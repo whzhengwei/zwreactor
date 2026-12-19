@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Rendimiento de hidrogenación: transferencia de masa, no presión</title>
+<meta name="description" content="Presión parcial de hidrógeno, kLa, agitación y carga de catalizador: cómo cada uno mueve el rendimiento de la hidrogenación y cómo saber qué límite está alcanzando tu reactor.">
+<meta property="og:title" content="Rendimiento de hidrogenación: transferencia de masa | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Presión parcial de hidrógeno, kLa, agitación y carga de catalizador: cómo cada uno mueve el rendimiento de la hidrogenación y cómo saber qué límite está alcanzando tu reactor.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-hydrogenation.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://zhengweireactor.com/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa">
+<link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/hydrogenation-mass-transfer-yield">
+<link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa">
+<link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos">
+<link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/hydrogenation-mass-transfer-yield">
+<meta property="og:locale" content="es_ES">
+<link rel="stylesheet" href="../../css/articles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://zhengweireactor.com/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Artículos"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rendimiento en hidrogenación: transferencia de masa",
+      "item": "https://zhengweireactor.com/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Rendimiento en hidrogenación: por qué la transferencia de masa, no la presión, suele marcar el límite",
+ "description": "Presión parcial de hidrógeno, kLa, agitación y carga de catalizador: cómo cada uno mueve el rendimiento de la hidrogenación y cómo saber qué límite está alcanzando tu reactor.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/es/"
+ },
+ "datePublished": "2026-12-15",
+ "dateModified": "2026-12-15",
+ "inLanguage": "es",
+ "image": "https://zhengweireactor.com/images/prod-hydrogenation.webp",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/es/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/es/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Debo aumentar la presión de hidrógeno para mejorar el rendimiento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Solo si la velocidad responde a la presión. Realice una prueba rápida por escalones: aumente la presión un 20 % y observe si la velocidad cambia. Si no cambia, la reacción está limitada por transferencia de masa y la inversión debe destinarse a dispersión y enfriamiento, no a paredes más gruesas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es un kLa normal para un reactor de hidrogenación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Los tanques agitados suelen operar entre 0.01 y 0.5 s⁻¹. El valor aumenta con la potencia por volumen, la calidad de dispersión del gas y la retención de gas. Lo que importa es el valor en sus condiciones de operación, no el máximo nominal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El acoplamiento magnético es estándar para hidrogenación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En nuestra línea de hidrogenación, sí. El hidrógeno es pequeño, inflamable y difícil de detectar, y la penetración del eje es la única vía de fuga que puede eliminarse por completo. Un sello mecánico es posible, pero rara vez es la opción adecuada aquí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué baja el rendimiento cuando el lote se escala de 100 L a 10,000 L?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El área de enfriamiento por metro cúbico disminuye, el tiempo de mezcla aumenta y la dispersión del gas cambia. La química de la reacción no cambia; el transporte sí. Capas de serpentín, potencia del impulsor y clasificación de presión son las tres palancas que lo recuperan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué presión máxima pueden fabricar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nuestros recipientes de hidrogenación están clasificados hasta 10 MPa en todos los volúmenes. Por encima de eso hemos fabricado antes, pero rara vez. Si tu proceso necesita más, la conversación debería ser sobre la reacción, no sobre el recipiente."
+      }
+    }
+  ]
+}
+</script>
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Inicio</a>
+      <div class="nav-dropdown">
+        <a href="../nosotros.html" class="nav-link">Nosotros</a>
+        <a href="../certificaciones.html" class="nav-link">Certificaciones</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link">Productos</a>
+        <ul class="dropdown-menu">
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de metal no ferroso</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor a escala piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor de elevación y volteo</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <a href="../sectores.html" class="nav-link">Industrias</a>
+      <a href="../soluciones.html" class="nav-link">Soluciones</a>
+      <a href="../mercados.html" class="nav-link">Mercados</a>
+      <a href="../servicios.html" class="nav-link">Servicios</a>
+      <a href="../casos.html" class="nav-link">Casos</a>
+      <a href="../sostenibilidad.html" class="nav-link">Sostenibilidad</a>
+      <a href="../contacto.html" class="nav-link">Contacto</a>
+      <a href="../contacto.html" class="nav-link nav-cta">Solicitar cotización</a>
+    <div class="lang-switch" role="group" aria-label="Language selector"><a href="/articles/hydrogenation-mass-transfer-yield" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa" hreflang="es" lang="es" class="lang-link" aria-current="true">ES</a><a href="/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos" hreflang="ru" lang="ru" class="lang-link">RU</a></div>
+</nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<div class="container">
+  <header>
+    <h1>Rendimiento en hidrogenación: por qué la transferencia de masa, no la presión, suele marcar el límite</h1>
+  <div class="subtitle">Hidrogenación · 9 min de lectura</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD · Especialistas en reactores químicos · Publicado el 15 dic 2026</div>
+  </header>
+
+  <article>
+<p>“¿Podemos ir a 10 MPa y obtener más rendimiento?” es la pregunta que más escuchamos de los clientes de hidrogenación, y suele ser el primer movimiento equivocado. La presión es el parámetro más costoso de aumentar: define el espesor de pared, la clasificación de bridas y todo el tren de gas. Antes de pagar por ello, vale la pena saber si la presión es siquiera el factor limitante.</p>
+<p>En una hidrogenación trifásica —catalizador sólido, medio líquido, gas disuelto— la velocidad la determina el paso más lento: la cinética química en la superficie del catalizador o el recorrido del hidrógeno desde la fase gaseosa hasta esa superficie.</p>
+
+  <h2>1. Qué determina la velocidad de hidrogenación</h2>
+  <p>Cuatro factores, y estos interactúan:</p>
+  <ul>
+    <li><strong>Presión parcial de hidrógeno.</strong> Fija la concentración de saturación de hidrógeno disuelto en la interfase gas–líquido (ley de Henry).</li>
+    <li><strong>Transferencia de masa gas–líquido.</strong> El producto del coeficiente de transferencia de masa y el área interfacial por unidad de volumen —escrito k<sub>L</sub>a— determina la rapidez con que se repone el hidrógeno disuelto.</li>
+    <li><strong>Actividad y carga del catalizador.</strong> Cuántos sitios activos hay disponibles para convertir lo que está disuelto.</li>
+    <li><strong>Temperatura.</strong> Mueve la cinética intrínseca y, en menor medida, la solubilidad y la difusividad.</li>
+  </ul>
+  <p>Cuando el gas puede disolverse más rápido de lo que el catalizador lo consume, la reacción está <strong>limitada por la cinética</strong> — la temperatura y la carga de catalizador son sus palancas. Cuando el catalizador podría consumir más de lo que el gas puede entregar, la reacción está <strong>limitada por la transferencia de masa</strong> — la presión y la agitación son sus palancas, y la temperatura solo ayuda un poco.</p>
+
+  <h2>2. El número que realmente gobierna un reactor gas–líquido</h2>
+  <p>k<sub>L</sub>a se cita normalmente en s<sup>&minus;1</sup>. En un tanque agitado abarca aproximadamente 0.01–0.5 s<sup>&minus;1</sup> según la potencia de entrada, el tipo de impulsor, el caudal de gas y el diseño del dispersor. En hidrogenación, la brecha entre una unidad piloto mal dispersada y un recipiente de producción bien diseñado suele ser de un factor de dos o tres — y eso equivale a un factor de dos o tres en el caudal de suministro de hidrógeno.</p>
+  <p>Aumentar k<sub>L</sub>a significa más área interfacial (burbujas más pequeñas, mayor retención de gas) o una mejor renovación de esa área (más potencia de mezcla). En la práctica, eso es el impulsor, el dispersor, los deflectores y el nivel de llenado trabajando en conjunto.</p>
+
+  <h2>3. Presión: qué aporta y qué cuesta</h2>
+  <p>El hidrógeno disuelto en la interfaz es proporcional a la <em>presión parcial</em> de hidrógeno. Duplicarla duplica la fuerza impulsora — pero solo importa si el reactor está del lado de transferencia de masa de la frontera.</p>
+  <ul>
+    <li><strong>La presión total no es la presión de hidrógeno.</strong> El gas inerte en la alimentación, una purga deficiente o un espacio superior con fugas diluyen el hidrógeno. Una lectura de 5 MPa manométricos con 40% de inerte son 3 MPa de hidrógeno. Purge y mida — no lo suponga.</li>
+    <li><strong>El costo sube más rápido que la presión.</strong> El espesor de pared, la clasificación de bridas y boquillas, el tren de suministro de hidrógeno y los dispositivos de alivio aumentan con la presión de diseño. Pasar de 4 a 10 MPa no es un costo 2.5× en materiales — son márgenes de fluencia y fatiga, paredes más gruesas, preparación de soldadura más pesada y más NDT.</li>
+    <li><strong>Más allá de la transferencia de masa, la presión deja de rendir.</strong> Si aumentar la velocidad de agitación cambia la velocidad de reacción y aumentar la presión apenas lo hace, está limitado por la transferencia de masa y el dinero rinde más invertido en dispersión.</li>
+  </ul>
+  <div class="rule"><strong>Nuestro límite de diseño:</strong> nuestros recipientes de hidrogenación están diseñados según ASME VIII Div.1 y clasificados hasta 10 MPa en todos los volúmenes. Por encima de eso hemos fabricado antes, pero rara vez. En la práctica, la mayoría de las hidrogenaciones de producción nunca necesitan acercarse a ese límite.</div>
+
+  <h2>4. Agitación y dispersor: cómo aumentar la transferencia de masa</h2>
+  <p>La dispersión de hidrógeno no es solo “agitar más rápido”. Las piezas encajan entre sí:</p>
+  <ul>
+    <li><strong>Tipo de impulsor.</strong> Los servicios gas–líquido requieren un impulsor que disperse el gas desde la superficie del dispersor: una turbina de palas planas o un impulsor dedicado a la dispersión de gas. Una hélice o un impulsor de palas inclinadas mueve bien el líquido pero dispersa mal el gas.</li>
+    <li><strong>Potencia por volumen.</strong> La transferencia de masa aumenta con la potencia por metro cúbico. Nuestras unidades de hidrogenación operan a 20–400 rpm; lo que importa es la potencia consumida a la velocidad de operación, no la velocidad máxima.</li>
+    <li><strong>Caudal de gas e inundación.</strong> Si se introduce gas más rápido de lo que el impulsor puede romperlo, el impulsor se inunda: el gas asciende por las palas sin dispersarse, k<sub>L</sub>a cae bruscamente. El anillo dispersor, el impulsor y el caudal de gas deben estar equilibrados.</li>
+    <li><strong>Deflectores.</strong> Sin deflectores, el líquido simplemente gira con el impulsor; el vórtice arrastra el gas hacia el centro en lugar de mezclarlo. Cuatro deflectores a 90 grados es la solución habitual.</li>
+    <li><strong>Nivel de llenado.</strong> Demasiado lleno y el espacio de cabeza desaparece: no hay espacio para el gas y se produce espuma hacia el condensador. Demasiado poco y el impulsor no logra la misma retención de gas.</li>
+  </ul>
+
+  <h2>5. La carga de catalizador es una cuestión de rendimiento en dos direcciones</h2>
+  <p>Más catalizador aumenta el número de sitios activos, y es lo más económico de probar. Pero en producción también implica más filtración, más manejo de catalizador agotado y una etapa de filtración más larga. Una carga de catalizador sobredimensionada también puede significar una liberación de calor más rápida de lo que el enfriamiento puede seguir. La carga correcta es un equilibrio entre tiempo de lote, pérdida por filtración y control térmico, no un número de laboratorio.</p>
+  <p>El envenenamiento del catalizador es otro asesino silencioso del rendimiento: el azufre, los haluros o los metales traza en la alimentación desactivan el catalizador a mitad del lote y la velocidad decae, no cae de golpe. Si los tiempos de lote van aumentando entre cargas de catalizador, revise la especificación de la alimentación.</p>
+
+  <h2>6. Eliminación de calor: el otro techo</h2>
+  <p>La hidrogenación es exotérmica. A escala piloto la relación superficie-volumen es generosa y la camisa da abasto. A 10,000 L rara vez lo hace: el calor generado por litro no cambia, pero el área de enfriamiento por metro cúbico ha caído diez veces o más. Por eso los recipientes de hidrogenación de producción llevan serpentines internos (nuestras unidades usan 2–6 capas) y por eso la velocidad de generación puede estar limitada por el enfriamiento, no por la cinética ni por la transferencia de masa.</p>
+  <p>Los límites de temperatura del recipiente siguen la misma lógica: nuestros recipientes de hidrogenación están clasificados por debajo de 350 °C hasta 30 L, y por debajo de 300 °C por encima de ese volumen. El acoplamiento magnético es estándar para el sello, y cada accionamiento es un motor a prueba de explosión CT4.</p>
+
+  <h2>7. Cómo saber en qué límite está</h2>
+  <table>
+    <thead><tr><th>Lo que se observa</th><th>Lo que suele significar</th><th>Qué cambiar</th></tr></thead>
+    <tbody>
+      <tr><td>La velocidad no cambia al aumentar la carga de catalizador</td><td>Limitado por transferencia de masa</td><td>Impulsor / velocidad / dispersor / caudal de gas</td></tr>
+      <tr><td>La velocidad aumenta con la velocidad de agitación pero no con la presión</td><td>Limitado por transferencia de masa (dispersión de gas)</td><td>Potencia por volumen, diseño del dispersor</td></tr>
+      <tr><td>La velocidad aumenta casi proporcionalmente con la presión</td><td>Limitado por concentración de hidrógeno</td><td>Presión (verificar inertes primero)</td></tr>
+      <tr><td>La velocidad aumenta con la temperatura, la selectividad disminuye</td><td>Cinética, limitada por la selectividad</td><td>Ventana de temperatura, estrategia de dosificación / alimentación</td></tr>
+      <tr><td>No se puede mantener la temperatura durante la adición</td><td>Enfriamiento limitado</td><td>Área del serpentín, velocidad de dosificación, temperatura del lote</td></tr>
+      <tr><td>Tiempo de lote que aumenta entre cargas de catalizador</td><td>Envenenamiento del catalizador</td><td>Especificación de la alimentación, cambio de catalizador</td></tr>
+    </tbody>
+  </table>
+
+  <h2>8. Lo que nuestros reactores de hidrogenación están especificados para soportar</h2>
+  <table>
+    <thead><tr><th>Parámetro</th><th>Especificación</th></tr></thead>
+    <tbody>
+      <tr><td>Presión de diseño</td><td>Hasta 10 MPa en todos los volúmenes</td></tr>
+      <tr><td>Temperatura de diseño</td><td>Hasta 30 L: por debajo de 350 °C · más de 30 L: por debajo de 300 °C</td></tr>
+      <tr><td>Velocidad del agitador</td><td>20–400 rpm, accionamiento dimensionado según el servicio</td></tr>
+      <tr><td>Capas de serpentín interno</td><td>2–6, dimensionadas para la exotermia</td></tr>
+      <tr><td>Materiales</td><td>316L, dúplex 2205, Hastelloy C-276</td></tr>
+      <tr><td>Sello del eje</td><td>Acoplamiento magnético, estándar</td></tr>
+      <tr><td>Motor</td><td>A prueba de explosión CT4</td></tr>
+      <tr><td>Norma de diseño</td><td>ASME VIII Div.1, GB150</td></tr>
+    </tbody>
+  </table>
+  <p>Si la brecha de rendimiento está del lado de la transferencia de masa o de la eliminación de calor, la solución está en el recipiente: el impulsor, el rociador, el área del serpentín, la clasificación de presión. Si está del lado de la química, la solución está en su laboratorio, y preferimos decírselo antes que venderle un reactor.</p>
+
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq-item"><h3>¿Debo aumentar la presión de hidrógeno para mejorar el rendimiento?</h3><p>Solo si la velocidad responde a la presión. Realice una prueba rápida por escalones: aumente la presión un 20 % y observe si la velocidad cambia. Si no cambia, la reacción está limitada por transferencia de masa y la inversión debe destinarse a dispersión y enfriamiento, no a paredes más gruesas.</p></div>
+  <div class="faq-item"><h3>¿Cuál es un kLa normal para un reactor de hidrogenación?</h3><p>Los tanques agitados suelen operar a 0.01–0.5 s<sup>&ndash;1</sup>. El valor aumenta con la potencia por volumen, la calidad de dispersión del gas y la retención de gas. Lo que importa es el valor en sus condiciones de operación, no el máximo anunciado.</p></div>
+  <div class="faq-item"><h3>¿El acoplamiento magnético es estándar para hidrogenación?</h3><p>En nuestra línea de hidrogenación, sí. El hidrógeno es pequeño, inflamable y difícil de detectar, y la penetración del eje es la única vía de fuga que puede eliminarse por completo. Un sello mecánico es posible, pero rara vez es la opción adecuada aquí.</p></div>
+  <div class="faq-item"><h3>¿Por qué baja el rendimiento cuando el lote se escala de 100 L a 10,000 L?</h3><p>El área de enfriamiento por metro cúbico disminuye, el tiempo de mezcla aumenta y la dispersión del gas cambia. La química de la reacción no cambia; el transporte sí. Capas de serpentín, potencia del impulsor y clasificación de presión son las tres palancas que lo recuperan.</p></div>
+  <div class="faq-item"><h3>¿Qué presión máxima pueden fabricar?</h3><p>Nuestros recipientes de hidrogenación están clasificados hasta 10 MPa en todos los volúmenes. Por encima de eso hemos fabricado antes, pero rara vez. Si tu proceso necesita más, la conversación debería ser sobre la reacción, no sobre el recipiente.</p></div>
+  </article>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <h2 class="section-title">Contenido relacionado</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="guia-parametros-proceso-rendimiento.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Cómo los parámetros de proceso afectan el rendimiento</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Temperatura, presión, agitación, tiempo de residencia.</span></a>
+      <a href="seguridad-reactor-hidrogenacion.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Seguridad en reactores de hidrogenación</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Materiales, sellos y presión de diseño.</span></a>
+      <a href="../productos/reactor-de-hidrogenacion.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Reactor de hidrogenación</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Especificaciones: 10 MPa, 20–400 rpm, 2–6 capas de serpentín.</span></a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. fue fundada en 2004. Durante más de 20 años hemos diseñado y fabricado reactores de acoplamiento magnético y equipos completos de proceso químico. Cada reactor se calcula para su medio, temperatura y presión, no es un artículo de catálogo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Productos</h4>
+        <ul>
+          <li><a href="../productos/reactor-industrial.html">Reactor industrial</a></li>
+          <li><a href="../productos/reactor-de-hidrogenacion.html">Reactor de hidrogenación</a></li>
+          <li><a href="../productos/reactor-de-aleaciones-especiales.html">Reactor de metal no ferroso</a></li>
+          <li><a href="../productos/reactor-piloto.html">Reactor a escala piloto</a></li>
+          <li><a href="../productos/reactor-de-laboratorio.html">Reactor de laboratorio</a></li>
+          <li><a href="../productos/reactor-basculante.html">Reactor de elevación y volteo</a></li>
+          <li><a href="../productos/sistema-de-reactor.html">Sistema de reactor completo</a></li>
+          <li><a href="../productos/intercambiador-de-calor.html">Intercambiador de calor</a></li>
+          <li><a href="../productos/tanque-de-almacenamiento.html">Tanque de almacenamiento</a></li>
+          <li><a href="../productos/recipiente-a-presion.html">Recipiente a presión</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="../nosotros.html">Sobre nosotros</a></li>
+          <li><a href="../certificaciones.html">Certificaciones</a></li>
+          <li><a href="../casos.html">Casos de proyecto</a></li>
+          <li><a href="../sectores.html">Industrias</a></li>
+          <li><a href="../soluciones.html">Soluciones</a></li>
+          <li><a href="../mercados.html">Mercados</a></li>
+          <li><a href="../servicios.html">Servicios</a></li>
+          <li><a href="../sostenibilidad.html">Sostenibilidad</a></li>
+          <li><a href="../articulos.html">Base de conocimiento</a></li>
+          <li><a href="../contacto.html">Solicitar cotización</a></li>
+          <li><a href="../contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <address>
+          <p>Parque Industrial Zaobu, Pueblo de Gushan,<br>Zona de Desarrollo Económico y Tecnológico de Weihai,<br>Provincia de Shandong, China 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>📉 Fax: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2004–2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. Todos los derechos reservados. | <a href="../privacidad.html" style="color:var(--copper-light);text-decoration:none;">Política de privacidad</a> | <a href="../terminos.html" style="color:var(--copper-light);text-decoration:none;">Términos y condiciones</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../../js/main.js"></script>
+</body>
+</html>

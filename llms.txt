@@ -78,6 +78,8 @@ Key facts:
 - [Pharmaceutical Reactor Export Guide](https://zhengweireactor.com/articles/pharma-export-guide): Nine pitfalls in pharma, pesticide and dye reactor projects, from GMP compliance to corrosion failure.
 - [Premium vs Factory-Direct Reactors](https://zhengweireactor.com/articles/premium-vs-factory-direct-reactors): What the price difference between premium mixing brands and factory-direct reactors actually buys.
 - [Stainless Steel Reactor Manufacturer](https://zhengweireactor.com/articles/stainless-steel-reactor-manufacturer): Capabilities, capacity range and documentation standard of our stainless steel reactors.
+- [How Process Parameters Move Yield](https://zhengweireactor.com/articles/process-parameters-yield-guide): Temperature, pressure, agitation and residence time, and which equipment limit stops you.
+- [Hydrogenation Yield: Mass Transfer](https://zhengweireactor.com/articles/hydrogenation-mass-transfer-yield): Hydrogen partial pressure, kLa, agitation, catalyst loading and heat removal — which limit your reactor is on.
 
 ## Selection Guides
 

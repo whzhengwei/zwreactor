@@ -76,7 +76,7 @@ Localised: 10 each under `es/productos/` and `ru/produktsiya/` (no Nylon 66 equi
 
 21 pages, all with hreflang alternates + language switch + FAQPage + BreadcrumbList JSON-LD. Nav label: `Solutions` / `Soluciones` / `Решения`, inserted after Industries in header and footer.
 
-### Articles — 26 EN, 26 ES, 26 RU
+### Articles — 28 EN, 28 ES, 28 RU
 
 **13 Selection Guides** (added 2026-12-17, `Article` + `BreadcrumbList` + `FAQPage` JSON-LD on every one):
 

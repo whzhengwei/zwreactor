@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPMX873K');</script>
+<!-- End Google Tag Manager -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zp4pd57n2j");
+</script>
+<!-- End Microsoft Clarity -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<title>Выход гидрирования: массоперенос, а не давление</title>
+<meta name="description" content="Парциальное давление водорода, kLa, перемешивание и загрузка катализатора: как каждый из них влияет на выход гидрирования и как определить, на каком ограничении работает ваш реактор.">
+<meta property="og:title" content="Выход гидрирования: массоперенос | WEIHAI ZHENGWEI">
+<meta property="og:description" content="Парциальное давление водорода, kLa, перемешивание и загрузка катализатора: как каждый из них влияет на выход гидрирования и как определить, на каком ограничении работает ваш реактор.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhengweireactor.com/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos">
+<meta property="og:image" content="https://zhengweireactor.com/images/prod-hydrogenation.webp">
+<meta property="og:site_name" content="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://zhengweireactor.com/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos">
+<link rel="alternate" hreflang="en" href="https://zhengweireactor.com/articles/hydrogenation-mass-transfer-yield">
+<link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa">
+<link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos">
+<link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/articles/hydrogenation-mass-transfer-yield">
+<meta property="og:locale" content="ru_RU">
+<link rel="stylesheet" href="../../css/articles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://zhengweireactor.com/ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Статьи"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Выход гидрирования: массоперенос",
+      "item": "https://zhengweireactor.com/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Выход гидрирования: почему предел часто задаёт массоперенос, а не давление",
+ "description": "Парциальное давление водорода, kLa, перемешивание и загрузка катализатора: как каждый из них влияет на выход гидрирования и как определить, на каком ограничении работает ваш реактор.",
+ "author": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "sameAs": [
+   "https://www.made-in-china.com/showroom/dba8a7276a67e12c/",
+   "https://www.sourceready.com/supplier/detail/weihai-zhengwei-machinery-co-ltd",
+   "http://www.whzhengweihj.com/"
+  ],
+  "url": "https://zhengweireactor.com/ru/"
+ },
+ "datePublished": "2026-12-15",
+ "dateModified": "2026-12-15",
+ "inLanguage": "ru",
+ "image": "https://zhengweireactor.com/images/prod-hydrogenation.webp",
+ "publisher": {
+  "@type": "Organization",
+  "name": "WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD",
+  "url": "https://zhengweireactor.com/ru/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://zhengweireactor.com/ru/images/zhengwei-logo.jpg"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Стоит ли повышать давление водорода, чтобы увеличить выход?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Только если скорость реакции реагирует на давление. Проведите быстрый ступенчатый тест: поднимите давление на 20% и посмотрите, изменится ли скорость. Если нет, реакция лимитирована массопереносом, и средства лучше вложить в диспергирование и охлаждение, а не в более толстые стенки."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какое значение kLa считается нормальным для реактора гидрирования?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Для аппаратов с мешалкой обычно 0.01–0.5 s⁻¹. Значение растёт с удельной мощностью перемешивания, качеством диспергирования газа и газосодержанием. Важно значение при ваших рабочих условиях, а не заявленный максимум."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Магнитная муфта — стандарт для гидрирования?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В нашей линейке для гидрирования — да. Водород — газ лёгкий, горючий и трудно обнаруживаемый, а проход вала — единственный путь утечки, который можно исключить полностью. Торцевое уплотнение возможно, но здесь оно редко бывает правильным выбором."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему выход падает при масштабировании партии со 100 L до 10,000 L?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Площадь охлаждения на кубический метр уменьшается, время перемешивания растёт, а диспергирование газа меняется. Химия реакции остаётся прежней; транспорт — нет. Слои змеевиков, мощность мешалки и расчётное давление — три рычага, которые это компенсируют."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какое максимальное давление вы можете обеспечить?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Наши реакторы гидрирования рассчитаны на давление до 10 MPa при любом объёме. Выше этого мы тоже изготавливали, но редко. Если вашему процессу нужно больше, разговор должен идти о реакции, а не о сосуде."
+      }
+    }
+  ]
+}
+</script>
+<!-- Start of HubSpot Embed Code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247663942.js"></script>
+<!-- End of HubSpot Embed Code -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPMX873K" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo"><img width="648" height="617" class="logo-img" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD"></a>
+    <button class="menu-toggle" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="nav" id="nav">
+      <a href="../index.html" class="nav-link">Главная</a>
+      <div class="nav-dropdown">
+        <a href="../o-kompanii.html" class="nav-link">О компании</a>
+        <a href="../sertifikaty.html" class="nav-link">Сертификаты</a>
+      </div>
+      <div class="nav-dropdown">
+        <a href="../index.html#products" class="nav-link">Продукция</a>
+        <ul class="dropdown-menu">
+          <li><a href="../produktsiya/promyshlennyi-reaktor.html">Промышленный реактор</a></li>
+          <li><a href="../produktsiya/reaktor-gidrirovaniya.html">Реактор гидрирования</a></li>
+          <li><a href="../produktsiya/reaktor-iz-spetssplavov.html">Реактор из цветных металлов</a></li>
+          <li><a href="../produktsiya/pilotnyi-reaktor.html">Реактор пилотного масштаба</a></li>
+          <li><a href="../produktsiya/laboratornyi-reaktor.html">Лабораторный реактор</a></li>
+          <li><a href="../produktsiya/oprokidyvayushchiisya-reaktor.html">Реактор с подъемом и опрокидыванием</a></li>
+          <li><a href="../produktsiya/reaktornaya-ustanovka.html">Комплексная система реактора</a></li>
+          <li><a href="../produktsiya/teploobmennik.html">Теплообменник</a></li>
+          <li><a href="../produktsiya/emkost-khraneniya.html">Резервуар хранения</a></li>
+          <li><a href="../produktsiya/sosud-pod-davleniem.html">Сосуд под давлением</a></li>
+        </ul>
+      </div>
+      <a href="../otrasli.html" class="nav-link">Отрасли</a>
+      <a href="../resheniya.html" class="nav-link">Решения</a>
+      <a href="../rynki.html" class="nav-link">Рынки</a>
+      <a href="../uslugi.html" class="nav-link">Услуги</a>
+      <a href="../proekty.html" class="nav-link">Проекты</a>
+      <a href="../ustoychivoe-razvitie.html" class="nav-link">Устойчивое развитие</a>
+      <a href="../kontakty.html" class="nav-link">Контакты</a>
+      <a href="../kontakty.html" class="nav-link nav-cta">Запросить предложение</a>
+    <div class="lang-switch" role="group" aria-label="Language selector"><a href="/articles/hydrogenation-mass-transfer-yield" hreflang="en" lang="en" class="lang-link">EN</a><a href="/es/articulos/guia-rendimiento-hidrogenacion-transferencia-masa" hreflang="es" lang="es" class="lang-link">ES</a><a href="/ru/stati/gid-po-vyhodu-gidrirovaniya-massoperenos" hreflang="ru" lang="ru" class="lang-link" aria-current="true">RU</a></div>
+</nav>
+<div class="nav-backdrop"></div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<div class="container">
+  <header>
+    <h1>Выход гидрирования: почему предел часто задаёт массоперенос, а не давление</h1>
+  <div class="subtitle">Гидрирование · 9 мин чтения</div>
+    <div class="meta">WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD · Специалисты по химическим реакторам · Опубликовано 15 Dec 2026</div>
+  </header>
+
+  <article>
+<p>«Можно ли поднять давление до 10 MPa и получить больший выход?» — вопрос, который мы чаще всего слышим от заказчиков оборудования для гидрирования, и обычно это неверный первый шаг. Давление — самый дорогой параметр для повышения: оно определяет толщину стенки, класс фланцев и всю газовую обвязку. Прежде чем за это платить, стоит понять, является ли давление вообще ограничивающим фактором.</p>
+<p>Для трёхфазного гидрирования — твёрдый катализатор, жидкая среда, растворённый газ — скорость определяется тем этапом, который идёт медленнее: химической кинетикой на поверхности катализатора или путём водорода из газовой фазы к этой поверхности.</p>
+
+  <h2>1. Что определяет скорость гидрирования</h2>
+  <p>Четыре фактора, и они взаимосвязаны:</p>
+  <ul>
+    <li><strong>Парциальное давление водорода.</strong> Задаёт равновесную концентрацию растворённого водорода на границе раздела газ–жидкость (закон Генри).</li>
+    <li><strong>Массоперенос газ–жидкость.</strong> Произведение коэффициента массопереноса и удельной межфазной площади на единицу объёма — обозначается k<sub>L</sub>a — определяет, как быстро восполняется растворённый водород.</li>
+    <li><strong>Активность и загрузка катализатора.</strong> Сколько активных центров доступно для превращения растворённого вещества.</li>
+    <li><strong>Температура.</strong> Определяет собственную кинетику, а в меньшей степени — растворимость и диффузию.</li>
+  </ul>
+  <p>Когда газ растворяется быстрее, чем катализатор его расходует, реакция <strong>кинетически ограничена</strong> — ваши рычаги — температура и загрузка катализатора. Когда катализатор мог бы расходовать больше, чем способен подвести газ, реакция <strong>ограничена массопереносом</strong> — ваши рычаги — давление и перемешивание, а температура помогает лишь немного.</p>
+
+  <h2>2. Показатель, который реально определяет газожидкостный реактор</h2>
+  <p>k<sub>L</sub>a обычно выражается в с<sup>&minus;1</sup>. В аппарате с мешалкой он лежит примерно в диапазоне 0,01–0,5 с<sup>&minus;1</sup> в зависимости от подводимой мощности, типа мешалки, расхода газа и конструкции барботёра. При гидрировании разница между плохо диспергированной пилотной установкой и грамотно спроектированным производственным аппаратом часто составляет два-три раза — а это то же самое, что два-три раза по скорости подачи водорода.</p>
+  <p>Повышение k<sub>L</sub>a означает либо большую межфазную поверхность (мелкие пузырьки, больше газосодержания), либо лучшее обновление этой поверхности (больше мощности перемешивания). На практике это совместная работа мешалки, барботёра, отражательных перегородок и уровня заполнения.</p>
+
+  <h2>3. Давление: что оно даёт и чего стоит</h2>
+  <p>Растворённый водород на границе раздела пропорционален <em>парциальному</em> давлению водорода. Удвоение давления удваивает движущую силу — но это имеет значение, только если реактор находится на стороне массопереноса от границы.</p>
+  <ul>
+    <li><strong>Общее давление — это не давление водорода.</strong> Инертный газ в питании, плохая продувка или неплотность газовой полости разбавляют водород. Показание манометра 5 МПа при 40% инертного газа — это 3 МПа водорода. Продувайте и измеряйте — не предполагайте.</li>
+    <li><strong>Стоимость растёт быстрее давления.</strong> Толщина стенки, класс фланцев и штуцеров, система подачи водорода и предохранительные устройства — всё это ступенчато усложняется с ростом расчётного давления. Переход с 4 на 10 МПа — это не 2,5-кратная стоимость материалов, а допуски на ползучесть и усталость, более толстые стенки, более тяжёлая подготовка под сварку и больше NDT.</li>
+    <li><strong>За пределами массопереноса давление перестаёт окупаться.</strong> Если увеличение частоты вращения мешалки меняет скорость реакции, а повышение давления почти не меняет, значит, реакция ограничена массопереносом, и деньги лучше вложить в диспергирование.</li>
+  </ul>
+  <div class="rule"><strong>Наш проектный предел:</strong> наши реакторы гидрирования спроектированы по ASME VIII Div.1 и рассчитаны на давление до 10 MPa при любом объёме. Выше этого мы тоже изготавливали, но редко. На практике большинству промышленных процессов гидрирования не требуется ничего близкого к этому пределу.</div>
+
+  <h2>4. Перемешивание и барботёр: как повысить массоперенос</h2>
+  <p>Диспергирование водорода — это не просто «мешать быстрее». Все элементы работают вместе:</p>
+  <ul>
+    <li><strong>Тип мешалки.</strong> Для газожидкостных процессов нужно рабочее колесо, диспергирующее газ с поверхности барботёра, — турбина с плоскими лопатками или специальное газодиспергирующее колесо. Пропеллер или наклонно-лопастное колесо хорошо перемешивают жидкость, но плохо диспергируют газ.</li>
+    <li><strong>Мощность на единицу объёма.</strong> Массопередача растёт с мощностью на кубический метр. Наши реакторы гидрирования работают при 20–400 rpm; важна потребляемая мощность на рабочей частоте вращения, а не максимальная частота.</li>
+    <li><strong>Расход газа и захлёбывание.</strong> Если подавать газ быстрее, чем колесо успевает его разбивать, колесо захлёбывается — газ поднимается мимо лопаток без диспергирования, k<sub>L</sub>a резко падает. Кольцо барботёра, рабочее колесо и расход газа должны быть согласованы.</li>
+    <li><strong>Отражательные перегородки.</strong> Без перегородок жидкость просто вращается вместе с колесом; воронка увлекает газ к центру вместо его перемешивания. Обычное решение — четыре перегородки под 90 градусов.</li>
+    <li><strong>Уровень заполнения.</strong> Слишком полный — исчезает паровое пространство: нет газовой зоны, пена уходит в конденсатор. Слишком низкий — колесо не обеспечивает ту же газосодержащую способность.</li>
+  </ul>
+
+  <h2>5. Загрузка катализатора — вопрос выхода в двух направлениях</h2>
+  <p>Больше катализатора — больше активных центров, и это самое дешёвое, что можно попробовать. Но в производстве это также означает больше фильтрации, больше отработанного катализатора и более длительный этап фильтрации. Завышенная загрузка катализатора может означать и более быстрое тепловыделение, чем успевает отводить охлаждение. Правильная загрузка — баланс между временем партии, потерями при фильтрации и тепловым контролем, а не цифра из лаборатории.</p>
+  <p>Отравление катализатора — ещё один незаметный убийца выхода: сера, галогениды или следовые металлы в сырье дезактивируют катализатор в середине партии, и скорость не падает, а постепенно снижается. Если время партии между загрузками катализатора растёт, проверьте спецификацию сырья.</p>
+
+  <h2>6. Отвод тепла: второй предел</h2>
+  <p>Гидрирование экзотермично. В пилотном масштабе отношение поверхности к объёму велико, и рубашка справляется. При 10,000 L это редко так — тепловыделение на литр не меняется, но площадь охлаждения на кубический метр снизилась в десять и более раз. Поэтому производственные реакторы гидрирования оснащают внутренними змеевиками (в наших аппаратах 2–6 слоёв), и поэтому скорость процесса может ограничиваться охлаждением, а не кинетикой или массопередачей.</p>
+  <p>Температурные ограничения сосуда подчиняются той же логике: наши реакторы гидрирования рассчитаны на температуру ниже 350 °C при объёме до 30 L и ниже 300 °C при большем объёме. Магнитная муфта — стандартное решение для уплотнения, и каждый привод — взрывозащищённый двигатель CT4.</p>
+
+  <h2>7. Как определить, какой предел действует</h2>
+  <table>
+    <thead><tr><th>Что вы наблюдаете</th><th>Что это обычно означает</th><th>Что изменить</th></tr></thead>
+    <tbody>
+      <tr><td>Скорость не меняется при увеличении загрузки катализатора</td><td>Ограничение массопередачи</td><td>Рабочее колесо / частота вращения / барботёр / расход газа</td></tr>
+      <tr><td>Скорость растёт с частотой перемешивания, но не с давлением</td><td>Ограничение массопередачи (диспергирование газа)</td><td>Мощность на единицу объёма, конструкция барботёра</td></tr>
+      <tr><td>Скорость растёт почти пропорционально давлению</td><td>Ограничение концентрации водорода</td><td>Давление (сначала проверьте инерты)</td></tr>
+      <tr><td>Скорость растёт с температурой, селективность падает</td><td>Кинетика, ограничение по селективности</td><td>Температурное окно, стратегия дозирования / подачи</td></tr>
+      <tr><td>Температуру невозможно удержать во время добавления</td><td>Ограничение по охлаждению</td><td>Площадь змеевика, скорость дозирования, температура партии</td></tr>
+      <tr><td>Время партии растёт от загрузки катализатора к загрузке</td><td>Отравление катализатора</td><td>Спецификация сырья, замена катализатора</td></tr>
+    </tbody>
+  </table>
+
+  <h2>8. Расчётные параметры наших реакторов гидрирования</h2>
+  <table>
+    <thead><tr><th>Параметр</th><th>Спецификация</th></tr></thead>
+    <tbody>
+      <tr><td>Расчётное давление</td><td>До 10 MPa при любом объёме</td></tr>
+      <tr><td>Расчётная температура</td><td>До 30 L: ниже 350 °C · свыше 30 L: ниже 300 °C</td></tr>
+      <tr><td>Скорость мешалки</td><td>20–400 rpm, привод подбирается по нагрузке</td></tr>
+      <tr><td>Ярусы внутреннего змеевика</td><td>2–6, подбираются под экзотерму</td></tr>
+      <tr><td>Материалы</td><td>316L, дуплексная сталь 2205, Hastelloy C-276</td></tr>
+      <tr><td>Уплотнение вала</td><td>Магнитная муфта, стандарт</td></tr>
+      <tr><td>Электродвигатель</td><td>Взрывозащита CT4</td></tr>
+      <tr><td>Нормативный стандарт</td><td>ASME VIII Div.1, GB150</td></tr>
+    </tbody>
+  </table>
+  <p>Если разрыв по выходу связан с массопереносом или теплоотводом, решение — в аппарате: рабочее колесо мешалки, барботёр, площадь змеевика, расчётное давление. Если причина химическая, решение — в вашей лаборатории, и мы предпочтём сказать вам об этом, чем продать реактор.</p>
+
+  <h2>Часто задаваемые вопросы</h2>
+  <div class="faq-item"><h3>Стоит ли повышать давление водорода, чтобы увеличить выход?</h3><p>Только если скорость реакции реагирует на давление. Проведите быстрый ступенчатый тест: поднимите давление на 20% и посмотрите, изменится ли скорость. Если нет, реакция лимитирована массопереносом, и средства лучше вложить в диспергирование и охлаждение, а не в более толстые стенки.</p></div>
+  <div class="faq-item"><h3>Какое значение kLa считается нормальным для реактора гидрирования?</h3><p>Перемешиваемые резервуары обычно работают при 0.01–0.5 s<sup>&ndash;1</sup>. Значение растёт с удельной мощностью, качеством диспергирования газа и газосодержанием. Важно значение при ваших рабочих условиях, а не заявленный максимум.</p></div>
+  <div class="faq-item"><h3>Магнитная муфта — стандарт для гидрирования?</h3><p>В нашей линейке для гидрирования — да. Водород — газ лёгкий, горючий и трудно обнаруживаемый, а проход вала — единственный путь утечки, который можно исключить полностью. Торцевое уплотнение возможно, но здесь оно редко бывает правильным выбором.</p></div>
+  <div class="faq-item"><h3>Почему выход падает при масштабировании партии со 100 L до 10,000 L?</h3><p>Площадь охлаждения на кубический метр уменьшается, время перемешивания растёт, а диспергирование газа меняется. Химия реакции остаётся прежней; транспорт — нет. Слои змеевиков, мощность мешалки и расчётное давление — три рычага, которые это компенсируют.</p></div>
+  <div class="faq-item"><h3>Какое максимальное давление вы можете обеспечить?</h3><p>Наши реакторы гидрирования рассчитаны на давление до 10 MPa при любом объёме. Выше этого мы тоже изготавливали, но редко. Если вашему процессу нужно больше, разговор должен идти о реакции, а не о сосуде.</p></div>
+  </article>
+
+<section class="section" style="background:var(--gray-100);">
+  <div class="container">
+    <h2 class="section-title">Связанные материалы</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1rem;">
+      <a href="gid-po-parametram-protsessa-i-vyhodu.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Как параметры процесса влияют на выход</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Температура, давление, перемешивание, время пребывания.</span></a>
+      <a href="bezopasnost-reaktora-gidrirovaniya.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Безопасность реактора гидрирования</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Материалы, уплотнения и расчётное давление.</span></a>
+      <a href="../produktsiya/reaktor-gidrirovaniya.html" style="display:block;padding:1rem;border:1px solid var(--copper-light);border-radius:8px;text-decoration:none;color:inherit;"><strong>Реактор гидрирования</strong><span style="display:block;margin-top:.4rem;font-size:.9rem;color:var(--steel);">Параметры: 10 MPa, 20–400 rpm, 2–6 ярусов змеевика.</span></a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="../index.html" class="footer-logo"><img width="648" height="617" src="../../images/zhengwei-logo.jpg" alt="WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD" style="height:40px;"></a>
+        <p>Weihai Zhengwei Machinery Equipment Co., Ltd. основана в 2004 году. Более 20 лет мы проектируем и производим реакторы с магнитной муфтой и комплектное химическое технологическое оборудование. Каждый реактор рассчитывается под вашу среду, температуру и давление — это не каталожная позиция.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Продукция</h4>
+        <ul>
+          <li><a href="../produktsiya/promyshlennyi-reaktor.html">Промышленный реактор</a></li>
+          <li><a href="../produktsiya/reaktor-gidrirovaniya.html">Реактор гидрирования</a></li>
+          <li><a href="../produktsiya/reaktor-iz-spetssplavov.html">Реактор из цветных металлов</a></li>
+          <li><a href="../produktsiya/pilotnyi-reaktor.html">Реактор пилотного масштаба</a></li>
+          <li><a href="../produktsiya/laboratornyi-reaktor.html">Лабораторный реактор</a></li>
+          <li><a href="../produktsiya/oprokidyvayushchiisya-reaktor.html">Реактор с подъемом и опрокидыванием</a></li>
+          <li><a href="../produktsiya/reaktornaya-ustanovka.html">Комплексная система реактора</a></li>
+          <li><a href="../produktsiya/teploobmennik.html">Теплообменник</a></li>
+          <li><a href="../produktsiya/emkost-khraneniya.html">Резервуар хранения</a></li>
+          <li><a href="../produktsiya/sosud-pod-davleniem.html">Сосуд под давлением</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Компания</h4>
+        <ul>
+          <li><a href="../o-kompanii.html">О нас</a></li>
+          <li><a href="../sertifikaty.html">Сертификаты</a></li>
+          <li><a href="../proekty.html">Проекты</a></li>
+          <li><a href="../otrasli.html">Отрасли</a></li>
+          <li><a href="../resheniya.html">Решения</a></li>
+          <li><a href="../rynki.html">Рынки</a></li>
+          <li><a href="../uslugi.html">Услуги</a></li>
+          <li><a href="../ustoychivoe-razvitie.html">Устойчивое развитие</a></li>
+          <li><a href="../stati.html">База знаний</a></li>
+          <li><a href="../kontakty.html">Запросить коммерческое предложение</a></li>
+          <li><a href="../kontakty.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <address>
+          <p>Промышленный парк Zaobu, город Гушань,<br>Вэйхайская экономико-технологическая зона развития,<br>провинция Шаньдун, Китай 264207</p>
+          <p>&#128222; +86 135 6213 9566<br>📉 Факс: +86-631-5385819</p>
+          <p>zwxsb-1@whzhengweihj.com<br>zwfw@whzhengweihj.com</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2004–2026 WEIHAI ZHENGWEI MACHINERY EQUIPMENT CO.,LTD. Все права защищены. | <a href="../konfidentsialnost.html" style="color:var(--copper-light);text-decoration:none;">Политика конфиденциальности</a> | <a href="../usloviya.html" style="color:var(--copper-light);text-decoration:none;">Условия использования</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="../../js/main.js"></script>
+</body>
+</html>
