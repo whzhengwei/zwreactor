@@ -439,7 +439,7 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
       </div>
       <div class="form-row">
         <div class="form-group">
-          <label>Product Interest</label>
+          <label>Product Interest <span class="must">*</span></label>
           <select id="productInterest" name="productInterest">
             <option value="">— Select a product —</option>
             <option>Industrial Reactor</option>
@@ -475,7 +475,7 @@ body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', syste
           <div class="hint">units / sets</div>
         </div>
         <div class="form-group">
-          <label>Working Volume (L)</label>
+          <label>Working Volume (L) <span class="must">*</span></label>
           <input type="number" id="volume" placeholder="e.g. 5000" name="volume">
           <div class="hint">in Liters (L) — distinguish working volume from total volume</div>
         </div>
@@ -872,22 +872,31 @@ document.getElementById('material').addEventListener('change', function() {
 });
 
 function validateForm() {
-  const mustHave = ['company','country','contact','email'];
+  const mustHave = ['company','country','contact','email','productInterest','volume'];
   let valid = true;
+  let first = null;
   mustHave.forEach(id => {
     const el = document.getElementById(id);
+    if (!el) return;
     const group = el.closest('.form-group');
-    if (!el.value.trim()) {
+    if (!String(el.value).trim()) {
       el.classList.add('field-error');
-      group.classList.add('has-error');
+      if (group) group.classList.add('has-error');
       valid = false;
+      if (!first) first = el;
     } else {
       el.classList.remove('field-error');
-      group.classList.remove('has-error');
+      if (group) group.classList.remove('has-error');
     }
   });
   if (!valid) {
-    alert('Please fill in all required fields marked with *.');
+    if (first) {
+      const det = first.closest('details');
+      if (det) det.open = true;
+      first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      first.focus({ preventScroll: true });
+    }
+    alert('Please fill in all required fields marked with *: Company, Country, Contact, Email, Product Interest, Working Volume.');
   }
   return valid;
 }
