@@ -73,7 +73,7 @@ Page files and URL path match one-to-one (`es/nosotros.html` ↔ `/es/nosotros`)
 | `/solutions/solvent-recovery` | `/es/soluciones/recuperacion-disolventes` | `/ru/resheniya/rekuperatsiya-rastvoriteley` |
 
 All 21 pages carry hreflang alternates, a lang-switch, a FAQPage + BreadcrumbList
-JSON-LD block, and the standard GTM/Clarity/HubSpot blocks. Nav label is
+JSON-LD block, and the standard GTM/Clarity blocks. Nav label is
 `Solutions` / `Soluciones` / `Решения` (inserted after Industries in every page's
 header and footer).
 
@@ -120,16 +120,20 @@ old enquiry URLs, and never publish a separate inquiry page. The English pair
 the `_i18n/` build folder was retired on 2026-12-14 and archived to
 `E:/工作/zw_备份/_i18n_20261214.zip` (outside the repo). It had become a
 liability — its `TRACK` regex stopped at `<!-- End Microsoft Clarity -->`, so a
-run after the HubSpot install would have silently stripped the HubSpot tag from
-20 pages.
+re-run would have silently stripped anything placed after that marker.
 
-When a nav, footer, tracking or body change has to reach all 24 localized pages,
-edit them with a script that rewrites the HTML in place (that is how the HubSpot
-snippet and the enquiry→contact relink were done), then verify:
+When a nav, footer, tracking or body change has to reach all localized pages,
+edit them with a script that rewrites the HTML in place (that is how the
+enquiry→contact relink was done), then verify the block count per tree:
 
 ```bash
-grep -c 'hs-script-loader' es/*.html ru/*.html   # exactly 1 per page
+grep -lc 'G-J3QZHZ6D67' $(find . -name '*.html' -not -path './.git/*')  # one per page
+grep -rc 'hs-script-loader' --include=*.html . | grep -v ':0' || echo 'no HubSpot tag left'
 ```
+
+The HubSpot embed snippet was removed from every page on 2026-12-22 by
+Vincent's instruction; the CRM is driven through the HubSpot API, not through a
+site script. Do not re-add `hs-script-loader`.
 ### URL migrations must carry 301s
 
 Cloudflare Workers static assets read `/ _redirects` from the site root (301/302/307/308,
