@@ -94,7 +94,12 @@ header and footer).
    `<link rel="alternate" hreflang=...>` tags and the header language switcher. Programmatic check: no `href` on an
    `es/` or `ru/` page may resolve to `articles/`, `products/`, `solutions/`, `cases/`
    or `industries/` (root-level English trees).
-4. **We do not build glass-lined (MSGL) reactors.** Where a textbook decision flow lands on
+4. **No internal drawings on the public site** (Vincent, 2026-12-22). Cross-section
+   diagrams of the magnetic drive, vessel structure drawings and PFD/P&ID samples
+   stay off the website: they are production know-how and are not for external
+   distribution. Pages describe the construction in words and parameter tables
+   only. Do not add such a diagram to a page, a case study or an `images/` folder.
+5. **We do not build glass-lined (MSGL) reactors.** Where a textbook decision flow lands on
    glass, point to what we do make: 316L / duplex 2205 / 904L / Hastelloy B2 & C-276 (solid
    or explosion-bonded clad on Q345R/316L) / Monel / titanium / zirconium. Say plainly that
    glass is outside our range — never recommend a glass-lined vessel as ours. (PTFE-lined
