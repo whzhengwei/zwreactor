@@ -15,7 +15,9 @@ is Git-integrated to this repo:
 git push origin main  →  Cloudflare Workers Builds runs  →  live in ~1–2 min
 ```
 
-That's the entire deploy pipeline. Nothing else to do.
+That's the entire deploy pipeline. Nothing else to do. The Worker's runtime
+configuration (assets directory, 404 handling) lives in `wrangler.jsonc` at the
+repo root — Workers Builds reads it on every build.
 
 > History note: an older setup (Cloudflare Pages + manual zip upload, and a
 > GitHub Actions job using `cloudflare/pages-action@v1`) was abandoned.
@@ -156,12 +158,36 @@ before pushing, otherwise the indexed URL 404s.
 Cloudflare deploy, then crawls every sitemap URL and asserts 200.
 Watch it in GitHub → Actions; a red run means a page 404'd after deploy.
 
-## 404 handling (known gap)
+## 404 handling
 
-`404.html` exists in the repo, but unknown paths currently return status 404
-with an **empty body** — the custom 404 wiring lives on the Cloudflare side
-(Workers static-assets `notFound` response setting), not in this repo.
-Until it's wired in the dashboard, missing URLs show a blank 404.
+`404.html` is wired through **`wrangler.jsonc`** (added 2026-12-22):
+
+```jsonc
+{
+  "name": "zwreactor",
+  "compatibility_date": "2026-12-22",
+  "assets": { "directory": ".", "not_found_handling": "404-page" }
+}
+```
+
+`not_found_handling: "404-page"` makes Static Assets answer any unmatched path
+with the nearest `404.html` **and HTTP status 404** (before this, unknown URLs
+returned 404 with an empty body). `html_handling` is deliberately left at its
+default (`auto-trailing-slash`): `/foo.html` keeps 307-redirecting to `/foo`,
+which is what canonicals and the sitemap depend on. Do not set
+`single-page-application` — that would answer unknown URLs with `200` +
+`index.html` and create soft-404s across the whole site.
+
+`.assetsignore` (same syntax as `.gitignore`) keeps repository-only files out of
+the public asset tree: `scripts/`, `docs/`, `README.md`, `DEPLOY.md`,
+`PRODUCTION_SUMMARY.md`, `.github/`, `wrangler.jsonc`. Before it existed the
+whole repo root was public (`/README.md`, `/DEPLOY.md`,
+`/scripts/build_markets_index.py` all returned 200). Never list `_redirects`
+there — it has to be read at build time or the redirect rules stop working.
+
+Both files are validated locally with `npx wrangler deploy --dry-run` before a
+push; a Workers Builds failure never takes the live site down (the previous
+version keeps serving), and the fix is a `git revert` + push.
 
 ## Forms (Web3Forms)
 

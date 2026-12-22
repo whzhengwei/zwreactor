@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare Worker "zwreactor" — serves this repository as static assets.
+  // Deployed by Cloudflare Workers Builds on every push to main (see DEPLOY.md).
+  "name": "zwreactor",
+  "compatibility_date": "2026-12-22",
+  "assets": {
+    "directory": ".",
+    // Unknown paths serve the nearest 404.html with HTTP 404 instead of an empty body.
+    "not_found_handling": "404-page"
+  }
+}

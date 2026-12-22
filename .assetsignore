@@ -1,0 +1,16 @@
+# Files in this repository that are NOT part of the public website.
+# Format is the same as .gitignore. Cloudflare Static Assets skips them at upload.
+# NOTE: never list _redirects / _headers / wrangler.jsonc here — _redirects must stay
+#       readable at build time or the 99 URL rules stop working.
+
+.git
+.github
+.gitignore
+.gitattributes
+README.md
+DEPLOY.md
+PRODUCTION_SUMMARY.md
+docs/
+scripts/
+wrangler.jsonc
+.assetsignore
