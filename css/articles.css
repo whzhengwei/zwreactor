@@ -264,7 +264,7 @@ tr:nth-child(even) td { background: var(--surface); }
 }
 .cta-box a:hover, .cta-section a:hover { background: var(--copper-dark); transform: translateY(-2px); }
 .btn { display: inline-block; padding: 12px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; transition: var(--transition); }
-.btn-primary { background: var(--copper); color: #fff; }
+.btn-primary { background: var(--copper-dark); color: #fff; }
 .btn-primary:hover { background: var(--copper-dark); }
 
 /* ---------- footer (site dark footer) ---------- */

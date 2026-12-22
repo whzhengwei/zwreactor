@@ -101,7 +101,7 @@ ul { list-style: none; }
   font-weight: 500;
   letter-spacing: 2.5px;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--copper-dark);
   margin-bottom: 14px;
   display: inline-block;
   position: relative;
@@ -483,22 +483,35 @@ ul { list-style: none; }
 }
 
 .btn-primary {
-  background: var(--copper);
+  background: var(--copper-dark);
   color: var(--white);
-  border-color: var(--copper);
+  border-color: var(--copper-dark);
 }
 
 .btn-primary:hover {
-  background: var(--copper-dark);
-  border-color: var(--copper-dark);
+  background: #8f4f24;
+  border-color: #8f4f24;
   transform: translateY(-1px);
   box-shadow: 0 8px 24px rgba(200, 121, 65, 0.25);
 }
 
 .btn-outline {
   background: transparent;
+  color: var(--hull);
+  border-color: rgba(10, 22, 40, 0.35);
+}
+
+/* On dark surfaces (hero photo, CTA box) the outline button is white again. */
+.hero .btn-outline,
+.cta-box .btn-outline {
   color: var(--white);
   border-color: rgba(255, 255, 255, 0.35);
+}
+.hero .btn-outline:hover,
+.cta-box .btn-outline:hover {
+  background: var(--white);
+  color: var(--hull);
+  border-color: var(--white);
 }
 
 .btn-outline:hover {
@@ -1039,7 +1052,8 @@ ul { list-style: none; }
 
 .footer-logo { margin-bottom: 16px; }
 
-.footer h4 {
+.footer h4,
+.footer h3 {
   color: var(--white);
   font-size: 0.85rem;
   font-weight: 700;
@@ -1088,7 +1102,7 @@ ul { list-style: none; }
   padding: 24px 0;
   text-align: center;
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.62);
   letter-spacing: 0.3px;
 }
 
