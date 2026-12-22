@@ -169,9 +169,19 @@ Until it's wired in the dashboard, missing URLs show a blank 404.
 ## Analytics
 
 - GTM container `GTM-KPMX873K` + GA4 `G-J3QZHZ6D67` — full standard snippet
-  (JS loader **and** noscript iframe) on all 58 content pages.
+  (JS loader **and** noscript iframe) on every content page.
   When adding a new page, copy the whole `<!-- Google Tag Manager -->` block
   and the GA4 block from any existing page head.
+- `js/events.js` is loaded right after `js/main.js` on every page. It fires the
+  interaction events — `click_whatsapp`, `click_email`, `click_phone`,
+  `download_catalog`, `upload_drawing` — straight to GA4 with
+  `send_page_view: false` (so pageviews are not double-counted) and mirrors each
+  one into the GTM `dataLayer` as `event`. Add GTM triggers for those names if
+  they should also reach Ads; no per-page code is needed.
+- Outbound links that are meant to be measured: `https://wa.me/8613562139566`
+  (contact pages + home CTA), `mailto:` addresses, `tel:+8613562139566`.
+  Never write the phone number as `tel:+8613562139566` — a masked number in an
+  href is a dead link.
 
 ## Local dev / QA
 

@@ -9,7 +9,7 @@ Key facts:
 - Capacity range: 1 L to 50,000 L (lab, pilot and production scales)
 - Design pressure: up to 10 MPa for production reactors; small-volume autoclaves for higher-pressure laboratory work
 - Materials: 304/316L stainless steel, duplex stainless steel, Hastelloy C276/C22/B2, titanium, zirconium, Monel 400, Inconel 600/625
-- Sealing: magnetic coupling drive (leak-free) standard; double mechanical seals available
+- Sealing: magnetic coupling drive (no dynamic shaft seal) standard; double mechanical seals available
 - Heating/cooling: jacket, semi-coil jacket, internal coil, external heat exchanger loop
 - Certifications: ISO 9001:2015, ISO 14001, ISO 45001; Class I, II & III pressure vessel manufacturing licenses (China, since 2013)
 - Standards: designed and fabricated to ASME VIII Div.1 or GB150 as specified; EN 10204 3.1 material certificates, RT/UT/PT/MT non-destructive testing, 1.5x hydrostatic test, full inspection documentation with every unit
@@ -20,6 +20,7 @@ Key facts:
 
 - [Industrial Reactor](https://zhengweireactor.com/products/industrial-reactor): Custom batch and semi-continuous production reactors in 304/316L and specialty alloys, magnetic coupling seal, jacket or coil heating/cooling.
 - [Catalytic Hydrogenation Reactor](https://zhengweireactor.com/products/hydrogenation-reactor): Hydrogenation reactors with pressure and temperature ratings selected by vessel volume and process requirements, magnetic coupling seals and multi-layer cooling coils.
+- [Magnetic Drive Reactor](https://zhengweireactor.com/products/magnetic-drive-reactor): Sealless agitation with no dynamic shaft seal; torque through a static containment shell in 316L, Hastelloy C-276, titanium or zirconium. 1 L to 50,000 L, up to 10 MPa on production volumes.
 - [Non-Ferrous Metal Reactor](https://zhengweireactor.com/products/non-ferrous-reactor): Reactors in Hastelloy C276/C22/B2, titanium TA1/TA2/TA10, Monel 400 and Inconel 600/625 for highly corrosive service; full material traceability.
 - [Pilot Scale Reactor](https://zhengweireactor.com/products/pilot-reactor): 10 L to 1,000 L pilot reactors for process development and scale-up, built to the same quality standard as production units.
 - [Laboratory Reactor](https://zhengweireactor.com/products/lab-reactor): 1 L to 100 L magnetic coupling reactors for R&D and university laboratories, 304/316L, jacketed heating/cooling.

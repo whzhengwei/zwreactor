@@ -23,7 +23,7 @@ A page is not finished until all of these are true:
 
 ---
 
-## Page inventory (199 HTML files: 198 content pages + 1 verification file)
+## Page inventory (208 HTML files: 207 content pages + 1 verification file)
 
 ### Top level (16)
 
@@ -46,11 +46,13 @@ A page is not finished until all of these are true:
 | `sustainability.html` | Sustainability |
 | `googled73e7083324f5755.html` | Google Search Console verification — do not edit or delete |
 
-### Products (11)
+### Products (12)
 
-`industrial-reactor`, `hydrogenation-reactor`, `non-ferrous-reactor`, `pilot-reactor`, `lab-reactor`, `lift-flip-reactor`, `reactor-system`, `heat-exchanger`, `storage-tank`, `pressure-vessel`, `nylon66-resin-reactor`
+`industrial-reactor`, `hydrogenation-reactor`, `magnetic-drive-reactor`, `non-ferrous-reactor`, `pilot-reactor`, `lab-reactor`, `lift-flip-reactor`, `reactor-system`, `heat-exchanger`, `storage-tank`, `pressure-vessel`, `nylon66-resin-reactor`
 
-Localised: 10 each under `es/productos/` and `ru/produktsiya/` (no Nylon 66 equivalent).
+`magnetic-drive-reactor` (added 2026-12-22): `/products/magnetic-drive-reactor` · `/es/productos/reactor-de-acoplamiento-magnetico` · `/ru/produktsiya/reaktor-s-magnitnoi-muftoi` — page-header → intro → drive configuration → failure modes → seal comparison table → key parameters → FAQ (5) → related → CTA; Product + BreadcrumbList + FAQPage JSON-LD.
+
+Localised: 11 each under `es/productos/` and `ru/produktsiya/` (no Nylon 66 equivalent).
 
 ### Industries (6)
 
@@ -129,7 +131,7 @@ Sub-directories:
 
 | Path | Count | Note |
 |---|---|---|
-| `es/productos/` · `ru/produktsiya/` | 10 · 10 | product pages, localised slugs |
+| `es/productos/` · `ru/produktsiya/` | 11 · 11 | product pages, localised slugs |
 | `es/soluciones/` · `ru/resheniya/` | 6 · 6 | process lines |
 | `es/articulos/` · `ru/stati/` | 26 · 26 | articles |
 | `es/mercados/` · `ru/rynki/` | 1 (`mexico`) · 2 (`rossiya`, `kazahstan`) | market pages |
@@ -149,12 +151,12 @@ Localised pages are written by hand (see DEPLOY.md: the old `_i18n/` generator w
 ### SEO baseline
 
 - Unique title and meta description on every page; one `<h1>` per page; one `<main id="main">` per page; canonical in `<head>`
-- **`hreflang` alternates on 175 pages** (3-way `en`/`es`/`ru`/`x-default` on the 168 trilingual pages — homepages, corporate pages, products, solutions, industries, articles (26 EN + 26 ES + 26 RU + 3 hubs), cases, cases hub, articles hub; 2-way on the MX/KZ/RU market pairs; `inquiry` has 2)
-- Header **language switch** on 153 pages (all pages that have translations)
+- **`hreflang` alternates on 206 pages** (3-way `en`/`es`/`ru`/`x-default` on the 168 trilingual pages — homepages, corporate pages, products, solutions, industries, articles (26 EN + 26 ES + 26 RU + 3 hubs), cases, cases hub, articles hub; 2-way on the MX/KZ/RU market pairs; `inquiry` has 2)
+- Header **language switch** on 206 pages (all pages that have translations)
 - JSON-LD: `Organization`, `Product`, `FAQPage`, `BreadcrumbList`, `Article`, `CollectionPage` as appropriate — validated on every page
 - `<meta charset="utf-8">` is the **first child of `<head>`**; a charset declaration past the browser's 1,024-byte prescan window renders pages as mojibake
 - `<meta name="description">` / `twitter:description` closed cleanly, no stray `>`
-- **`sitemap.xml`: 194 URLs** (all extensionless; 198 content pages minus the 4 noindex pages: `404`, `thanks`, `es/gracias`, `ru/spasibo`), with **573 `xhtml:link` alternate entries**; guide/article/hub/solution groups carry the full `en`/`es`/`ru`/`x-default` set. `lastmod` refreshed 2026-12-17 for pages changed that day
+- **`sitemap.xml`: 203 URLs** (all extensionless; 198 content pages minus the 4 noindex pages: `404`, `thanks`, `es/gracias`, `ru/spasibo`), with **609 `xhtml:link` alternate entries**; guide/article/hub/solution groups carry the full `en`/`es`/`ru`/`x-default` set. `lastmod` refreshed 2026-12-17 for pages changed that day
 - **`llms.txt`** (132 lines, 82 internal links): key facts, Products, Industries, Solutions, Case Studies, Technical Articles, Selection Guides, Markets, Company, Languages (ES/RU hubs), Optional
 - Thank-you pages, 404 are `noindex`
 - Privacy Policy and Terms & Conditions appear in the footer only
@@ -164,7 +166,7 @@ Localised pages are written by hand (see DEPLOY.md: the old `_i18n/` generator w
 ```
 D:\zw\
 ├── index.html … terms.html         top-level pages (16 incl. solutions.html, articles.html, 404.html)
-├── sitemap.xml                     194 URLs, 573 xhtml:link alternates
+├── sitemap.xml                     203 URLs, 609 xhtml:link alternates
 ├── robots.txt
 ├── llms.txt                        132 lines, 82 links
 ├── _redirects                      99 rules, LF only

@@ -147,6 +147,68 @@ html = f"""<!DOCTYPE html>
   </div>
 </section>
 
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Working With Us From Abroad</p>
+      <h2 class="section-title">How an International Project Runs</h2>
+      <p class="section-desc">The same sequence for a 500 L pilot unit and a 30,000 L production vessel. What changes is the review time, not the steps.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Enquiry</h3>
+          <p>Medium, volume, pressure, temperature, agitation, material and the design code you want &mdash; a data sheet is more useful than an RFQ, and a drawing or P&amp;ID is better still.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>Engineering review before the quotation</h3>
+          <p>We check material against your chloride level and temperature, seal against pressure and torque, agitator against gas dispersion or viscosity, and heat-transfer area against your exotherm. If something in the specification will not work, you hear it here &mdash; not after the first batch.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Quotation with the boundary stated</h3>
+          <p>Price, scope, exclusions, design pressure and temperature, hold points. The price quoted is the price after fabrication: no renegotiation once the steel is cut.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h3>Drawings for approval</h3>
+          <p>GA drawing with dimensions, nozzle schedule and nameplate data. Nothing is cut until you approve it.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h3>Fabrication, inspection and FAT</h3>
+          <p>EN 10204 3.1 material certificates, WPS and welder qualification, RT/UT/PT/MT, 1.5&times; hydrostatic test, dimensional check and agitator run-in. You or your engineer can attend in Weihai, or follow the FAT by video.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">6</div>
+        <div class="step-content">
+          <h3>Documentation package</h3>
+          <p>Material certificates, NDT reports, hydrotest report, nameplate data, packing list and certificate of conformity &mdash; issued before shipment, not after.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">7</div>
+        <div class="step-content">
+          <h3>Export packing, shipping and after-sales</h3>
+          <p>Seaworthy packing, lashing plan and marking; FOB Qingdao or CIF/CFR to your port; export declaration and certificate of origin handled by us. Then commissioning support, a spare-parts list and one named contact.</p>
+        </div>
+      </div>
+    </div>
+    <p style="max-width:820px;color:var(--steel);line-height:1.8;margin-top:1.5rem;">Where a project asks for a certificate we do not hold &mdash; an ASME U Stamp, an EAC/TR CU declaration, a NOM mark &mdash; we say so at quotation and, where it is possible, quote the unit through a certified partner. We will not imply that someone else&rsquo;s certificate is ours.</p>
+  </div>
+</section>
+
 <section class="section cta">
   <div class="container">
     <div class="cta-box">
