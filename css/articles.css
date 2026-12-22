@@ -261,8 +261,9 @@ tr:nth-child(even) td { background: var(--surface); }
   background: linear-gradient(90deg, transparent, var(--copper), transparent);
 }
 .cta-box p, .cta-section p { color: rgba(255, 255, 255, 0.85); margin-bottom: 16px; }
+.cta-box strong, .cta-section strong { color: #fff; }
 .cta-box a, .cta-section a {
-  display: inline-block; background: var(--copper); color: #fff; font-weight: 700;
+  display: inline-block; background: var(--copper-dark); color: #fff; font-weight: 700;
   padding: 12px 28px; border-radius: 999px; text-decoration: none; transition: var(--transition);
 }
 .cta-box a:hover, .cta-section a:hover { background: var(--copper-dark); transform: translateY(-2px); }
@@ -275,7 +276,7 @@ tr:nth-child(even) td { background: var(--surface); }
 .footer::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--copper), transparent); opacity: 0.4; }
 .footer .container { max-width: 1200px; padding: 0 20px; }
 .footer-logo { margin-bottom: 16px; }
-.footer h4 { color: #fff; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 1px; }
+.footer h4, .footer h3 { color: #fff; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 1px; }
 .footer p, .footer address { font-size: 0.88rem; line-height: 1.8; font-style: normal; color: rgba(255, 255, 255, 0.6); }
 .footer img { height: 40px; width: auto; }
 .footer ul { list-style: none; padding: 0; }
