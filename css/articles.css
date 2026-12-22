@@ -41,8 +41,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--copper); }
-a:hover { color: var(--copper-dark); }
+a { color: var(--copper-dark); }
+a:hover { color: #8f4f24; }
 
 /* ---------- container ---------- */
 .container { max-width: 880px; margin: 0 auto; padding: 0 20px; }
@@ -168,7 +168,10 @@ td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: t
 tr:nth-child(even) td { background: var(--surface); }
 
 /* dividers */
-.rule { height: 1px; background: linear-gradient(90deg, transparent, var(--copper), transparent); opacity: 0.45; margin: 36px 0; border: none; }
+.rule {
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--copper-dark);
+  border-radius: var(--radius); padding: 16px 20px; margin: 28px 0; font-size: 0.95rem;
+}
 .rule-success { height: 1px; background: linear-gradient(90deg, transparent, var(--ok), transparent); opacity: 0.4; margin: 36px 0; border: none; }
 .rule-warn { height: 1px; background: linear-gradient(90deg, transparent, var(--warn), transparent); opacity: 0.4; margin: 36px 0; border: none; }
 .rule-danger { height: 1px; background: linear-gradient(90deg, transparent, var(--bad), transparent); opacity: 0.4; margin: 36px 0; border: none; }
@@ -202,7 +205,7 @@ tr:nth-child(even) td { background: var(--surface); }
   border-radius: var(--radius); padding: 18px 22px; margin: 20px 0;
 }
 .decision-tree strong { color: var(--copper-dark); }
-.case-box h4 { margin: 0 0 8px; color: var(--hull); }
+.case-box h4, .case-box h3 { margin: 0 0 8px; color: var(--hull); }
 
 /* forum quotes */
 .forum-quote {

@@ -781,7 +781,8 @@
   display: block;
 }
 
-.safety-item h4 {
+.safety-item h4,
+.safety-item h3 {
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--hull);
@@ -1018,7 +1019,8 @@
   margin-bottom: 24px;
 }
 
-.map-directions h4 {
+.map-directions h4,
+.map-directions h3 {
   font-size: 1.125rem;
   color: var(--copper-dark);
   margin-bottom: 16px;

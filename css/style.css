@@ -67,7 +67,7 @@ body {
 body.menu-open { overflow: hidden; }
 
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--primary); text-decoration: none; transition: color var(--transition); }
+a { color: var(--copper-dark); text-decoration: none; transition: color var(--transition); }
 a:hover { color: var(--primary-dark); }
 ul { list-style: none; }
 
