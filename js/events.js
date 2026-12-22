@@ -1,11 +1,15 @@
 /* Interaction events: WhatsApp, email, phone, catalogue download, drawing upload.
-   Sends to GA4 directly (send_page_view:false) and mirrors to the GTM dataLayer. */
+   gtag.js is loaded lazily on the first user intent (pointer/key/scroll) or on the
+   first tracked click, so it costs nothing in the page-load critical path.
+   Events are queued in the GTM dataLayer and delivered when gtag.js arrives. */
 (function () {
   var GA4_ID = 'G-J3QZHZ6D67';
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
-  if (!window.__zwEvents) {
-    window.__zwEvents = true;
+  var started = false;
+  function start() {
+    if (started) return;
+    started = true;
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
@@ -13,7 +17,11 @@
     gtag('js', new Date());
     gtag('config', GA4_ID, { send_page_view: false });
   }
+  ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
+    window.addEventListener(ev, start, { once: true, passive: true, capture: true });
+  });
   function send(name, params) {
+    start();
     var p = params || {};
     gtag('event', name, p);
     if (window.dataLayer && window.dataLayer.push) {

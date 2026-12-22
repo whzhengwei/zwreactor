@@ -370,7 +370,7 @@ ul { list-style: none; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('../images/hero.jpg') center/cover no-repeat;
+  background: url('../images/hero.webp') center/cover no-repeat;
   opacity: 0.12;
   filter: grayscale(40%) contrast(1.1);
 }
