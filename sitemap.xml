@@ -452,10 +452,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zhengweireactor.com/markets/india</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/markets/india"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/mercados/india"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/rynki/indiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/markets/india"/>
+  </url>
+  <url>
     <loc>https://zhengweireactor.com/ru/rynki/kazahstan</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/ru/rynki/indiya</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/markets/india"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/mercados/india"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/rynki/indiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/markets/india"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/ru/rynki/rossiya</loc>
@@ -468,6 +488,16 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://zhengweireactor.com/es/mercados/india</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zhengweireactor.com/markets/india"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zhengweireactor.com/es/mercados/india"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zhengweireactor.com/ru/rynki/indiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zhengweireactor.com/markets/india"/>
   </url>
   <url>
     <loc>https://zhengweireactor.com/es/productos/reactor-industrial</loc>

@@ -107,6 +107,7 @@ Key facts:
 - [Russia](https://zhengweireactor.com/markets/russia)
 - [Mexico](https://zhengweireactor.com/markets/mexico): Hydrogenation to 9 MPa, duplex and C-276 construction, ASME VIII Div.1.
 - [South America](https://zhengweireactor.com/markets/south-america)
+- [India](https://zhengweireactor.com/markets/india): 415 V / 50 Hz, Ra <= 0.4 um GMP finish, ASME VIII Div.1, CIF Nhava Sheva / Chennai / Mundra; two documented India projects (2,000 L API reactor, polyester resin line).
 
 ## Company
 
